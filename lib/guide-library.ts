@@ -5,6 +5,1141 @@ type GuideEntry = Pick<Guide, "slug" | "title" | "description" | "publishedAt" |
 
 const entries: GuideEntry[] = [
   {
+    slug: "can-fire-burn-in-space", publishedAt: "2026-11-30",
+    title: "Can Fire Burn in Space?",
+    description: "Fire can burn inside a spacecraft, but microgravity changes its shape and behavior. Learn why cabin air, ventilation, and an onboard oxidizer matter.",
+    category: "Space Science", tags: ["Fire in space", "Microgravity flames", "Combustion", "Spacecraft safety"],
+    sources: [
+      { label: "NASA Glenn: Combustion science", url: "https://www.nasa.gov/glenn/glenn-expertise-space-exploration/physical-sciences-program/combustion-science/" },
+      { label: "NASA: Fire protection technical brief", url: "https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-008-fire-protection.pdf" },
+      { label: "NASA: Combustion and spherical flames", url: "https://science.nasa.gov/image-detail/candle-flames-3/" }
+    ],
+    relatedPaths: [
+      { label: "How rockets work without air", href: "/guides/how-do-rockets-work-in-space" },
+      { label: "Why astronauts float", href: "/guides/why-astronauts-float-in-microgravity" },
+      { label: "How the Sun shines without oxygen", href: "/guides/how-does-the-sun-burn-without-oxygen" }
+    ]
+  },
+  {
+    slug: "can-astronauts-cry-in-space", publishedAt: "2026-11-30",
+    title: "Can Astronauts Cry in Space?",
+    description: "Astronauts can make tears, but those tears do not fall normally. Explore what a space demonstration reveals about surface tension and floating liquids.",
+    category: "Missions", tags: ["Tears in space", "Astronaut life", "Surface tension", "Microgravity"],
+    sources: [
+      { label: "Canadian Space Agency: Tears in space", url: "https://www.asc-csa.gc.ca/eng/multimedia/search/video/17848?type=2" },
+      { label: "NASA: Surface tension STEMonstration", url: "https://www.nasa.gov/wp-content/uploads/2018/06/stemonstrations_surface-tension.pdf" }
+    ],
+    relatedPaths: [
+      { label: "How astronauts drink water", href: "/guides/how-do-astronauts-drink-water" },
+      { label: "Sleeping in space", href: "/guides/how-do-astronauts-sleep" },
+      { label: "What microgravity means", href: "/guides/why-astronauts-float-in-microgravity" }
+    ]
+  },
+  {
+    slug: "why-are-spacesuits-white", publishedAt: "2026-11-30",
+    title: "Why Are Spacewalk Spacesuits White?",
+    description: "White spacewalk suits help reflect sunlight, but color is only part of their protection. Discover how suit layers, cooling, pressure, and visors work.",
+    category: "Missions", tags: ["White spacesuits", "Spacewalks", "Thermal control", "Life support"],
+    sources: [
+      { label: "NASA: Spacewalk spacesuit basics", url: "https://www.nasa.gov/centers-and-facilities/johnson/spacewalk-spacesuit-basics/" },
+      { label: "NASA: What is a spacesuit?", url: "https://www.nasa.gov/humans-in-space/what-is-a-spacesuit/" },
+      { label: "NASA: Spacesuits, with an EMU hardware manager", url: "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/spacesuits/" }
+    ],
+    relatedPaths: [
+      { label: "Why lunar dust is dangerous", href: "/guides/why-is-moon-dust-dangerous" },
+      { label: "Why space can be cold", href: "/guides/why-is-space-cold" },
+      { label: "Spacecraft thermal blankets", href: "/guides/why-do-spacecraft-have-gold-foil" }
+    ]
+  },
+  {
+    slug: "how-do-space-toilets-work", publishedAt: "2026-11-30",
+    title: "How Do Space Toilets Work Without Gravity?",
+    description: "Space toilets use airflow instead of a normal flush to collect waste. Learn about separate collection, restraints, and the link to water recycling.",
+    category: "Missions", tags: ["Space toilets", "Astronaut hygiene", "Airflow", "Water recycling"],
+    sources: [
+      { label: "NASA: How the Universal Waste Management System works", url: "https://www.nasa.gov/humans-in-space/boldly-go-nasas-new-space-toilet-offers-more-comfort-improved-efficiency-for-deep-space-missions/" },
+      { label: "NASA: Space hygiene, with waste-system specialists", url: "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/space-hygiene/" },
+      { label: "NASA technical report: The dual fan separator", url: "https://ntrs.nasa.gov/citations/20140009944" }
+    ],
+    relatedPaths: [
+      { label: "How astronauts drink water", href: "/guides/how-do-astronauts-drink-water" },
+      { label: "How astronauts sleep", href: "/guides/how-do-astronauts-sleep" },
+      { label: "Why astronauts float", href: "/guides/why-astronauts-float-in-microgravity" }
+    ]
+  },
+  {
+    slug: "why-do-spacecraft-have-gold-foil", publishedAt: "2026-11-30",
+    title: "Why Are Spacecraft Wrapped in Gold Foil?",
+    description: "The gold-colored covering on a spacecraft is often a thermal blanket, not solid gold. Learn how multilayer insulation controls radiative heat exchange.",
+    category: "Space Science", tags: ["Spacecraft gold foil", "Multilayer insulation", "Kapton", "Thermal blankets"],
+    sources: [
+      { label: "NASA Cassini: Thermal blankets", url: "https://science.nasa.gov/mission/cassini/thermal-blankets/" },
+      { label: "NASA: Onboard systems and thermal control", url: "https://science.nasa.gov/learn/basics-of-space-flight/chapter11-4/" }
+    ],
+    relatedPaths: [
+      { label: "Why space is cold", href: "/guides/why-is-space-cold" },
+      { label: "Spacecraft power far from the Sun", href: "/guides/how-do-spacecraft-get-power-far-from-sun" },
+      { label: "Why spacesuits are white", href: "/guides/why-are-spacesuits-white" }
+    ]
+  },
+  {
+    slug: "why-do-spacecraft-need-heat-shields", publishedAt: "2026-11-30",
+    title: "Why Do Spacecraft Need Heat Shields?",
+    description: "Atmospheric entry turns a spacecraft's speed into intense heating. Explore shock waves, ablation, insulation, and why a heat shield is not ordinary armor.",
+    category: "Space Science", tags: ["Heat shields", "Atmospheric entry", "Shock waves", "Ablation"],
+    sources: [
+      { label: "NASA Ames: Thermophysics facilities FAQ", url: "https://www.nasa.gov/ames/entry-systems-and-technology-division/thermophysics-facilities-faq/" },
+      { label: "NASA: Protecting planetary missions from extreme heat", url: "https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/protecting-future-planetary-missions-from-extreme-heat/" },
+      { label: "NASA Ames: Entry systems", url: "https://www.nasa.gov/ames/core-area-of-expertise-entry-systems/" }
+    ],
+    relatedPaths: [
+      { label: "Asteroid sample return", href: "/guides/asteroid-sample-return" },
+      { label: "Spacecraft thermal blankets", href: "/guides/why-do-spacecraft-have-gold-foil" },
+      { label: "Where space begins", href: "/guides/where-does-space-begin-karman-line" }
+    ]
+  },
+  {
+    slug: "why-do-launch-pads-use-so-much-water", publishedAt: "2026-11-30",
+    title: "Why Do Rocket Launch Pads Use So Much Water?",
+    description: "Launch-pad water does more than cool hot structures. Discover how deluge systems reduce dangerous acoustic loads and why the launch pad is part of the design.",
+    category: "Missions", tags: ["Launch pad water", "Sound suppression", "Rocket acoustics", "Water deluge"],
+    sources: [
+      { label: "NASA Kennedy: Pad 39B water-flow test", url: "https://www.nasa.gov/centers-and-facilities/kennedy/pad-39b-water-flow-test-comes-through-loud-and-clear/" },
+      { label: "NASA NESC: Identifying launch noise sources", url: "https://www.nasa.gov/centers-and-facilities/nesc/identification-of-noise-sources-during-launch-using-phased-array-microphone-systems/" },
+      { label: "NASA Ames: Simulating the launch environment", url: "https://www.nasa.gov/aeronautics/artemis-sls-launch-sim/" }
+    ],
+    relatedPaths: [
+      { label: "Launch windows and countdowns", href: "/guides/rocket-launch-windows-and-countdowns" },
+      { label: "How rockets work", href: "/guides/how-do-rockets-work-in-space" },
+      { label: "Why rockets curve after launch", href: "/guides/why-do-rockets-curve-after-launch" }
+    ]
+  },
+  {
+    slug: "why-is-earths-sky-blue", publishedAt: "2026-11-30",
+    title: "Why Is Earth's Sky Blue?",
+    description: "Air molecules scatter sunlight unevenly, giving Earth its blue sky. Learn why sunsets turn red, clouds look white, and the ocean is not the explanation.",
+    category: "Astronomy Basics", tags: ["Blue sky", "Rayleigh scattering", "Sunset colors", "Earth atmosphere"],
+    sources: [
+      { label: "NASA Space Place: Why is the sky blue?", url: "https://spaceplace.nasa.gov/blue-sky/en/" },
+      { label: "National Weather Service: Sky color and scattering", url: "https://www.weather.gov/fgz/SkyBlue" },
+      { label: "NASA Earth Observatory: Light scattering and rays", url: "https://science.nasa.gov/earth/earth-observatory/crepuscular-rays-and-light-scattering-150090/" }
+    ],
+    relatedPaths: [
+      { label: "Why sunsets are blue on Mars", href: "/guides/why-are-sunsets-blue-on-mars" },
+      { label: "Why space is black", href: "/guides/why-is-space-black" },
+      { label: "What color the Sun is", href: "/guides/what-color-is-the-sun" }
+    ]
+  },
+  {
+    slug: "why-does-the-moon-look-upside-down", publishedAt: "2026-11-30",
+    title: "Why Does the Moon Look Upside Down?",
+    description: "The Moon can look inverted when you change hemispheres. Learn how your horizon, viewing direction, and telescope affect its orientation without changing its phase.",
+    category: "Moon", tags: ["Moon upside down", "Lunar orientation", "Hemispheres", "Moon phases"],
+    sources: [
+      { label: "NASA: Top Moon questions", url: "https://science.nasa.gov/moon/top-moon-questions/" },
+      { label: "NASA: Daily Moon Guide FAQ", url: "https://science.nasa.gov/moon/daily-moon-guide/faq/" },
+      { label: "NASA: Moon phases and apparent motion", url: "https://science.nasa.gov/moon/moon-phases/" }
+    ],
+    relatedPaths: [
+      { label: "Understanding lunar phases", href: "/guides/understanding-moon-phases" },
+      { label: "Lunar libration", href: "/guides/lunar-libration" },
+      { label: "Explore the Moon", href: "/moon" }
+    ]
+  },
+  {
+    slug: "why-does-the-sun-make-a-figure-eight", publishedAt: "2026-11-30",
+    title: "Why Does the Sun Trace a Figure Eight?",
+    description: "An analemma plots the Sun at the same clock time through a year. Discover how Earth's tilt and uneven orbital speed create the familiar figure-eight pattern.",
+    category: "Astronomy Basics", tags: ["Analemma", "Equation of time", "Earth axial tilt", "Solar motion"],
+    sources: [
+      { label: "NASA APOD: The analemma and the Temple of Olympian Zeus", url: "https://science.nasa.gov/image-article/apod-2006-december-23-the-analemma-and-the-temple-of-olympian-zeus/" },
+      { label: "NASA APOD: Two worlds, two analemmas", url: "https://science.nasa.gov/image-article/apod-2025-june-21-two-worlds-two-analemmas/" },
+      { label: "NASA: Solar viewing safety", url: "https://science.nasa.gov/eclipses/safety/" }
+    ],
+    relatedPaths: [
+      { label: "Why Earth has seasons", href: "/guides/why-earth-has-seasons" },
+      { label: "Why we have leap years", href: "/guides/why-do-we-have-leap-years" },
+      { label: "Altitude and azimuth", href: "/guides/sky-coordinates-altitude-and-azimuth" }
+    ]
+  },
+  {
+    slug: "what-causes-a-ring-around-the-sun-or-moon", publishedAt: "2026-11-30",
+    title: "What Causes a Ring Around the Sun or Moon?",
+    description: "A large halo around the Sun or Moon often comes from ice crystals high in the atmosphere. Learn what a 22-degree halo means and how it differs from a corona.",
+    category: "Skywatching", tags: ["Sun halo", "Moon halo", "Ice crystals", "22-degree halo"],
+    sources: [
+      { label: "National Weather Service: Halos, sundogs, and pillars", url: "https://www.weather.gov/arx/why_halos_sundogs_pillars" },
+      { label: "National Weather Service: Atmospheric optical phenomena", url: "https://www.weather.gov/owlie/weird-weather" },
+      { label: "NASA APOD: A colorful lunar corona", url: "https://science.nasa.gov/image-article/apod-2015-june-15-a-colorful-lunar-corona/" },
+      { label: "NASA: Solar observing safety", url: "https://science.nasa.gov/eclipses/safety/" }
+    ],
+    relatedPaths: [
+      { label: "Earth's blue sky", href: "/guides/why-is-earths-sky-blue" },
+      { label: "Earth's shadow and twilight colors", href: "/guides/earth-shadow-and-belt-of-venus" },
+      { label: "Safe solar viewing", href: "/guides/solar-eclipses-and-eye-safety" }
+    ]
+  },
+  {
+    slug: "why-does-the-sun-look-flattened-at-sunset", publishedAt: "2026-11-30",
+    title: "Why Does the Sun Look Flattened at Sunset?",
+    description: "The low Sun can look squashed because Earth's atmosphere bends its light unevenly. Understand differential refraction, mirages, and safe observing limits.",
+    category: "Skywatching", tags: ["Flattened Sun", "Atmospheric refraction", "Sunset", "Solar mirages"],
+    sources: [
+      { label: "NASA: Refraction in Earth's atmosphere", url: "https://science.nasa.gov/learn/basics-of-space-flight/chapter6-6/" },
+      { label: "NASA APOD: A seemingly square Sun", url: "https://science.nasa.gov/image-article/apod-1998-may-26-a-seemingly-square-sun/" },
+      { label: "NASA: Solar viewing safety", url: "https://science.nasa.gov/eclipses/safety/" }
+    ],
+    relatedPaths: [
+      { label: "Why Earth has a blue sky", href: "/guides/why-is-earths-sky-blue" },
+      { label: "Atmospheric extinction", href: "/guides/airmass-and-atmospheric-extinction" },
+      { label: "The Moon illusion", href: "/guides/moon-illusion-and-supermoons" }
+    ]
+  },
+  {
+    slug: "how-can-we-see-the-milky-way-from-inside", publishedAt: "2026-11-30",
+    title: "How Can We See the Milky Way From Inside It?",
+    description: "The Milky Way's bright band is an inside view along our galaxy's disk. Learn why it crosses the sky and why a top-down galaxy picture is a reconstruction.",
+    category: "Deep Space", tags: ["Milky Way band", "Galactic disk", "Dust lanes", "Gaia maps"],
+    sources: [
+      { label: "NASA Hubble: The Milky Way center at multiple wavelengths", url: "https://science.nasa.gov/asset/hubble/milky-way-center-in-multiple-wavelengths/" },
+      { label: "ESA Gaia: A reconstructed top-down Milky Way", url: "https://www.esa.int/media/top-down-view-of-the-milky-way-annotated" },
+      { label: "NASA APOD: Gaia reconstructs a side view of our galaxy", url: "https://science.nasa.gov/image-article/apod-2025-may-12-gaia-reconstructs-a-side-view-of-our-galaxy/" }
+    ],
+    relatedPaths: [
+      { label: "Our place in the Milky Way", href: "/guides/galaxies-and-our-milky-way" },
+      { label: "When to see the Milky Way", href: "/guides/best-time-to-see-milky-way" },
+      { label: "How many stars our galaxy contains", href: "/guides/how-many-stars-in-the-milky-way" }
+    ]
+  },
+  {
+    slug: "do-all-stars-have-planets", publishedAt: "2026-11-30",
+    title: "Do All Stars Have Planets?",
+    description: "Planets are common around stars, but common does not mean every star has a confirmed planet. Explore what surveys reveal and what their limits leave unknown.",
+    category: "Deep Space", tags: ["Stars with planets", "Exoplanet frequency", "Detection bias", "Planetary systems"],
+    sources: [
+      { label: "NASA: Where are exoplanets?", url: "https://science.nasa.gov/exoplanets/where-are-exoplanets/" },
+      { label: "NASA: The big exoplanet questions", url: "https://science.nasa.gov/exoplanets/big-questions/" },
+      { label: "ESO Supernova: What is an exoplanet?", url: "https://supernova.eso.org/exhibition/0501/?lang=en" }
+    ],
+    relatedPaths: [
+      { label: "How we find exoplanets", href: "/guides/how-we-find-exoplanets" },
+      { label: "Can planets orbit two stars?", href: "/guides/can-a-planet-orbit-two-stars" },
+      { label: "What the habitable zone means", href: "/guides/what-the-habitable-zone-means" }
+    ]
+  },
+  {
+    slug: "how-do-stars-get-their-names", publishedAt: "2026-11-30",
+    title: "How Do Stars Get Their Names?",
+    description: "Stars can have traditional names and several catalog identifiers. Learn who standardizes names, why numbers matter, and what a purchased certificate does not do.",
+    category: "Astronomy Basics", tags: ["Star names", "Star catalogs", "IAU", "Bayer designations"],
+    sources: [
+      { label: "IAU: Astronomy frequently asked questions", url: "https://www.iau.org/IAU/IAU/Astronomy-FAQs/FAQs.aspx" },
+      { label: "ESA Hipparcos catalog: Identification charts and naming tables", url: "https://vizier.cfa.harvard.edu/vizier/ftp/cats/more/HIP/cdroms/docs/vol1/sect2_10.pdf" },
+      { label: "IAU: Star names reflecting global astronomical culture", url: "https://www.iau.org/IAU/IAU/News/Ann2026/New-Star-Names-2026.aspx" }
+    ],
+    relatedPaths: [
+      { label: "Constellations and charts", href: "/guides/constellations-and-star-charts" },
+      { label: "Finding Sirius", href: "/guides/how-to-find-sirius" },
+      { label: "The closest stars", href: "/guides/closest-star-to-earth" }
+    ]
+  },
+  {
+    slug: "what-is-a-light-echo", publishedAt: "2026-11-30",
+    title: "What Is a Light Echo in Space?",
+    description: "A light echo reveals dust as an old flash reaches it along longer paths. Learn why its changing shape can look faster than light without breaking relativity.",
+    category: "Deep Space", tags: ["Light echoes", "Interstellar dust", "V838 Monocerotis", "Infrared echoes"],
+    sources: [
+      { label: "NASA Hubble: Light echo from V838 Monocerotis", url: "https://science.nasa.gov/asset/hubble/light-echo-from-star-v838-monocerotis/" },
+      { label: "NASA Hubble: Light echoes from a red supergiant", url: "https://science.nasa.gov/missions/hubble/light-echoes-from-a-red-supergiant/" },
+      { label: "NASA Webb: An infrared light echo reveals interstellar dust", url: "https://science.nasa.gov/missions/webb/nasas-webb-reveals-intricate-layers-of-interstellar-dust-gas/" }
+    ],
+    relatedPaths: [
+      { label: "Why faster-than-light travel is restricted", href: "/guides/why-cant-we-travel-faster-than-light" },
+      { label: "How to read space images", href: "/guides/how-to-read-space-images" },
+      { label: "Gravitational lensing", href: "/guides/what-is-gravitational-lensing" }
+    ]
+  },
+  {
+    slug: "why-does-io-have-so-many-volcanoes", publishedAt: "2026-11-30",
+    title: "Why Does Io Have So Many Volcanoes?",
+    description: "Jupiter's moon Io is heated by repeated tidal flexing. Discover how neighboring moons maintain its eccentric orbit and what Juno found about its interior.",
+    category: "Solar System", tags: ["Io volcanoes", "Tidal heating", "Orbital resonance", "Juno"],
+    sources: [
+      { label: "NASA: Io facts", url: "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/" },
+      { label: "NASA Juno: The source of Io's volcanic activity", url: "https://www.nasa.gov/missions/juno/nasas-juno-mission-uncovers-heart-of-jovian-moons-volcanic-rage/" },
+      { label: "NASA Space Place: High tide on Io", url: "https://spaceplace.nasa.gov/io-tides/en/" }
+    ],
+    relatedPaths: [
+      { label: "Jupiter and its moons", href: "/guides/observing-jupiter-and-its-moons" },
+      { label: "Europa and Enceladus' oceans", href: "/guides/europa-and-enceladus-oceans" },
+      { label: "Why the Moon causes tides", href: "/guides/why-the-moon-causes-tides" }
+    ]
+  },
+  {
+    slug: "what-is-the-kuiper-belt", publishedAt: "2026-11-30",
+    title: "What Is the Kuiper Belt Beyond Neptune?",
+    description: "The Kuiper Belt contains icy worlds beyond Neptune, including Pluto. Learn how it differs from the asteroid belt and Oort Cloud, and what probes have seen.",
+    category: "Solar System", tags: ["Kuiper Belt", "Trans-Neptunian objects", "Pluto", "New Horizons"],
+    sources: [
+      { label: "NASA: Kuiper Belt facts", url: "https://science.nasa.gov/solar-system/kuiper-belt/facts/" },
+      { label: "NASA: Exploring the Kuiper Belt", url: "https://science.nasa.gov/solar-system/kuiper-belt/exploration/" },
+      { label: "NASA: Arrokoth facts", url: "https://science.nasa.gov/solar-system/kuiper-belt/arrokoth-2014-mu69/facts/" }
+    ],
+    relatedPaths: [
+      { label: "What the Oort Cloud is", href: "/guides/what-is-the-oort-cloud" },
+      { label: "Pluto and dwarf planets", href: "/guides/dwarf-planets-pluto-and-ceres" },
+      { label: "Contact binaries", href: "/guides/what-is-a-contact-binary" }
+    ]
+  },
+  {
+    slug: "can-a-comet-look-like-an-asteroid", publishedAt: "2026-11-30",
+    title: "Can a Comet Look Like an Asteroid?",
+    description: "An inactive comet can look like an asteroid, while some asteroids release dust. Learn why activity, orbit, and composition do not always fit a simple divide.",
+    category: "Solar System", tags: ["Dormant comets", "Active asteroids", "Comet activity", "2003 EH1"],
+    sources: [
+      { label: "ESA: Types of comets", url: "https://www.esa.int/articles/about-us/directorates/science/comet-interceptor/what-types-of-comets-are-there" },
+      { label: "Weissman, Bottke, and Levison: Evolution of comets into asteroids", url: "https://www2.boulder.swri.edu/~bottke/Reprints/Weissman-Bottke-Levison_2002_AstIII_Cometary_Ast.pdf" },
+      { label: "INAF: Active asteroids and causes of activity", url: "https://www.oas.inaf.it/en/active-asteroids/" },
+      { label: "NASA: The Quadrantids' unusual parent body", url: "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/" },
+      { label: "NASA Earth Observatory: Watching meteors from space", url: "https://science.nasa.gov/earth/earth-observatory/watching-meteors-from-space-146171/" }
+    ],
+    relatedPaths: [
+      { label: "Asteroids, comets, and meteorites", href: "/guides/asteroids-comets-and-meteorites" },
+      { label: "Why comets have tails", href: "/guides/why-comets-have-tails" },
+      { label: "Why comet brightness is uncertain", href: "/guides/why-comet-brightness-is-hard-to-predict" }
+    ]
+  },
+  {
+    slug: "what-is-a-contact-binary", publishedAt: "2026-11-30",
+    title: "What Is a Contact Binary in the Solar System?",
+    description: "Some small worlds have two lobes joined at a neck. Explore what Arrokoth and comet 67P reveal about gentle mergers, later erosion, and planet formation.",
+    category: "Solar System", tags: ["Contact binary", "Arrokoth", "Comet 67P", "Planetesimal formation"],
+    sources: [
+      { label: "NASA: Arrokoth's two-lobed shape", url: "https://science.nasa.gov/solar-system/kuiper-belt/arrokoth-2014-mu69/facts/" },
+      { label: "ESA Rosetta: How comet 67P got its shape", url: "https://blogs.esa.int/rosetta/2015/09/28/how-rosettas-comet-got-its-shape/" },
+      { label: "ESA: Rosetta's comet sculpted by stress", url: "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Rosetta_s_comet_sculpted_by_stress" }
+    ],
+    relatedPaths: [
+      { label: "Explore the Kuiper Belt", href: "/guides/what-is-the-kuiper-belt" },
+      { label: "Why asteroids have moons", href: "/guides/why-do-some-asteroids-have-moons" },
+      { label: "Why many small bodies are not round", href: "/guides/why-are-planets-round" }
+    ]
+  },
+  {
+    slug: "why-is-moon-dust-dangerous", publishedAt: "2026-11-27",
+    title: "Why Is Moon Dust So Dangerous?",
+    description: "Lunar dust is sharp, abrasive, and hard to keep out of equipment. Discover why it clings to spacesuits and what makes it a challenge for lunar exploration.",
+    category: "Moon", tags: ["Lunar dust", "Regolith", "Spacesuits", "Lunar exploration"],
+    sources: [
+      { label: "NASA: What is lunar regolith?", url: "https://science.nasa.gov/biological-physical/what-is-lunar-regolith/" },
+      { label: "NASA Kennedy: Technology that guards against lunar dust", url: "https://www.nasa.gov/centers-and-facilities/kennedy/nasa-technology-helps-guard-against-lunar-dust/" },
+      { label: "NASA: Experiments with highly charged Moon dust", url: "https://www.nasa.gov/missions/artemis/nasa-experiment-sheds-light-on-highly-charged-moon-dust/" }
+    ],
+    relatedPaths: [
+      { label: "Why spacewalk suits are white", href: "/guides/why-are-spacesuits-white" },
+      { label: "Does the Moon have an atmosphere?", href: "/guides/does-the-moon-have-an-atmosphere" },
+      { label: "How long lunar footprints last", href: "/guides/how-long-do-footprints-last-on-the-moon" },
+      { label: "Lunar maria and highlands", href: "/guides/lunar-maria-and-highlands" }
+    ]
+  },
+  {
+    slug: "how-hot-and-cold-is-the-moon", publishedAt: "2026-11-27",
+    title: "How Hot and Cold Does the Moon Get?",
+    description: "The Moon can be scorching in sunlight and intensely cold in darkness. Learn why surface temperature depends on location, local time, and terrain.",
+    category: "Moon", tags: ["Moon temperature", "Lunar night", "Polar cold traps", "Diviner"],
+    sources: [
+      { label: "NASA: Moon facts", url: "https://science.nasa.gov/moon/facts/" },
+      { label: "NASA: Weather on the Moon", url: "https://science.nasa.gov/moon/weather-on-the-moon/" },
+      { label: "NASA LRO: Mapping lunar temperature variations", url: "https://science.nasa.gov/wp-content/uploads/2024/01/lrolitho7temperaturevariation27may2014.pdf" }
+    ],
+    relatedPaths: [
+      { label: "How Mercury can have ice", href: "/guides/how-can-mercury-have-ice" },
+      { label: "Why space can be cold", href: "/guides/why-is-space-cold" },
+      { label: "Explore lunar phases", href: "/moon" }
+    ]
+  },
+  {
+    slug: "how-long-do-footprints-last-on-the-moon", publishedAt: "2026-11-27",
+    title: "How Long Do Footprints Last on the Moon?",
+    description: "Apollo tracks survive without wind or rain, but the Moon is not an untouched museum. Explore how impacts slowly change the surface and erase traces.",
+    category: "Moon", tags: ["Apollo footprints", "Lunar surface", "Impact gardening", "LRO"],
+    sources: [
+      { label: "NASA: About Lunar Reconnaissance Orbiter", url: "https://science.nasa.gov/mission/lro/about/" },
+      { label: "NASA SVS: Gardening rates on the Moon", url: "https://svs.gsfc.nasa.gov/4505/" },
+      { label: "NASA: The dynamic Moon", url: "https://science.nasa.gov/resource/dynamic-moon/" }
+    ],
+    relatedPaths: [
+      { label: "Can you see Apollo landing sites?", href: "/guides/can-you-see-apollo-landing-sites-from-earth" },
+      { label: "Why lunar dust is troublesome", href: "/guides/why-is-moon-dust-dangerous" },
+      { label: "Why the Moon has so many craters", href: "/guides/why-does-the-moon-have-so-many-craters" }
+    ]
+  },
+  {
+    slug: "can-you-see-great-wall-from-space", publishedAt: "2026-11-27",
+    title: "Can You See the Great Wall of China From Space?",
+    description: "The Great Wall is not visible from the Moon with unaided eyes. Understand why altitude, contrast, and camera lenses matter more than a landmark's length.",
+    category: "Earth Observation", tags: ["Great Wall from space", "Astronaut photography", "Resolution", "Earth observation"],
+    sources: [
+      { label: "NASA: Photographing the Great Wall", url: "https://www.nasa.gov/image-article/great-wall/" },
+      { label: "NASA history: Great Wall less great from space", url: "https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf" }
+    ],
+    relatedPaths: [
+      { label: "Why stars disappear in space photos", href: "/guides/why-no-stars-in-space-photos" },
+      { label: "How to read space images", href: "/guides/how-to-read-space-images" },
+      { label: "Reading Landsat images", href: "/guides/read-landsat-false-color-images" }
+    ]
+  },
+  {
+    slug: "how-do-astronauts-sleep", publishedAt: "2026-11-27",
+    title: "How Do Astronauts Sleep in Space?",
+    description: "Astronauts use secured sleeping bags rather than ordinary beds. Learn how ventilation, light, and schedules make sleeping in microgravity possible.",
+    category: "Missions", tags: ["Sleeping in space", "Astronaut life", "Microgravity", "ISS"],
+    sources: [
+      { label: "Canadian Space Agency: Sleeping in space", url: "https://www.asc-csa.gc.ca/eng/astronauts/living-in-space/sleeping-in-space.asp" },
+      { label: "NASA: Fundamentals of human health", url: "https://www.nasa.gov/reference/fundamentals-of-human-health/" },
+      { label: "NASA: Sleep accommodations technical brief", url: "https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-041-sleep-accommodations.pdf" }
+    ],
+    relatedPaths: [
+      { label: "How space toilets work", href: "/guides/how-do-space-toilets-work" },
+      { label: "Why astronauts float", href: "/guides/why-astronauts-float-in-microgravity" },
+      { label: "How astronauts drink water", href: "/guides/how-do-astronauts-drink-water" },
+      { label: "Why astronauts grow taller", href: "/guides/why-do-astronauts-grow-taller-in-space" }
+    ]
+  },
+  {
+    slug: "how-do-astronauts-drink-water", publishedAt: "2026-11-27",
+    title: "How Do Astronauts Drink Water in Space?",
+    description: "Water does not pour normally in microgravity. Discover how sealed pouches, straws, surface tension, and specially shaped cups help astronauts drink.",
+    category: "Missions", tags: ["Drinking in space", "Surface tension", "Capillary cups", "Microgravity"],
+    sources: [
+      { label: "NASA SVS: Drinking in zero gravity", url: "https://svs.gsfc.nasa.gov/11412/" },
+      { label: "NASA: Capillary beverage experiment aboard the ISS", url: "https://www.nasa.gov/blogs/stationreport/2015/07/08/iss-daily-summary-report-07-08-15/" },
+      { label: "NASA history: Andy Thomas on everyday life aboard Mir", url: "https://www.nasa.gov/history/SP-4225/documentation/thomas-letters/typical.htm" }
+    ],
+    relatedPaths: [
+      { label: "Can astronauts cry in space?", href: "/guides/can-astronauts-cry-in-space" },
+      { label: "Sleeping in space", href: "/guides/how-do-astronauts-sleep" },
+      { label: "What microgravity means", href: "/guides/why-astronauts-float-in-microgravity" },
+      { label: "What space smells like", href: "/guides/what-does-space-smell-like" }
+    ]
+  },
+  {
+    slug: "how-do-rockets-work-in-space", publishedAt: "2026-11-27",
+    title: "How Do Rockets Work in Space Without Air?",
+    description: "Rockets do not need air to push against. Learn how exhaust momentum produces thrust, why oxidizer travels onboard, and why spacecraft can coast.",
+    category: "Space Science", tags: ["Rocket thrust", "Vacuum", "Momentum", "Oxidizer"],
+    sources: [
+      { label: "NASA Glenn: Rocket thrust", url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/rocket-thrust/" },
+      { label: "NASA Glenn: Newton's laws of motion", url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/" }
+    ],
+    relatedPaths: [
+      { label: "Can fire burn in space?", href: "/guides/can-fire-burn-in-space" },
+      { label: "Why rockets curve after launch", href: "/guides/why-do-rockets-curve-after-launch" },
+      { label: "Rocket stages and deployment", href: "/guides/rocket-stages-fairings-and-deployment" },
+      { label: "Orbits and Lagrange points", href: "/guides/orbits-and-lagrange-points" }
+    ]
+  },
+  {
+    slug: "why-do-rockets-curve-after-launch", publishedAt: "2026-11-27",
+    title: "Why Do Rockets Curve After Launch?",
+    description: "An orbital rocket must gain sideways speed, not just altitude. Learn why launch paths bend, what a gravity turn does, and why camera views can mislead.",
+    category: "Missions", tags: ["Launch trajectory", "Gravity turn", "Orbital speed", "Rocket flight"],
+    sources: [
+      { label: "NASA Glenn: Flight to orbit", url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/flight-to-orbit/" },
+      { label: "NASA Glenn: Rocket rotations", url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/rocket-rotations/" },
+      { label: "NASA technical study: Gravity-turn launch trajectories", url: "https://ntrs.nasa.gov/api/citations/20150000182/downloads/20150000182.pdf" }
+    ],
+    relatedPaths: [
+      { label: "Launch windows and countdowns", href: "/guides/rocket-launch-windows-and-countdowns" },
+      { label: "How rockets work in a vacuum", href: "/guides/how-do-rockets-work-in-space" },
+      { label: "Why Earth does not fall into the Sun", href: "/guides/why-doesnt-earth-fall-into-the-sun" }
+    ]
+  },
+  {
+    slug: "what-is-space-junk", publishedAt: "2026-11-27",
+    title: "What Is Space Junk, and Why Is It Dangerous?",
+    description: "Space junk includes dead satellites, rocket stages, and tiny fragments. Understand collision risk, tracking limits, and why preventing debris matters.",
+    category: "Space Science", tags: ["Space junk", "Orbital debris", "Collision avoidance", "Space sustainability"],
+    sources: [
+      { label: "NASA: What is orbital debris?", url: "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-orbital-debris/" },
+      { label: "ESA: Space debris frequently asked questions", url: "https://www.esa.int/articles/space-debris-faq-frequently-asked-questions" },
+      { label: "ESA: The impact of space debris", url: "https://www.esa.int/media/the-impact-of-space-debris" }
+    ],
+    relatedPaths: [
+      { label: "Weather satellite orbits", href: "/guides/weather-satellite-orbits" },
+      { label: "Why astronauts float in orbit", href: "/guides/why-astronauts-float-in-microgravity" },
+      { label: "Starlink trains in the sky", href: "/guides/starlink-train-lights-in-sky" }
+    ]
+  },
+  {
+    slug: "how-do-spacecraft-get-power-far-from-sun", publishedAt: "2026-11-27",
+    title: "How Do Spacecraft Get Power Far From the Sun?",
+    description: "Deep-space probes can turn radioactive decay into electricity. Learn how RTGs differ from reactors and why some distant missions still use solar panels.",
+    category: "Missions", tags: ["Spacecraft power", "RTG", "Radioisotope power", "Solar panels"],
+    sources: [
+      { label: "NASA: Radioisotope power technology overview", url: "https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/overview/" },
+      { label: "NASA: Radioisotope power systems FAQ", url: "https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/faq/" },
+      { label: "NASA: Cassini's electrical power and propulsion", url: "https://science.nasa.gov/missions/cassini/insiders-cassini-power-propulsion-and-andrew-ging/" }
+    ],
+    relatedPaths: [
+      { label: "Why spacecraft look gold-wrapped", href: "/guides/why-do-spacecraft-have-gold-foil" },
+      { label: "Deep-space communication", href: "/guides/deep-space-communication-and-light-delay" },
+      { label: "Gravity assists", href: "/guides/gravity-assists-and-spacecraft-flybys" },
+      { label: "How rockets produce thrust", href: "/guides/how-do-rockets-work-in-space" }
+    ]
+  },
+  {
+    slug: "why-do-we-have-leap-years", publishedAt: "2026-11-27",
+    title: "Why Do We Have Leap Years?",
+    description: "Earth's seasonal year is not exactly 365 days. Understand February 29, the Gregorian leap-year rule, and why 2000 was a leap year but 2100 will not be.",
+    category: "Astronomy Basics", tags: ["Leap years", "Gregorian calendar", "Tropical year", "Earth orbit"],
+    sources: [
+      { label: "US Naval Observatory: Leap years", url: "https://aa.usno.navy.mil/faq/leap_years" },
+      { label: "US Naval Observatory: Introduction to calendars", url: "https://aa.usno.navy.mil/faq/calendars" },
+      { label: "US Naval Observatory: Seasons and Earth's orbit", url: "https://aa.usno.navy.mil/faq/seasons_orbit" }
+    ],
+    relatedPaths: [
+      { label: "Why Earth has seasons", href: "/guides/why-earth-has-seasons" },
+      { label: "December solstice 2026", href: "/guides/december-solstice-2026" },
+      { label: "How long a day is on each planet", href: "/guides/how-long-is-a-day-on-each-planet" }
+    ]
+  },
+  {
+    slug: "why-are-sunspots-dark", publishedAt: "2026-11-27",
+    title: "Why Are Sunspots Dark if the Sun Is So Hot?",
+    description: "Sunspots are cooler than the surrounding photosphere, not cold holes. Learn how magnetic fields affect heat flow and why contrast makes them look dark.",
+    category: "Space Science", tags: ["Sunspots", "Solar magnetic field", "Photosphere", "Solar safety"],
+    sources: [
+      { label: "NASA: Sunspots and the solar maximum", url: "https://science.nasa.gov/earth/earth-observatory/sunspots-and-the-solar-max/" },
+      { label: "NASA: A sunspot up close", url: "https://science.nasa.gov/image-article/apod-2005-november-6-a-sunspot-up-close/" },
+      { label: "NASA: Solar viewing safety", url: "https://science.nasa.gov/eclipses/safety/" }
+    ],
+    relatedPaths: [
+      { label: "How hot the Sun is", href: "/guides/how-hot-is-the-sun" },
+      { label: "Solar flares versus mass ejections", href: "/guides/solar-flares-versus-coronal-mass-ejections" },
+      { label: "Safe eclipse viewing", href: "/guides/solar-eclipses-and-eye-safety" }
+    ]
+  },
+  {
+    slug: "what-is-the-solar-wind", publishedAt: "2026-11-27",
+    title: "What Is the Solar Wind?",
+    description: "The solar wind is a stream of charged particles, not sunlight or ordinary air. Explore its source, Earth's magnetic shield, and its role in space weather.",
+    category: "Space Science", tags: ["Solar wind", "Plasma", "Space weather", "Magnetosphere"],
+    sources: [
+      { label: "NASA: What is the solar wind?", url: "https://science.nasa.gov/sun/what-is-the-solar-wind/" },
+      { label: "NASA: The Heliopedia", url: "https://science.nasa.gov/reference/the-heliopedia/" },
+      { label: "NASA: Basics of space flight, the solar system", url: "https://science.nasa.gov/learn/basics-of-space-flight/chapter1-1/" }
+    ],
+    relatedPaths: [
+      { label: "Auroras and space weather", href: "/guides/auroras-and-space-weather" },
+      { label: "Why comets have tails", href: "/guides/why-comets-have-tails" },
+      { label: "The Sun's hot corona", href: "/guides/why-is-the-suns-corona-hotter-than-its-surface" }
+    ]
+  },
+  {
+    slug: "why-is-olympus-mons-so-big", publishedAt: "2026-11-27",
+    title: "Why Is Olympus Mons on Mars So Big?",
+    description: "Olympus Mons is a vast shield volcano, not a steep Martian Everest. Learn how long-lived volcanism, limited plate motion, and gravity helped build it.",
+    category: "Solar System", tags: ["Olympus Mons", "Mars volcanoes", "Shield volcano", "Planetary geology"],
+    sources: [
+      { label: "ESA: At the foot of Mars' giant volcano", url: "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/At_the_foot_of_the_Red_Planet_s_giant_volcano" },
+      { label: "Musiol and colleagues: Olympus Mons flexure and spreading", url: "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015JE004896" },
+      { label: "USGS: Geologic map of Olympus Mons caldera", url: "https://www.usgs.gov/maps/geologic-map-olympus-mons-caldera-mars" }
+    ],
+    relatedPaths: [
+      { label: "Mars' red color and observing", href: "/guides/mars-red-color-and-observing" },
+      { label: "How Mars lost its atmosphere", href: "/guides/how-did-mars-lose-its-atmosphere" },
+      { label: "How ice volcanoes exist", href: "/guides/how-can-ice-volcanoes-exist" }
+    ]
+  },
+  {
+    slug: "can-meteorites-come-from-mars", publishedAt: "2026-11-27",
+    title: "Can Meteorites on Earth Come From Mars?",
+    description: "Some meteorites really are pieces of Mars. Discover how impacts launch rocks between planets and how trapped gases help scientists identify their origin.",
+    category: "Solar System", tags: ["Martian meteorites", "Trapped gases", "Impact ejecta", "Viking"],
+    sources: [
+      { label: "NASA: Meteors and meteorites facts", url: "https://science.nasa.gov/solar-system/meteors-meteorites/facts/" },
+      { label: "NASA: Cleaning and identifying a Martian meteorite", url: "https://science.nasa.gov/resource/cleaning-a-martian-meteorite/" },
+      { label: "NASA technical report: The SNC meteorites are from Mars", url: "https://ntrs.nasa.gov/search.jsp?R=20000085942" }
+    ],
+    relatedPaths: [
+      { label: "Asteroids, comets, and meteorites", href: "/guides/asteroids-comets-and-meteorites" },
+      { label: "Asteroid sample return", href: "/guides/asteroid-sample-return" },
+      { label: "Mars' atmosphere", href: "/guides/how-did-mars-lose-its-atmosphere" }
+    ]
+  },
+  {
+    slug: "why-do-some-asteroids-have-moons", publishedAt: "2026-11-27",
+    title: "Why Do Some Asteroids Have Moons?",
+    description: "Even small asteroids can have companions. Learn how rotation and collisions can create asteroid moons and why binary systems matter for planetary defense.",
+    category: "Asteroids", tags: ["Asteroid moons", "Binary asteroids", "Rotational fission", "Didymos"],
+    sources: [
+      { label: "NASA: Didymos and Dimorphos", url: "https://science.nasa.gov/solar-system/asteroids/didymos/" },
+      { label: "ESA: Didymos and Dimorphos", url: "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos" },
+      { label: "NASA: Asteroid facts", url: "https://science.nasa.gov/solar-system/asteroids/facts/" }
+    ],
+    relatedPaths: [
+      { label: "Joined lobes versus orbiting companions", href: "/guides/what-is-a-contact-binary" },
+      { label: "How planetary defense works", href: "/guides/how-planetary-defense-works" },
+      { label: "Asteroid light curves and rotation", href: "/guides/asteroid-light-curves-and-rotation" },
+      { label: "Can moons have moons?", href: "/guides/can-moons-have-moons" }
+    ]
+  },
+  {
+    slug: "what-is-antimatter", publishedAt: "2026-11-27",
+    title: "What Is Antimatter, and Is It Real?",
+    description: "Antimatter is real, but it is not dark matter or ready-made starship fuel. Learn what antiparticles are, what annihilation means, and why storage is hard.",
+    category: "Space Science", tags: ["Antimatter", "Antiparticles", "Annihilation", "CERN"],
+    sources: [
+      { label: "CERN: Antimatter", url: "https://home.cern/science/physics/antimatter/" },
+      { label: "CERN: First atoms of antimatter", url: "https://home.cern/first-atoms-antimatter-produced-cern/" },
+      { label: "CERN: The ALPHA antihydrogen experiment", url: "https://home.cern/science/experiments/alpha" }
+    ],
+    relatedPaths: [
+      { label: "Dark matter versus dark energy", href: "/guides/dark-matter-vs-dark-energy" },
+      { label: "Why faster-than-light travel is difficult", href: "/guides/why-cant-we-travel-faster-than-light" },
+      { label: "Can black holes evaporate?", href: "/guides/can-black-holes-evaporate" }
+    ]
+  },
+  {
+    slug: "where-does-gold-come-from-in-space", publishedAt: "2026-11-27",
+    title: "Where Does Gold Come From in Space?",
+    description: "Gold's atoms formed before Earth existed. Explore rapid neutron capture, neutron-star mergers, and why the full cosmic origin of heavy elements is complex.",
+    category: "Deep Space", tags: ["Origin of gold", "R-process", "Neutron star mergers", "Kilonova"],
+    sources: [
+      { label: "ESO: First light from a gravitational-wave source", url: "https://www.hq.eso.org/public/news/eso1733/" },
+      { label: "NASA: Where does gold come from?", url: "https://science.nasa.gov/universe/stars/neutron-stars/magnetars/where-does-gold-come-from-nasa-data-has-clues/" },
+      { label: "NASA: A neutron-star merger's cosmic explosion", url: "https://science.nasa.gov/missions/fermi/nasa-missions-probe-game-changing-cosmic-explosion/" }
+    ],
+    relatedPaths: [
+      { label: "Neutron stars and pulsars", href: "/guides/neutron-stars-and-pulsars" },
+      { label: "Gravitational waves and LIGO", href: "/guides/gravitational-waves-and-ligo" },
+      { label: "What a magnetar is", href: "/guides/what-is-a-magnetar" }
+    ]
+  },
+  {
+    slug: "what-is-gravitational-lensing", publishedAt: "2026-11-27",
+    title: "What Is Gravitational Lensing?",
+    description: "Gravity can bend a distant object's light into arcs, rings, or multiple images. Learn how gravitational lenses reveal galaxies, planets, and unseen mass.",
+    category: "Deep Space", tags: ["Gravitational lensing", "Einstein rings", "Microlensing", "Dark matter"],
+    sources: [
+      { label: "NASA Hubble: Gravitational lenses", url: "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubbles-gravitational-lenses/" },
+      { label: "NASA Roman: Microlensing", url: "https://science.nasa.gov/mission/roman-space-telescope/microlensing/" },
+      { label: "ESA: Weak lensing and dark matter", url: "https://www.esa.int/ESA_Multimedia/Videos/2024/09/Weak_gravitational_lensing_how_Euclid_maps_dark_matter" }
+    ],
+    relatedPaths: [
+      { label: "Dark matter and dark energy", href: "/guides/dark-matter-vs-dark-energy" },
+      { label: "How we find exoplanets", href: "/guides/how-we-find-exoplanets" },
+      { label: "Webb and Hubble compared", href: "/guides/webb-and-hubble-compared" }
+    ]
+  },
+  {
+    slug: "how-do-we-know-what-is-inside-the-sun", publishedAt: "2026-11-27",
+    title: "How Do We Know What Is Inside the Sun?",
+    description: "We cannot photograph the Sun's core directly. Discover how solar oscillations, neutrinos, and physics let scientists test what happens beneath the surface.",
+    category: "Space Science", tags: ["Inside the Sun", "Helioseismology", "Solar neutrinos", "Nuclear fusion"],
+    sources: [
+      { label: "NASA and ESA SOHO: Interior solar oscillations", url: "https://soho.nascom.nasa.gov/gallery/Helioseismology/mdi004.html" },
+      { label: "NASA: The science of stellar sound waves", url: "https://science.nasa.gov/universe/exoplanets/symphony-of-stars-the-science-of-stellar-sound-waves/" },
+      { label: "Arthur McDonald: SNO solar neutrino Nobel lecture", url: "https://www.nobelprize.org/uploads/2018/06/mcdonald-lecture.pdf" }
+    ],
+    relatedPaths: [
+      { label: "How hot the Sun is", href: "/guides/how-hot-is-the-sun" },
+      { label: "How the Sun burns without oxygen", href: "/guides/how-does-the-sun-burn-without-oxygen" },
+      { label: "How spectroscopy reads starlight", href: "/guides/spectroscopy-reading-starlight" }
+    ]
+  },
+  {
+    slug: "why-no-stars-in-space-photos", publishedAt: "2026-11-26",
+    title: "Why Are There No Stars in Space Photos?",
+    description: "Stars are still there in Apollo and spacecraft photos. Learn how exposure, bright foregrounds, and camera settings determine which light gets recorded.",
+    category: "Space Science", tags: ["Stars in space photos", "Apollo photography", "Camera exposure", "Dynamic range"],
+    sources: [
+      { label: "NASA Earth Observatory: Where are the stars?", url: "https://science.nasa.gov/blogs/earth-matters/2011/09/28/where-are-the-stars/" },
+      { label: "NASA Johnson: Astronaut photography frequently asked questions", url: "https://eol.jsc.nasa.gov/FAQ/default.htm" }
+    ],
+    relatedPaths: [
+      { label: "How to read space images", href: "/guides/how-to-read-space-images" },
+      { label: "Can you see the Apollo landing sites?", href: "/guides/can-you-see-apollo-landing-sites-from-earth" },
+      { label: "Photograph the night sky with a phone", href: "/guides/photographing-the-night-sky-with-a-phone" }
+    ]
+  },
+  {
+    slug: "does-the-moon-have-moonquakes", publishedAt: "2026-11-26",
+    title: "Does the Moon Have Earthquakes? Moonquakes Explained",
+    description: "The Moon shakes from tidal stress, cooling, impacts, and temperature changes. Discover what Apollo measured and why moonquakes matter for lunar bases.",
+    category: "Moon", tags: ["Moonquakes", "Lunar geology", "Apollo seismometers", "Lunar exploration"],
+    sources: [
+      { label: "NASA: Moonquakes", url: "https://science.nasa.gov/moon/moonquakes/" },
+      { label: "NASA: Shrinking Moon and south-pole faults", url: "https://www.nasa.gov/solar-system/moon/shrinking-moon-causing-moonquakes-and-faults-near-lunar-south-pole/" },
+      { label: "NASA: Apollo samples and LRO help forecast moonquakes", url: "https://science.nasa.gov/solar-system/moon/nasas-apollo-samples-lro-help-scientists-forecast-moonquakes/" }
+    ],
+    relatedPaths: [
+      { label: "Why the Moon has so many craters", href: "/guides/why-does-the-moon-have-so-many-craters" },
+      { label: "Lunar maria and highlands", href: "/guides/lunar-maria-and-highlands" },
+      { label: "Explore the Moon", href: "/moon" }
+    ]
+  },
+  {
+    slug: "why-is-the-moon-rusting", publishedAt: "2026-11-26",
+    title: "Why Is the Moon Rusting Without Much Air?",
+    description: "Researchers found signs of hematite near the lunar poles. Explore how Earth's oxygen might help form rust, and why the explanation is still being tested.",
+    category: "Moon", tags: ["Lunar rust", "Hematite", "Chandrayaan-1", "Earth magnetotail"],
+    sources: [
+      { label: "NASA JPL: The Moon is rusting", url: "https://www.jpl.nasa.gov/news/the-moon-is-rusting-and-researchers-want-to-know-why/" },
+      { label: "University of Hawaii: Earth's oxygen and lunar hematite", url: "https://manoa.hawaii.edu/news/article.php?aId=10866" },
+      { label: "Li and colleagues: Widespread hematite at high lunar latitudes", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7467685/" },
+      { label: "Zeng and colleagues: Laboratory tests of Earth-wind oxidation", url: "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025GL116170" }
+    ],
+    relatedPaths: [
+      { label: "Does the Moon have an atmosphere?", href: "/guides/does-the-moon-have-an-atmosphere" },
+      { label: "How spectroscopy identifies materials", href: "/guides/spectroscopy-reading-starlight" },
+      { label: "What causes moonquakes?", href: "/guides/does-the-moon-have-moonquakes" }
+    ]
+  },
+  {
+    slug: "why-does-mercury-have-a-tail", publishedAt: "2026-11-26",
+    title: "Why Does Mercury Have a Tail Like a Comet?",
+    description: "Mercury trails a faint stream of sodium atoms pushed by sunlight. Learn where the atoms come from and why this rocky planet is not becoming a comet.",
+    category: "Solar System", tags: ["Mercury tail", "Sodium atoms", "Exosphere", "MESSENGER"],
+    sources: [
+      { label: "NASA: Mercury's sodium tail, observed by MESSENGER", url: "https://science.nasa.gov/photojournal/mercurys-sodium-tail/" },
+      { label: "NASA: Mercury facts and exosphere", url: "https://science.nasa.gov/mercury/facts/" },
+      { label: "NASA APOD: Imaging Mercury's sodium tail", url: "https://science.nasa.gov/image-article/apod-2020-july-8-mercurys-sodium-tail/" }
+    ],
+    relatedPaths: [
+      { label: "How Mercury can have ice", href: "/guides/how-can-mercury-have-ice" },
+      { label: "Why comets have tails", href: "/guides/why-comets-have-tails" },
+      { label: "How to see Mercury", href: "/guides/how-to-see-mercury" }
+    ]
+  },
+  {
+    slug: "why-does-saturn-have-a-hexagon", publishedAt: "2026-11-26",
+    title: "Why Does Saturn Have a Hexagon at Its North Pole?",
+    description: "Saturn's six-sided feature is a vast atmospheric jet, not a solid structure. Explore Cassini's observations and the wave models that try to explain it.",
+    category: "Solar System", tags: ["Saturn hexagon", "Polar jet stream", "Cassini", "Planetary weather"],
+    sources: [
+      { label: "NASA Cassini: Saturn's hexagon in motion", url: "https://science.nasa.gov/mission/cassini/science/saturn/hexagon-in-motion/" },
+      { label: "Morales-Juberias and colleagues: Modeling Saturn's hexagonal jet", url: "https://doi.org/10.1088/2041-8205/806/1/l18" },
+      { label: "NASA: Spring reveals Saturn's hexagon jet stream", url: "https://science.nasa.gov/resource/spring-reveals-saturns-hexagon-jet-stream/" }
+    ],
+    relatedPaths: [
+      { label: "Saturn's rings and changing views", href: "/guides/saturn-rings-and-changing-views" },
+      { label: "Why Jupiter has stripes", href: "/guides/why-does-jupiter-have-stripes" },
+      { label: "Does it rain on Titan?", href: "/guides/does-it-rain-on-titan" }
+    ]
+  },
+  {
+    slug: "why-does-jupiter-have-stripes", publishedAt: "2026-11-26",
+    title: "Why Does Jupiter Have Stripes?",
+    description: "Jupiter's bright zones and dark belts trace clouds and powerful jet streams. Learn how rotation, atmospheric chemistry, and Juno's data explain the bands.",
+    category: "Solar System", tags: ["Jupiter stripes", "Belts and zones", "Juno", "Gas giant weather"],
+    sources: [
+      { label: "NASA: Jupiter facts and atmosphere", url: "https://science.nasa.gov/jupiter/jupiter-facts/" },
+      { label: "NASA Juno: Deep atmospheric jet streams", url: "https://science.nasa.gov/mission/juno/" }
+    ],
+    relatedPaths: [
+      { label: "Observe Jupiter and its moons", href: "/guides/observing-jupiter-and-its-moons" },
+      { label: "Can you land on Jupiter?", href: "/guides/can-you-land-on-jupiter" },
+      { label: "Saturn's six-sided jet stream", href: "/guides/why-does-saturn-have-a-hexagon" }
+    ]
+  },
+  {
+    slug: "does-it-rain-diamonds-on-neptune", publishedAt: "2026-11-26",
+    title: "Does It Really Rain Diamonds on Neptune?",
+    description: "Diamond rain is supported by high-pressure experiments, not direct weather photos of Neptune. Learn what the labs show and what remains uncertain.",
+    category: "Solar System", tags: ["Diamond rain", "Neptune", "Uranus", "High-pressure experiments"],
+    sources: [
+      { label: "SLAC: Creating diamond rain in the laboratory", url: "https://www6.slac.stanford.edu/news/2017-08-21-scientists-create-diamond-rain-forms-interior-icy-giant-planets" },
+      { label: "SLAC: Oxygen promotes nanodiamond formation", url: "https://www6.slac.stanford.edu/news/2022-09-02-diamond-rain-giant-icy-planets-could-be-more-common" },
+      { label: "SLAC: Diamond rain and ice-giant magnetic fields", url: "https://www6.slac.stanford.edu/news/2024-01-08-diamond-rain-icy-planets-offers-clues-magnetic-field-mysteries" }
+    ],
+    relatedPaths: [
+      { label: "Uranus and Neptune: ice giants", href: "/guides/uranus-and-neptune-ice-giants" },
+      { label: "Why Uranus lies sideways", href: "/guides/why-is-uranus-tilted-sideways" },
+      { label: "A different kind of rain on Titan", href: "/guides/does-it-rain-on-titan" }
+    ]
+  },
+  {
+    slug: "how-did-mars-lose-its-atmosphere", publishedAt: "2026-11-26",
+    title: "How Did Mars Lose Most of Its Atmosphere?",
+    description: "Mars still has air, but far less than Earth. Explore atmospheric escape, MAVEN's argon evidence, and why losing a magnetic field is not the whole story.",
+    category: "Solar System", tags: ["Mars atmosphere", "Atmospheric escape", "MAVEN", "Solar wind"],
+    sources: [
+      { label: "NASA: MAVEN reveals atmospheric loss to space", url: "https://www.nasa.gov/news-release/nasas-maven-reveals-most-of-mars-atmosphere-was-lost-to-space/" },
+      { label: "NASA: MAVEN mission science", url: "https://science.nasa.gov/mission/maven/" },
+      { label: "NASA: MAVEN observes the disappearing solar wind", url: "https://www.nasa.gov/missions/maven/nasas-maven-observes-the-disappearing-solar-wind/" }
+    ],
+    relatedPaths: [
+      { label: "Why Mars is red", href: "/guides/mars-red-color-and-observing" },
+      { label: "Why sunsets on Mars are blue", href: "/guides/why-are-sunsets-blue-on-mars" },
+      { label: "Solar flares versus coronal mass ejections", href: "/guides/solar-flares-versus-coronal-mass-ejections" }
+    ]
+  },
+  {
+    slug: "can-a-planet-orbit-two-stars", publishedAt: "2026-11-26",
+    title: "Can a Planet Orbit Two Stars?",
+    description: "Planets with two suns are real. Explore Kepler-16b, how circumbinary orbits work, and why a double sunset does not make a world Earthlike.",
+    category: "Deep Space", tags: ["Two suns", "Circumbinary planets", "Kepler-16b", "Binary stars"],
+    sources: [
+      { label: "NASA JPL: Kepler confirms a planet orbiting two stars", url: "https://www.jpl.nasa.gov/news/nasas-kepler-discovery-confirms-first-planet-orbiting-two-stars/" },
+      { label: "NASA: Kepler-16b, almost a real-life Tatooine", url: "https://science.nasa.gov/exoplanets/other-stars-other-worlds/kepler-16-b-almost-a-real-life-tatooine/" }
+    ],
+    relatedPaths: [
+      { label: "How we find exoplanets", href: "/guides/how-we-find-exoplanets" },
+      { label: "What the habitable zone means", href: "/guides/what-the-habitable-zone-means" },
+      { label: "What is a rogue planet?", href: "/guides/what-is-a-rogue-planet" }
+    ]
+  },
+  {
+    slug: "what-is-a-brown-dwarf", publishedAt: "2026-11-26",
+    title: "What Is a Brown Dwarf: A Star or a Planet?",
+    description: "Brown dwarfs cannot sustain hydrogen fusion like ordinary stars. Learn why they glow, how they cool, and why their boundary with planets is not simple.",
+    category: "Deep Space", tags: ["Brown dwarfs", "Failed stars", "Hydrogen fusion", "Substellar objects"],
+    sources: [
+      { label: "NASA Webb: What makes brown dwarfs unique?", url: "https://science.nasa.gov/mission/webb/science-overview/science-explainers/what-makes-brown-dwarfs-unique/" },
+      { label: "NASA: Types of stars and substellar objects", url: "https://science.nasa.gov/universe/stars/types/" },
+      { label: "NASA Hubble: Planet or failed star?", url: "https://science.nasa.gov/missions/hubble/planet-or-failed-star-nasas-hubble-telescope-photographs-one-of-smallest-stellar-companions-ever-seen/" }
+    ],
+    relatedPaths: [
+      { label: "How stars are born and die", href: "/guides/how-stars-are-born-and-die" },
+      { label: "What is a white dwarf?", href: "/guides/what-is-a-white-dwarf" },
+      { label: "Planets without a parent star", href: "/guides/what-is-a-rogue-planet" }
+    ]
+  },
+  {
+    slug: "what-is-a-white-hole", publishedAt: "2026-11-26",
+    title: "What Is a White Hole, and Do They Exist?",
+    description: "A white hole is a theoretical time-reversed black hole, not a confirmed cosmic object. Explore the mathematics, physical problems, and evidence gap.",
+    category: "Deep Space", tags: ["White holes", "General relativity", "Black hole theory", "Scientific evidence"],
+    sources: [
+      { label: "JILA, Andrew Hamilton: White holes and wormholes", url: "https://jila.colorado.edu/~ajsh/bh/schww.html" },
+      { label: "JILA, Andrew Hamilton: Limits of idealized black-hole extensions", url: "https://jila.colorado.edu/~ajsh/insidebh/rn.html" },
+      { label: "Bianchi and colleagues: A speculative white-hole remnant model", url: "https://arxiv.org/abs/1802.04264" }
+    ],
+    relatedPaths: [
+      { label: "What is inside a black hole?", href: "/guides/what-is-inside-a-black-hole" },
+      { label: "Are wormholes real?", href: "/guides/are-wormholes-real" },
+      { label: "Can black holes evaporate?", href: "/guides/can-black-holes-evaporate" }
+    ]
+  },
+  {
+    slug: "can-light-orbit-a-black-hole", publishedAt: "2026-11-26",
+    title: "Can Light Orbit a Black Hole?",
+    description: "Light can follow circular paths outside a black hole, but those photon orbits are unstable. Learn how the photon sphere differs from the event horizon.",
+    category: "Deep Space", tags: ["Photon sphere", "Light orbits", "Black hole shadow", "Event horizon"],
+    sources: [
+      { label: "NASA: Anatomy of a black hole", url: "https://science.nasa.gov/universe/black-holes/anatomy/" },
+      { label: "JILA, Andrew Hamilton: The photon sphere", url: "https://jila.colorado.edu/~ajsh/courses/insidebh/schw.html" },
+      { label: "NASA: Visual distortions near a black hole", url: "https://science.nasa.gov/apod/visual-distortions-near-a-black-hole-and-neutron-star/" }
+    ],
+    relatedPaths: [
+      { label: "Black holes explained", href: "/guides/black-holes-explained" },
+      { label: "Why we cannot travel faster than light", href: "/guides/why-cant-we-travel-faster-than-light" },
+      { label: "When two black holes merge", href: "/guides/what-happens-when-black-holes-collide" }
+    ]
+  },
+  {
+    slug: "what-happens-when-black-holes-collide", publishedAt: "2026-11-26",
+    title: "What Happens When Two Black Holes Collide?",
+    description: "Two black holes can merge into one while releasing gravitational waves. Follow the inspiral, merger, and ringdown, and discover where the missing mass goes.",
+    category: "Deep Space", tags: ["Black hole merger", "Gravitational waves", "LIGO", "GW150914"],
+    sources: [
+      { label: "LIGO: First gravitational-wave detection", url: "https://www.ligo.caltech.edu/page/press-release-gw150914" },
+      { label: "LIGO and Virgo: GW150914 discovery science summary", url: "https://www.ligo.caltech.edu/system/media_files/binaries/301/original/detection-science-summary.pdf" },
+      { label: "LIGO and Virgo: GW150914 discovery paper", url: "https://www.ligo.caltech.edu/system/media_files/binaries/306/original/ligo-press-kit.pdf" }
+    ],
+    relatedPaths: [
+      { label: "Gravitational waves and LIGO", href: "/guides/gravitational-waves-and-ligo" },
+      { label: "Can light orbit a black hole?", href: "/guides/can-light-orbit-a-black-hole" },
+      { label: "What happens when galaxies collide?", href: "/guides/what-happens-when-galaxies-collide" }
+    ]
+  },
+  {
+    slug: "what-is-the-oort-cloud", publishedAt: "2026-11-26",
+    title: "What Is the Oort Cloud? Have We Actually Seen It?",
+    description: "The Oort Cloud is an inferred reservoir of distant icy bodies, not a photographed shell. Learn how comet orbits reveal it and how it differs from the Kuiper Belt.",
+    category: "Solar System", tags: ["Oort Cloud", "Long-period comets", "Kuiper Belt", "Solar system boundary"],
+    sources: [
+      { label: "NASA: Oort Cloud facts", url: "https://science.nasa.gov/solar-system/oort-cloud/facts/" },
+      { label: "NASA: Oort Cloud observations and illustrations", url: "https://science.nasa.gov/solar-system/oort-cloud/" },
+      { label: "NASA: Solar system scale and regions", url: "https://science.nasa.gov/solar-system/solar-system-facts/" }
+    ],
+    relatedPaths: [
+      { label: "The Kuiper Belt is a different region", href: "/guides/what-is-the-kuiper-belt" },
+      { label: "Why comets have tails", href: "/guides/why-comets-have-tails" },
+      { label: "Why comet brightness is unpredictable", href: "/guides/why-comet-brightness-is-hard-to-predict" },
+      { label: "Astronomical units and light-years", href: "/guides/astronomical-distances-au-and-light-years" }
+    ]
+  },
+  {
+    slug: "why-do-galaxies-have-spiral-arms", publishedAt: "2026-11-26",
+    title: "Why Do Galaxies Have Spiral Arms?",
+    description: "Spiral arms are patterns in galactic disks, not rigid blades. Explore star formation, density waves, and why no single explanation fits every galaxy.",
+    category: "Deep Space", tags: ["Spiral galaxies", "Density waves", "Star formation", "Galactic structure"],
+    sources: [
+      { label: "NASA Hubble: A galactic traffic jam", url: "https://science.nasa.gov/missions/hubble/hubble-spies-galactic-traffic-jam/" },
+      { label: "NASA Hubble: The Whirlpool Galaxy and its companion", url: "https://science.nasa.gov/asset/hubble/out-of-this-whirl-the-whirlpool-galaxy-m51-and-companion-galaxy/" },
+      { label: "Sellwood and Masters: Spirals in galaxies", url: "https://arxiv.org/abs/2110.05615" }
+    ],
+    relatedPaths: [
+      { label: "Galaxies and our Milky Way", href: "/guides/galaxies-and-our-milky-way" },
+      { label: "What happens when galaxies collide?", href: "/guides/what-happens-when-galaxies-collide" },
+      { label: "How many stars are in the Milky Way?", href: "/guides/how-many-stars-in-the-milky-way" }
+    ]
+  },
+  {
+    slug: "what-is-a-white-dwarf", publishedAt: "2026-11-26",
+    title: "What Is a White Dwarf, and Why Does It Still Glow?",
+    description: "A white dwarf is a hot, dense stellar remnant, not a small ordinary star. Learn what supports it against gravity and why it can shine without steady fusion.",
+    category: "Deep Space", tags: ["White dwarfs", "Stellar remnants", "Electron degeneracy", "Stellar cooling"],
+    sources: [
+      { label: "NASA Imagine: Introduction to white dwarfs", url: "https://imagine.gsfc.nasa.gov/science/objects/dwarfs1.html" },
+      { label: "NASA Imagine: White-dwarf structure and support", url: "https://imagine.gsfc.nasa.gov/science/objects/dwarfs2.html" },
+      { label: "Tremblay and colleagues: Crystallization in cooling white dwarfs", url: "https://arxiv.org/abs/1908.00370" }
+    ],
+    relatedPaths: [
+      { label: "Planetary nebulae are not planets", href: "/guides/planetary-nebulae-not-planets" },
+      { label: "Nova versus supernova", href: "/guides/nova-vs-supernova" },
+      { label: "How brown dwarfs differ", href: "/guides/what-is-a-brown-dwarf" }
+    ]
+  },
+  {
+    slug: "how-can-ice-volcanoes-exist", publishedAt: "2026-11-26",
+    title: "How Can Ice Volcanoes Exist?",
+    description: "Ice volcanoes can erupt water-rich slush instead of molten rock. Explore cryovolcanism on Ceres and why a frozen world can still have a mobile interior.",
+    category: "Solar System", tags: ["Ice volcanoes", "Cryovolcanism", "Ceres", "Ahuna Mons"],
+    sources: [
+      { label: "NASA: Ceres' likely salty-mud cryovolcano", url: "https://www.nasa.gov/missions/nasa-discovers-lonely-mountain-on-ceres-likely-a-salty-mud-cryovolcano/" },
+      { label: "NASA JPL: Ceres' geological activity and ice", url: "https://www.jpl.nasa.gov/news/ceres-geological-activity-ice-revealed-in-new-research/" },
+      { label: "NASA Dawn: Ceres' brines and geological highlights", url: "https://science.nasa.gov/mission/dawn/toolkit/highlights/" }
+    ],
+    relatedPaths: [
+      { label: "Dwarf planets: Pluto and Ceres", href: "/guides/dwarf-planets-pluto-and-ceres" },
+      { label: "Oceans inside Europa and Enceladus", href: "/guides/europa-and-enceladus-oceans" },
+      { label: "Methane weather on Titan", href: "/guides/does-it-rain-on-titan" }
+    ]
+  },
+  {
+    slug: "does-it-rain-on-titan", publishedAt: "2026-11-26",
+    title: "Does It Rain on Titan? A Moon With Methane Weather",
+    description: "Titan has rain, rivers, and seas, but its surface weather runs on methane rather than water. Explore the evidence from Cassini and the Huygens lander.",
+    category: "Solar System", tags: ["Titan rain", "Methane cycle", "Cassini-Huygens", "Alien weather"],
+    sources: [
+      { label: "NASA: Titan facts", url: "https://science.nasa.gov/saturn/moons/titan/facts/" },
+      { label: "ESA: Rain, winds, and haze during Huygens' descent", url: "https://www.esa.int/Science_Exploration/Space_Science/Results_from_Mars_Express_and_Huygens/Rain_winds_and_haze_during_the_descent_to_Titan" },
+      { label: "NASA Cassini: Titan's climate cycle", url: "https://science.nasa.gov/missions/cassini/nine-ways-cassini-matters-no-2/" }
+    ],
+    relatedPaths: [
+      { label: "How ice volcanoes work", href: "/guides/how-can-ice-volcanoes-exist" },
+      { label: "Does Neptune have diamond rain?", href: "/guides/does-it-rain-diamonds-on-neptune" },
+      { label: "Saturn's polar hexagon", href: "/guides/why-does-saturn-have-a-hexagon" }
+    ]
+  },
+  {
+    slug: "what-is-a-magnetar", publishedAt: "2026-11-26",
+    title: "What Is a Magnetar? The Universe's Extreme Magnets",
+    description: "A magnetar is a neutron star with an exceptionally strong magnetic field. Learn how magnetic stress powers flares and how it differs from a pulsar.",
+    category: "Deep Space", tags: ["Magnetars", "Neutron stars", "Magnetic fields", "Stellar flares"],
+    sources: [
+      { label: "NASA: Neutron stars are weird", url: "https://science.nasa.gov/universe/stories/quick-reads/neutron-stars-are-weird/" },
+      { label: "NASA Hubble: Tracking a roaming magnetar", url: "https://science.nasa.gov/missions/hubble/nasas-hubble-tracks-a-roaming-magnetar-of-unknown-origin/" }
+    ],
+    relatedPaths: [
+      { label: "Neutron stars and pulsars", href: "/guides/neutron-stars-and-pulsars" },
+      { label: "Nova versus supernova", href: "/guides/nova-vs-supernova" },
+      { label: "Another kind of stellar remnant: white dwarfs", href: "/guides/what-is-a-white-dwarf" }
+    ]
+  },
+  {
+    slug: "why-do-planets-move-backwards", publishedAt: "2026-11-26",
+    title: "Why Do Planets Sometimes Move Backward in the Sky?",
+    description: "Retrograde motion is an apparent reversal against the stars, not a planet turning around. Learn why Mars loops and how to recognize the effect yourself.",
+    category: "Skywatching", tags: ["Retrograde motion", "Mars", "Planetary orbits", "Observing planets"],
+    sources: [
+      { label: "NASA: Retrograde Mars, October 2022 skywatching explanation", url: "https://science.nasa.gov/resource/whats-up-october-2022/" },
+      { label: "NASA Night Sky Network: The Red Planet", url: "https://science.nasa.gov/solar-system/skywatching/night-sky-network/jan2025-night-sky-notes/" },
+      { label: "NASA APOD: A photographic loop of Mars", url: "https://science.nasa.gov/image-article/apod-2003-december-16-retrograde-mars/" }
+    ],
+    relatedPaths: [
+      { label: "Conjunctions and opposition", href: "/guides/planets-conjunctions-and-opposition" },
+      { label: "Keep a night-sky observing log", href: "/guides/night-sky-observing-log" },
+      { label: "Why Venus actually spins backward", href: "/guides/why-does-venus-spin-backwards" }
+    ]
+  },
+  {
+    slug: "december-solstice-2026", publishedAt: "2026-11-25",
+    title: "December Solstice 2026: Date, Time, and Shortest Day",
+    description: "The December solstice is on 21 December 2026 at 20:50 UTC (02:20 IST on 22 December). See daylight hours by city and why the earliest sunset comes first.",
+    category: "Skywatching", tags: ["December solstice", "Winter solstice 2026", "Shortest day of the year", "Earliest sunset"],
+    sources: [
+      { label: "Royal Museums Greenwich: Winter solstice 2026", url: "https://www.rmg.co.uk/wintersolstice" },
+      { label: "NASA Space Place: What causes the seasons?", url: "https://spaceplace.nasa.gov/seasons/en/" },
+      { label: "timeanddate: Why the earliest sunset is not on the solstice", url: "https://www.timeanddate.com/astronomy/earliest-sunset.html" }
+    ],
+    relatedPaths: [
+      { label: "Why Earth has seasons", href: "/guides/why-earth-has-seasons" },
+      { label: "Civil, nautical, and astronomical twilight", href: "/guides/twilight-civil-nautical-astronomical" },
+      { label: "How long a day lasts on other planets", href: "/guides/how-long-is-a-day-on-each-planet" },
+      { label: "See upcoming sky events", href: "/events" }
+    ]
+  },
+  {
+    slug: "how-old-is-the-universe", publishedAt: "2026-11-25",
+    title: "How Old Is the Universe?",
+    description: "The universe is about 13.8 billion years old. Learn how the cosmic microwave background and expansion rate give that age, and why the Hubble tension matters.",
+    category: "Deep Space", tags: ["Age of the universe", "Big Bang", "Cosmic microwave background", "Hubble tension"],
+    sources: [
+      { label: "NASA: Overview of the universe's history", url: "https://science.nasa.gov/universe/overview/" },
+      { label: "ESA: Planck reveals an almost perfect universe", url: "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe" },
+      { label: "Planck Collaboration: 2018 cosmological parameters", url: "https://arxiv.org/abs/1807.06209" },
+      { label: "NASA Hubble: The Hubble constant and the tension", url: "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/" }
+    ],
+    relatedPaths: [
+      { label: "How big is the observable universe?", href: "/guides/how-big-is-the-observable-universe" },
+      { label: "Read the cosmic microwave background", href: "/guides/cosmic-microwave-background" },
+      { label: "What came before the Big Bang?", href: "/guides/what-was-before-the-big-bang" },
+      { label: "Redshift and lookback time", href: "/guides/cosmological-redshift-and-lookback-time" }
+    ]
+  },
+  {
+    slug: "how-big-is-the-observable-universe", publishedAt: "2026-11-25",
+    title: "How Big Is the Observable Universe?",
+    description: "The observable universe is about 93 billion light-years across, not 27.6 billion. Learn why expansion stretches the horizon and what lies beyond it.",
+    category: "Deep Space", tags: ["Observable universe", "Size of the universe", "Cosmic expansion", "Cosmic horizon"],
+    sources: [
+      { label: "Davis and Lineweaver: Expanding confusion about cosmic distances", url: "https://arxiv.org/abs/astro-ph/0310808" },
+      { label: "NASA: Overview of the universe's history", url: "https://science.nasa.gov/universe/overview/" },
+      { label: "NASA Hubble: The Hubble constant and the tension", url: "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/" }
+    ],
+    relatedPaths: [
+      { label: "How old is the universe?", href: "/guides/how-old-is-the-universe" },
+      { label: "What is the universe expanding into?", href: "/guides/what-is-the-universe-expanding-into" },
+      { label: "Does the universe have a center?", href: "/guides/does-the-universe-have-a-center" },
+      { label: "Understand light-years", href: "/guides/astronomical-distances-au-and-light-years" }
+    ]
+  },
+  {
+    slug: "how-hot-is-the-sun", publishedAt: "2026-11-25",
+    title: "How Hot Is the Sun? Core, Surface, and Corona",
+    description: "The Sun's core is about 15 million °C, its surface about 5,500 °C, and its corona up to 2 million °C. See why each layer has such a different temperature.",
+    category: "Solar System", tags: ["Sun temperature", "Solar core", "Photosphere", "Solar corona"],
+    sources: [
+      { label: "NASA: Sun facts", url: "https://science.nasa.gov/sun/facts/" },
+      { label: "NASA Space Place: How does the Sun produce energy?", url: "https://spaceplace.nasa.gov/sun-heat/en/" },
+      { label: "Prša and colleagues: IAU nominal values for solar properties", url: "https://arxiv.org/abs/1605.09001" }
+    ],
+    relatedPaths: [
+      { label: "How we study the Sun's interior", href: "/guides/how-do-we-know-what-is-inside-the-sun" },
+      { label: "Why the corona is hotter than the surface", href: "/guides/why-is-the-suns-corona-hotter-than-its-surface" },
+      { label: "How the Sun burns without oxygen", href: "/guides/how-does-the-sun-burn-without-oxygen" },
+      { label: "What color is the Sun?", href: "/guides/what-color-is-the-sun" },
+      { label: "Energy's slow escape from the Sun", href: "/guides/how-long-does-sunlight-take-to-escape-the-sun" }
+    ]
+  },
+  {
+    slug: "how-long-does-it-take-to-get-to-mars", publishedAt: "2026-11-25",
+    title: "How Long Does It Take to Get to Mars?",
+    description: "Most Mars missions take about seven to ten months. Learn why spacecraft follow a curved path, why launch windows open every 26 months, and what speeds a trip.",
+    category: "Missions", tags: ["Mars travel time", "Mars launch windows", "Transfer orbits", "Perseverance"],
+    sources: [
+      { label: "NASA: How long does it take to get to the Moon, Mars, and Jupiter?", url: "https://www.nasa.gov/directorates/smd/how-long-does-it-take-to-get-to-the-moon-mars-jupiter-we-asked-a-nasa-expert-episode-51/" },
+      { label: "NASA: Mars 2020 Perseverance mission", url: "https://science.nasa.gov/mission/mars-2020-perseverance/" },
+      { label: "NASA Houston We Have a Podcast: Mars is hard", url: "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/mars-is-hard-heres-why-2/" }
+    ],
+    relatedPaths: [
+      { label: "Why Mars looks red", href: "/guides/mars-red-color-and-observing" },
+      { label: "How gravity assists work", href: "/guides/gravity-assists-and-spacecraft-flybys" },
+      { label: "Launch windows and countdowns", href: "/guides/rocket-launch-windows-and-countdowns" },
+      { label: "Why signals from Mars are delayed", href: "/guides/deep-space-communication-and-light-delay" }
+    ]
+  },
+  {
+    slug: "how-far-away-is-the-moon", publishedAt: "2026-11-25",
+    title: "How Far Away Is the Moon? Distance and Travel Time",
+    description: "The Moon averages 384,400 km (238,855 miles) from Earth. See its closest and farthest distances and how long astronauts take to get there.",
+    category: "Moon", tags: ["Distance to the Moon", "Perigee and apogee", "Travel time to the Moon", "Apollo 11"],
+    sources: [
+      { label: "NASA: Moon facts", url: "https://science.nasa.gov/moon/facts/" },
+      { label: "NASA: Supermoons, perigee, and apogee", url: "https://science.nasa.gov/moon/supermoons/" },
+      { label: "NASA: Apollo 11 mission", url: "https://www.nasa.gov/mission/apollo-11/" },
+      { label: "NASA: The Apollo experiment that keeps on giving", url: "https://www.nasa.gov/missions/apollo/apollo-11/the-apollo-experiment-that-keeps-on-giving/" }
+    ],
+    relatedPaths: [
+      { label: "Check the Moon's distance and phase now", href: "/moon" },
+      { label: "Why the Moon is moving away", href: "/guides/why-is-the-moon-moving-away" },
+      { label: "Supermoons and the Moon illusion", href: "/guides/moon-illusion-and-supermoons" },
+      { label: "Can you see the Apollo landing sites?", href: "/guides/can-you-see-apollo-landing-sites-from-earth" }
+    ]
+  },
+  {
+    slug: "how-many-stars-in-the-milky-way", publishedAt: "2026-11-25",
+    title: "How Many Stars Are in the Milky Way?",
+    description: "The Milky Way holds roughly 100 to 400 billion stars. Learn why no one can count them directly, how the estimate is made, and what Gaia has measured.",
+    category: "Deep Space", tags: ["Milky Way", "Number of stars", "Gaia", "Red dwarfs"],
+    sources: [
+      { label: "NASA Imagine the Universe: The Milky Way galaxy", url: "https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html" },
+      { label: "NASA Goddard Blueshift: How many stars are in the Milky Way?", url: "https://asd.gsfc.nasa.gov/blueshift/?p=7791" },
+      { label: "ESA: Gaia Data Release 3", url: "https://www.cosmos.esa.int/web/gaia/dr3" }
+    ],
+    relatedPaths: [
+      { label: "Galaxies and our Milky Way", href: "/guides/galaxies-and-our-milky-way" },
+      { label: "How many stars can you see at night?", href: "/guides/how-many-stars-can-you-see-at-night" },
+      { label: "Best time to see the Milky Way", href: "/guides/best-time-to-see-milky-way" },
+      { label: "What happens when galaxies collide?", href: "/guides/what-happens-when-galaxies-collide" }
+    ]
+  },
+  {
+    slug: "how-many-stars-can-you-see-at-night", publishedAt: "2026-11-25",
+    title: "How Many Stars Can You See at Night?",
+    description: "A dark sky can show a few thousand stars to the naked eye; a city may show a few dozen. See where those numbers come from and how to see more tonight.",
+    category: "Skywatching", tags: ["Naked-eye stars", "Light pollution", "Limiting magnitude", "Dark skies"],
+    sources: [
+      { label: "Yale Bright Star Catalogue, 5th revised edition (CDS)", url: "https://cdsarc.cds.unistra.fr/viz-bin/cat/V/50" },
+      { label: "NOIRLab: Stars disappear before our eyes, citizen scientists report", url: "https://noirlab.edu/public/news/noirlab2302/" }
+    ],
+    relatedPaths: [
+      { label: "Light pollution and dark skies", href: "/guides/light-pollution-and-dark-skies" },
+      { label: "The stellar magnitude scale", href: "/guides/stellar-magnitudes-and-brightness" },
+      { label: "Why stars fade near the horizon", href: "/guides/airmass-and-atmospheric-extinction" },
+      { label: "How many stars are in the Milky Way?", href: "/guides/how-many-stars-in-the-milky-way" }
+    ]
+  },
+  {
+    slug: "closest-star-to-earth", publishedAt: "2026-11-25",
+    title: "What Is the Closest Star to Earth?",
+    description: "After the Sun, the closest star is Proxima Centauri, about 4.25 light-years away. Meet the Alpha Centauri system, its planet, and how long a trip would take.",
+    category: "Deep Space", tags: ["Closest star", "Proxima Centauri", "Alpha Centauri", "Nearest stars"],
+    sources: [
+      { label: "NASA Imagine the Universe: The nearest neighbor star", url: "https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html" },
+      { label: "ESO: Planet found in habitable zone around nearest star", url: "https://www.eso.org/public/news/eso1629/" },
+      { label: "NASA: Proxima Centauri b", url: "https://science.nasa.gov/exoplanet-catalog/proxima-centauri-b/" }
+    ],
+    relatedPaths: [
+      { label: "Measure star distances with parallax", href: "/guides/stellar-parallax-and-distance" },
+      { label: "Understand light-years", href: "/guides/astronomical-distances-au-and-light-years" },
+      { label: "How we find exoplanets", href: "/guides/how-we-find-exoplanets" },
+      { label: "Are the stars we see already dead?", href: "/guides/are-the-stars-we-see-already-dead" }
+    ]
+  },
+  {
+    slug: "how-long-is-a-day-on-each-planet", publishedAt: "2026-11-25",
+    title: "How Long Is a Day on Each Planet?",
+    description: "Days range from under 10 hours on Jupiter to about 176 Earth days on Mercury. Compare every planet's rotation and solar day in one table.",
+    category: "Solar System", tags: ["Day length on planets", "Rotation period", "Solar day", "Sidereal day"],
+    sources: [
+      { label: "NASA NSSDC: Planetary fact sheet", url: "https://nssdc.gsfc.nasa.gov/planetary/factsheet/" },
+      { label: "NASA: Scientists finally know what time it is on Saturn", url: "https://science.nasa.gov/solar-system/planets/saturn/scientists-finally-know-what-time-it-is-on-saturn/" },
+      { label: "NASA: Hubble determines Uranus' rotation rate", url: "https://science.nasa.gov/missions/hubble/hubble-helps-determine-uranus-rotation-rate-with-unprecedented-precision/" }
+    ],
+    relatedPaths: [
+      { label: "Why Venus spins backwards", href: "/guides/why-does-venus-spin-backwards" },
+      { label: "Why Uranus is tilted sideways", href: "/guides/why-is-uranus-tilted-sideways" },
+      { label: "Why we cannot feel Earth spinning", href: "/guides/why-cant-we-feel-earth-spinning" },
+      { label: "December solstice 2026", href: "/guides/december-solstice-2026" }
+    ]
+  },
+  {
     slug: "what-does-space-smell-like", publishedAt: "2026-11-22",
     title: "What Does Space Smell Like?",
     description: "Astronauts report a metallic smell after spacewalks, but they are not sniffing a vacuum. Explore what they actually smell and what remains uncertain.",
@@ -31,6 +1166,7 @@ const entries: GuideEntry[] = [
       { label: "NASA SVS: Revisiting Apollo landing sites", url: "https://svs.gsfc.nasa.gov/31052/" }
     ],
     relatedPaths: [
+      { label: "How long lunar footprints last", href: "/guides/how-long-do-footprints-last-on-the-moon" },
       { label: "Plan your first lunar observation", href: "/guides/how-to-observe-the-moon" },
       { label: "How telescope field of view works", href: "/guides/telescope-field-of-view" },
       { label: "Read real space images carefully", href: "/guides/how-to-read-space-images" },
@@ -80,6 +1216,7 @@ const entries: GuideEntry[] = [
       { label: "NASA Glenn: What is microgravity?", url: "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/" }
     ],
     relatedPaths: [
+      { label: "How astronauts drink water", href: "/guides/how-do-astronauts-drink-water" },
       { label: "Why astronauts float despite Earth's gravity", href: "/guides/why-astronauts-float-in-microgravity" },
       { label: "What astronauts mean by the smell of space", href: "/guides/what-does-space-smell-like" },
       { label: "Does time pass differently in space?", href: "/guides/does-time-pass-differently-in-space" }
@@ -96,6 +1233,7 @@ const entries: GuideEntry[] = [
       { label: "Fermilab: Is relativistic mass real?", url: "https://www.youtube.com/watch?v=LTJauaefTZM" }
     ],
     relatedPaths: [
+      { label: "What antimatter really is", href: "/guides/what-is-antimatter" },
       { label: "How time changes in space", href: "/guides/does-time-pass-differently-in-space" },
       { label: "Are wormholes real?", href: "/guides/are-wormholes-real" },
       { label: "What cosmic expansion means", href: "/guides/what-is-the-universe-expanding-into" }
@@ -130,7 +1268,8 @@ const entries: GuideEntry[] = [
     relatedPaths: [
       { label: "How astronomers find exoplanets", href: "/guides/how-we-find-exoplanets" },
       { label: "What the habitable zone means", href: "/guides/what-the-habitable-zone-means" },
-      { label: "Light and astronomical distances", href: "/guides/astronomical-distances-au-and-light-years" }
+      { label: "Light and astronomical distances", href: "/guides/astronomical-distances-au-and-light-years" },
+      { label: "Brown dwarf or planet?", href: "/guides/what-is-a-brown-dwarf" }
     ]
   },
   {
@@ -194,6 +1333,7 @@ const entries: GuideEntry[] = [
       { label: "NASA: Sun facts", url: "https://science.nasa.gov/sun/facts/" }
     ],
     relatedPaths: [
+      { label: "How hot is the Sun, layer by layer?", href: "/guides/how-hot-is-the-sun" },
       { label: "How the Sun produces energy", href: "/guides/how-does-the-sun-burn-without-oxygen" },
       { label: "Why sunlight takes time to escape", href: "/guides/how-long-does-sunlight-take-to-escape-the-sun" },
       { label: "Solar flares versus CMEs", href: "/guides/solar-flares-versus-coronal-mass-ejections" }
@@ -258,6 +1398,7 @@ const entries: GuideEntry[] = [
       { label: "Research: Atmospheric tides and planetary rotation", url: "https://arxiv.org/abs/1611.05678" }
     ],
     relatedPaths: [
+      { label: "How long is a day on each planet?", href: "/guides/how-long-is-a-day-on-each-planet" },
       { label: "Why Uranus is tilted", href: "/guides/why-is-uranus-tilted-sideways" },
       { label: "Venus in the evening sky", href: "/guides/venus-morning-evening-star-and-phases" },
       { label: "Why Venus is so hot", href: "/guides/why-is-venus-hotter-than-mercury" }
@@ -290,6 +1431,7 @@ const entries: GuideEntry[] = [
       { label: "NASA: Mars facts", url: "https://science.nasa.gov/mars/facts/" }
     ],
     relatedPaths: [
+      { label: "Why Earth's sky is blue", href: "/guides/why-is-earths-sky-blue" },
       { label: "Why Mars looks red", href: "/guides/mars-red-color-and-observing" },
       { label: "How to read space image colors", href: "/guides/how-to-read-space-images" },
       { label: "What color is the Sun?", href: "/guides/what-color-is-the-sun" }
@@ -373,7 +1515,8 @@ const entries: GuideEntry[] = [
     relatedPaths: [
       { label: "Does the Moon have an atmosphere?", href: "/guides/does-the-moon-have-an-atmosphere" },
       { label: "Lunar seas and highlands", href: "/guides/lunar-maria-and-highlands" },
-      { label: "Observe lunar craters", href: "/guides/how-to-observe-the-moon" }
+      { label: "Observe lunar craters", href: "/guides/how-to-observe-the-moon" },
+      { label: "What causes moonquakes?", href: "/guides/does-the-moon-have-moonquakes" }
     ]
   },
   {
@@ -387,9 +1530,11 @@ const entries: GuideEntry[] = [
       { label: "NASA: The solar wind and the Moon", url: "https://science.nasa.gov/moon/solar-wind/" }
     ],
     relatedPaths: [
+      { label: "Why lunar dust is dangerous", href: "/guides/why-is-moon-dust-dangerous" },
       { label: "Why the Moon has craters", href: "/guides/why-does-the-moon-have-so-many-craters" },
       { label: "How Mercury can have ice", href: "/guides/how-can-mercury-have-ice" },
-      { label: "Why sound needs a medium", href: "/guides/can-sound-travel-through-space" }
+      { label: "Why sound needs a medium", href: "/guides/can-sound-travel-through-space" },
+      { label: "Why the Moon has signs of rust", href: "/guides/why-is-the-moon-rusting" }
     ]
   },
   {
@@ -405,7 +1550,8 @@ const entries: GuideEntry[] = [
     relatedPaths: [
       { label: "The Moon's thin exosphere", href: "/guides/does-the-moon-have-an-atmosphere" },
       { label: "Why Venus is hotter than Mercury", href: "/guides/why-is-venus-hotter-than-mercury" },
-      { label: "How to observe Mercury", href: "/guides/how-to-see-mercury" }
+      { label: "How to observe Mercury", href: "/guides/how-to-see-mercury" },
+      { label: "Mercury's faint sodium tail", href: "/guides/why-does-mercury-have-a-tail" }
     ]
   },
   {
@@ -434,7 +1580,8 @@ const entries: GuideEntry[] = [
       { label: "NASA: Moon Viewing Tips", url: "https://science.nasa.gov/moon/viewing-tips/" },
       { label: "NASA: Moon Facts", url: "https://science.nasa.gov/moon/facts/" }
     ],
-    relatedPaths: [{ label: "Check lunar conditions", href: "/moon" }, { label: "Understand lunar phases", href: "/guides/understanding-moon-phases" }, { label: "Can a telescope show Apollo hardware?", href: "/guides/can-you-see-apollo-landing-sites-from-earth" }]
+    relatedPaths: [
+      { label: "Why the Moon can look upside down", href: "/guides/why-does-the-moon-look-upside-down" },{ label: "Check lunar conditions", href: "/moon" }, { label: "Understand lunar phases", href: "/guides/understanding-moon-phases" }, { label: "Can a telescope show Apollo hardware?", href: "/guides/can-you-see-apollo-landing-sites-from-earth" }]
   },
   {
     slug: "moonrise-moonset-and-local-time",
@@ -514,7 +1661,7 @@ const entries: GuideEntry[] = [
       { label: "NASA: Planetary Alignments and Planet Parades", url: "https://science.nasa.gov/solar-system/skywatching/planetary-alignments-and-planet-parades/" },
       { label: "NASA: Skywatching", url: "https://science.nasa.gov/skywatching/" }
     ],
-    relatedPaths: [{ label: "Find upcoming conjunctions", href: "/events" }, { label: "Read a star chart", href: "/guides/constellations-and-star-charts" }]
+    relatedPaths: [{ label: "Why planets appear to move backward", href: "/guides/why-do-planets-move-backwards" }, { label: "Find upcoming conjunctions", href: "/events" }, { label: "Read a star chart", href: "/guides/constellations-and-star-charts" }]
   },
   {
     slug: "constellations-and-star-charts",
@@ -528,7 +1675,8 @@ const entries: GuideEntry[] = [
       { label: "NASA Space Place: What Are Constellations?", url: "https://spaceplace.nasa.gov/constellations/en/" },
       { label: "NASA StarChild: What Are Constellations?", url: "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question9.html" }
     ],
-    relatedPaths: [{ label: "Explore sky events", href: "/events" }, { label: "Understand light pollution", href: "/guides/light-pollution-and-dark-skies" }]
+    relatedPaths: [
+      { label: "How stars get their names", href: "/guides/how-do-stars-get-their-names" },{ label: "Explore sky events", href: "/events" }, { label: "Understand light pollution", href: "/guides/light-pollution-and-dark-skies" }]
   },
   {
     slug: "light-pollution-and-dark-skies",
@@ -542,7 +1690,7 @@ const entries: GuideEntry[] = [
       { label: "US National Park Service: Light Pollution", url: "https://www.nps.gov/subjects/nightskies/lightpollution.htm" },
       { label: "US National Park Service: Outdoor Lighting Principles", url: "https://www.nps.gov/subjects/nightskies/outdoor-lighting-principles.htm" }
     ],
-    relatedPaths: [{ label: "Check the Moon before observing", href: "/moon" }, { label: "Plan a meteor-shower session", href: "/guides/how-to-watch-a-meteor-shower" }]
+    relatedPaths: [{ label: "How many stars can you see at night?", href: "/guides/how-many-stars-can-you-see-at-night" }, { label: "Check the Moon before observing", href: "/moon" }, { label: "Plan a meteor-shower session", href: "/guides/how-to-watch-a-meteor-shower" }]
   },
   {
     slug: "binoculars-for-stargazing",
@@ -586,7 +1734,9 @@ const entries: GuideEntry[] = [
       { label: "NASA Space Place: What Causes the Seasons?", url: "https://spaceplace.nasa.gov/seasons/en/" },
       { label: "US Naval Observatory: Length of Day and Night at the Equinoxes", url: "https://aa.usno.navy.mil/faq/equinoxes" }
     ],
-    relatedPaths: [{ label: "Find seasonal sky events", href: "/events" }, { label: "Learn to read a star chart", href: "/guides/constellations-and-star-charts" }]
+    relatedPaths: [
+      { label: "The Sun's figure-eight analemma", href: "/guides/why-does-the-sun-make-a-figure-eight" },
+      { label: "Why we have leap years", href: "/guides/why-do-we-have-leap-years" },{ label: "December solstice 2026: date and time", href: "/guides/december-solstice-2026" }, { label: "Find seasonal sky events", href: "/events" }, { label: "Learn to read a star chart", href: "/guides/constellations-and-star-charts" }]
   },
   {
     slug: "auroras-and-space-weather",
@@ -601,7 +1751,8 @@ const entries: GuideEntry[] = [
       { label: "NOAA Space Weather Prediction Center: Aurora Tutorial and Forecasting", url: "https://www.spaceweather.gov/content/aurora-tutorial" },
       { label: "NASA: Guide to Finding and Photographing Auroras", url: "https://science.nasa.gov/feature/nasas-guide-to-finding-and-photographing-auroras/" }
     ],
-    relatedPaths: [{ label: "Read space science briefs", href: "/briefs" }, { label: "Find a darker observing spot", href: "/guides/light-pollution-and-dark-skies" }]
+    relatedPaths: [
+      { label: "What the solar wind is", href: "/guides/what-is-the-solar-wind" },{ label: "Read space science briefs", href: "/briefs" }, { label: "Find a darker observing spot", href: "/guides/light-pollution-and-dark-skies" }]
   },
   {
     slug: "asteroids-comets-and-meteorites",
@@ -615,7 +1766,8 @@ const entries: GuideEntry[] = [
       { label: "NASA: Asteroids, Comets and Meteors Facts", url: "https://science.nasa.gov/asteroids-comets-meteors/facts/" },
       { label: "NASA: Meteors and Meteorites", url: "https://science.nasa.gov/solar-system/meteors-meteorites/" }
     ],
-    relatedPaths: [{ label: "Understand near-Earth objects", href: "/guides/what-is-a-near-earth-object" }, { label: "Open Asteroid Watch", href: "/asteroids" }]
+    relatedPaths: [
+      { label: "Meteorites from Mars", href: "/guides/can-meteorites-come-from-mars" },{ label: "Understand near-Earth objects", href: "/guides/what-is-a-near-earth-object" }, { label: "Open Asteroid Watch", href: "/asteroids" }]
   },
   {
     slug: "why-comets-have-tails",
@@ -630,7 +1782,8 @@ const entries: GuideEntry[] = [
       { label: "NASA Space Place: What Is a Comet?", url: "https://spaceplace.nasa.gov/comets/en/" },
       { label: "NASA APOD: Comet Pons-Brooks and Opposing Tails", url: "https://science.nasa.gov/image-article/apod-2024-june-4-comet-pons-brooks-develops-opposing-tails/" }
     ],
-    relatedPaths: [{ label: "Read astronomy briefs", href: "/briefs" }, { label: "Compare comets and meteors", href: "/guides/asteroids-comets-and-meteorites" }]
+    relatedPaths: [
+      { label: "When a comet looks like an asteroid", href: "/guides/can-a-comet-look-like-an-asteroid" },{ label: "The Oort Cloud's distant comet reservoir", href: "/guides/what-is-the-oort-cloud" }, { label: "Read astronomy briefs", href: "/briefs" }, { label: "Compare comets and meteors", href: "/guides/asteroids-comets-and-meteorites" }]
   },
   {
     slug: "astronomical-distances-au-and-light-years",
@@ -700,11 +1853,14 @@ const entries: GuideEntry[] = [
       { label: "NASA: What Is the Universe?", url: "https://science.nasa.gov/exoplanets/what-is-the-universe/" }
     ],
     relatedPaths: [
+      { label: "Seeing the Milky Way from inside", href: "/guides/how-can-we-see-the-milky-way-from-inside" },
+      { label: "How many stars are in the Milky Way?", href: "/guides/how-many-stars-in-the-milky-way" },
       { label: "What happens when galaxies collide?", href: "/guides/what-happens-when-galaxies-collide" },
       { label: "Dark matter vs. dark energy", href: "/guides/dark-matter-vs-dark-energy" },
       { label: "Does the universe have a center?", href: "/guides/does-the-universe-have-a-center" },
       { label: "Understand astronomical distances", href: "/guides/astronomical-distances-au-and-light-years" },
-      { label: "Explore galaxy images", href: "/gallery" }
+      { label: "Explore galaxy images", href: "/gallery" },
+      { label: "Why galaxies have spiral arms", href: "/guides/why-do-galaxies-have-spiral-arms" }
     ]
   },
   {
@@ -719,7 +1875,8 @@ const entries: GuideEntry[] = [
       { label: "NASA: How We Find and Characterize Exoplanets", url: "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/" },
       { label: "NASA: 10 Steps to Confirm a Planet Around Another Star", url: "https://science.nasa.gov/universe/exoplanets/10-steps-to-confirm-a-planet-around-another-star/" }
     ],
-    relatedPaths: [{ label: "Read discovery briefs", href: "/briefs" }, { label: "Understand habitable zones", href: "/guides/what-the-habitable-zone-means" }]
+    relatedPaths: [
+      { label: "Do all stars have planets?", href: "/guides/do-all-stars-have-planets" },{ label: "Planets that orbit two stars", href: "/guides/can-a-planet-orbit-two-stars" }, { label: "Read discovery briefs", href: "/briefs" }, { label: "Understand habitable zones", href: "/guides/what-the-habitable-zone-means" }]
   },
   {
     slug: "what-the-habitable-zone-means",
@@ -768,7 +1925,9 @@ const entries: GuideEntry[] = [
       { label: "NASA: About Webb Images", url: "https://science.nasa.gov/mission/webb/multimedia/about-webb-images/" },
       { label: "NASA: Webb Image Galleries", url: "https://science.nasa.gov/mission/webb/multimedia/images/" }
     ],
-    relatedPaths: [{ label: "Recognize Webb's diffraction spikes", href: "/guides/why-webb-stars-have-eight-spikes" }, { label: "Practice in the gallery", href: "/gallery" }, { label: "Compare Webb and Hubble", href: "/guides/webb-and-hubble-compared" }]
+    relatedPaths: [
+      { label: "How to recognize a light echo", href: "/guides/what-is-a-light-echo" },
+      { label: "Can you see the Great Wall from space?", href: "/guides/can-you-see-great-wall-from-space" },{ label: "Recognize Webb's diffraction spikes", href: "/guides/why-webb-stars-have-eight-spikes" }, { label: "Why stars disappear in spacecraft photos", href: "/guides/why-no-stars-in-space-photos" }, { label: "Practice in the gallery", href: "/gallery" }, { label: "Compare Webb and Hubble", href: "/guides/webb-and-hubble-compared" }]
   },
   {
     slug: "rocket-launch-windows-and-countdowns",
@@ -782,7 +1941,9 @@ const entries: GuideEntry[] = [
       { label: "NASA: Basics of Space Flight, Chapter 14 - Launch", url: "https://science.nasa.gov/learn/basics-of-space-flight/chapter14-1/" },
       { label: "NASA: Artemis II Press Kit, Countdown Procedures", url: "https://www.nasa.gov/artemis-ii-press-kit/" }
     ],
-    relatedPaths: [{ label: "See upcoming launches", href: "/events" }, { label: "Understand UTC conversion", href: "/guides/moonrise-moonset-and-local-time" }]
+    relatedPaths: [
+      { label: "Why launch pads use water", href: "/guides/why-do-launch-pads-use-so-much-water" },
+      { label: "Why rockets curve after launch", href: "/guides/why-do-rockets-curve-after-launch" },{ label: "How long it takes to get to Mars", href: "/guides/how-long-does-it-take-to-get-to-mars" }, { label: "See upcoming launches", href: "/events" }, { label: "Understand UTC conversion", href: "/guides/moonrise-moonset-and-local-time" }]
   },
   {
     slug: "orbits-and-lagrange-points",
@@ -897,7 +2058,8 @@ const entries: GuideEntry[] = [
       { label: "NASA JPL CNEOS: Sentry Introduction", url: "https://cneos.jpl.nasa.gov/sentry/intro.html" },
       { label: "NASA: DART", url: "https://science.nasa.gov/planetary-defense-dart/" }
     ],
-    relatedPaths: [{ label: "Understand near-Earth objects", href: "/guides/what-is-a-near-earth-object" }, { label: "Open Asteroid Watch", href: "/asteroids" }]
+    relatedPaths: [
+      { label: "Why asteroids have moons", href: "/guides/why-do-some-asteroids-have-moons" },{ label: "Understand near-Earth objects", href: "/guides/what-is-a-near-earth-object" }, { label: "Open Asteroid Watch", href: "/asteroids" }]
   },
   {
     slug: "isro-science-missions-and-instruments", publishedAt: "2026-10-27",
@@ -943,7 +2105,7 @@ const entries: GuideEntry[] = [
       { label: "Las Cumbres Observatory: Absolute Magnitude", url: "https://lco.global/spacebook/distance/what-absolute-magnitude/" },
       { label: "Gaia Collaboration: Using Gaia Parallaxes", url: "https://doi.org/10.1051/0004-6361/201832964" }
     ],
-    relatedPaths: [{ label: "Understand astronomical distances", href: "/guides/astronomical-distances-au-and-light-years" }, { label: "Read the magnitude scale", href: "/guides/stellar-magnitudes-and-brightness" }]
+    relatedPaths: [{ label: "What is the closest star to Earth?", href: "/guides/closest-star-to-earth" }, { label: "Understand astronomical distances", href: "/guides/astronomical-distances-au-and-light-years" }, { label: "Read the magnitude scale", href: "/guides/stellar-magnitudes-and-brightness" }]
   },
   {
     slug: "open-and-globular-star-clusters", publishedAt: "2026-10-27",
@@ -965,7 +2127,8 @@ const entries: GuideEntry[] = [
       { label: "NASA: Jupiter Facts", url: "https://science.nasa.gov/jupiter/jupiter-facts/" },
       { label: "NASA: Jupiter's Moons", url: "https://science.nasa.gov/jupiter/jupiter-moons/" }
     ],
-    relatedPaths: [{ label: "Check upcoming sky events", href: "/events" }, { label: "Understand opposition", href: "/guides/planets-conjunctions-and-opposition" }]
+    relatedPaths: [
+      { label: "Why Io has so many volcanoes", href: "/guides/why-does-io-have-so-many-volcanoes" },{ label: "Why Jupiter has stripes", href: "/guides/why-does-jupiter-have-stripes" }, { label: "Check upcoming sky events", href: "/events" }, { label: "Understand opposition", href: "/guides/planets-conjunctions-and-opposition" }]
   },
   {
     slug: "saturn-rings-and-changing-views", publishedAt: "2026-10-27",
@@ -976,7 +2139,7 @@ const entries: GuideEntry[] = [
       { label: "NASA: Saturn Facts", url: "https://science.nasa.gov/saturn/facts/" },
       { label: "NASA Space Place: Saturn", url: "https://spaceplace.nasa.gov/all-about-saturn/en/" }
     ],
-    relatedPaths: [{ label: "Check telescope fundamentals", href: "/guides/telescope-basics-aperture-and-magnification" }, { label: "Understand atmospheric seeing", href: "/guides/why-stars-twinkle-and-seeing" }]
+    relatedPaths: [{ label: "Saturn's north-polar hexagon", href: "/guides/why-does-saturn-have-a-hexagon" }, { label: "Check telescope fundamentals", href: "/guides/telescope-basics-aperture-and-magnification" }, { label: "Understand atmospheric seeing", href: "/guides/why-stars-twinkle-and-seeing" }]
   },
   {
     slug: "venus-morning-evening-star-and-phases", publishedAt: "2026-10-27",
@@ -999,9 +2162,11 @@ const entries: GuideEntry[] = [
       { label: "NASA Space Place: Mars", url: "https://spaceplace.nasa.gov/all-about-mars/en/" }
     ],
     relatedPaths: [
+      { label: "Why Olympus Mons is so big", href: "/guides/why-is-olympus-mons-so-big" },
       { label: "Why sunsets are blue on Mars", href: "/guides/why-are-sunsets-blue-on-mars" },
       { label: "Learn about opposition", href: "/guides/planets-conjunctions-and-opposition" },
-      { label: "Read the limits of magnification", href: "/guides/telescope-basics-aperture-and-magnification" }
+      { label: "Read the limits of magnification", href: "/guides/telescope-basics-aperture-and-magnification" },
+      { label: "How Mars lost much of its atmosphere", href: "/guides/how-did-mars-lose-its-atmosphere" }
     ]
   },
   {
@@ -1026,6 +2191,7 @@ const entries: GuideEntry[] = [
       { label: "NASA: Delay/Disruption Tolerant Networking", url: "https://www.nasa.gov/communicating-with-missions/delay-disruption-tolerant-networking/" }
     ],
     relatedPaths: [
+      { label: "Power far from the Sun", href: "/guides/how-do-spacecraft-get-power-far-from-sun" },
       { label: "Can sound travel through space?", href: "/guides/can-sound-travel-through-space" },
       { label: "Learn light-travel distances", href: "/guides/astronomical-distances-au-and-light-years" },
       { label: "Follow mission events", href: "/events" }
@@ -1040,7 +2206,8 @@ const entries: GuideEntry[] = [
       { label: "NASA Glenn: What Is Microgravity?", url: "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/" },
       { label: "NASA: Microgravity for Students", url: "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/" }
     ],
-    relatedPaths: [{ label: "Explore orbital motion", href: "/guides/orbits-and-lagrange-points" }, { label: "Spot an orbiting station", href: "/guides/how-to-spot-the-space-station" }, { label: "Why astronauts grow taller", href: "/guides/why-do-astronauts-grow-taller-in-space" }]
+    relatedPaths: [
+      { label: "How astronauts sleep", href: "/guides/how-do-astronauts-sleep" },{ label: "Explore orbital motion", href: "/guides/orbits-and-lagrange-points" }, { label: "Spot an orbiting station", href: "/guides/how-to-spot-the-space-station" }, { label: "Why astronauts grow taller", href: "/guides/why-do-astronauts-grow-taller-in-space" }]
   },
   {
     slug: "solar-flares-versus-coronal-mass-ejections", publishedAt: "2026-10-27",
@@ -1077,7 +2244,8 @@ const entries: GuideEntry[] = [
       { label: "Will the Sun become a black hole?", href: "/guides/will-the-sun-become-a-black-hole" },
       { label: "Why are there no green stars?", href: "/guides/why-are-there-no-green-stars" },
       { label: "Understand stellar life cycles", href: "/guides/how-stars-are-born-and-die" },
-      { label: "Read image colors", href: "/guides/how-to-read-space-images" }
+      { label: "Read image colors", href: "/guides/how-to-read-space-images" },
+      { label: "Why a white-dwarf remnant still glows", href: "/guides/what-is-a-white-dwarf" }
     ]
   },
   {
@@ -1122,7 +2290,8 @@ const entries: GuideEntry[] = [
       { label: "ESO: La Silla Extinction Coefficients", url: "https://www.eso.org/sci/observing/tools/Extinction.html" },
       { label: "AAVSO: DSLR Observing Manual", url: "https://www.aavso.org/sites/default/files/publications_files/dslr_manual/AAVSO_DSLR_Observing_Manual_V1-4.pdf" }
     ],
-    relatedPaths: [{ label: "Distinguish seeing from transparency", href: "/guides/why-stars-twinkle-and-seeing" }, { label: "Read stellar magnitudes", href: "/guides/stellar-magnitudes-and-brightness" }]
+    relatedPaths: [
+      { label: "Why the setting Sun looks flattened", href: "/guides/why-does-the-sun-look-flattened-at-sunset" },{ label: "Distinguish seeing from transparency", href: "/guides/why-stars-twinkle-and-seeing" }, { label: "Read stellar magnitudes", href: "/guides/stellar-magnitudes-and-brightness" }]
   },
   {
     slug: "lunar-and-asteroid-occultations", publishedAt: "2026-11-09",
@@ -1156,7 +2325,8 @@ const entries: GuideEntry[] = [
       { label: "NASA: Moon Phases", url: "https://science.nasa.gov/moon/moon-phases/" },
       { label: "NASA: Moon Fact Sheet", url: "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html" }
     ],
-    relatedPaths: [{ label: "See how libration shifts the view", href: "/guides/lunar-libration" }, { label: "Understand the phases", href: "/guides/understanding-moon-phases" }]
+    relatedPaths: [
+      { label: "How hot and cold the Moon gets", href: "/guides/how-hot-and-cold-is-the-moon" },{ label: "See how libration shifts the view", href: "/guides/lunar-libration" }, { label: "Understand the phases", href: "/guides/understanding-moon-phases" }]
   },
   {
     slug: "lunar-maria-and-highlands", publishedAt: "2026-11-09",
@@ -1182,7 +2352,8 @@ const entries: GuideEntry[] = [
     relatedPaths: [
       { label: "Why Pluto has a heart-shaped region", href: "/guides/why-does-pluto-have-a-heart" },
       { label: "Understand asteroid and comet differences", href: "/guides/asteroids-comets-and-meteorites" },
-      { label: "Meet the ice giants", href: "/guides/uranus-and-neptune-ice-giants" }
+      { label: "Meet the ice giants", href: "/guides/uranus-and-neptune-ice-giants" },
+      { label: "How ice volcanoes work on Ceres", href: "/guides/how-can-ice-volcanoes-exist" }
     ]
   },
   {
@@ -1195,7 +2366,7 @@ const entries: GuideEntry[] = [
       { label: "NASA: Neptune Facts", url: "https://science.nasa.gov/neptune/neptune-facts/" },
       { label: "NASA: Color and Haze on the Ice Giants", url: "https://science.nasa.gov/solar-system/why-uranus-and-neptune-are-different-colors/" }
     ],
-    relatedPaths: [{ label: "Read a space image", href: "/guides/how-to-read-space-images" }, { label: "Compare with Saturn", href: "/guides/saturn-rings-and-changing-views" }]
+    relatedPaths: [{ label: "The evidence for diamond rain", href: "/guides/does-it-rain-diamonds-on-neptune" }, { label: "Read a space image", href: "/guides/how-to-read-space-images" }, { label: "Compare with Saturn", href: "/guides/saturn-rings-and-changing-views" }]
   },
   {
     slug: "asteroid-light-curves-and-rotation", publishedAt: "2026-11-09",
@@ -1218,7 +2389,8 @@ const entries: GuideEntry[] = [
       { label: "ISAS/JAXA: Science from Asteroid Sample Returns", url: "https://www.isas.jaxa.jp/en/topics/004280.html" },
       { label: "ISAS/JAXA: Sample Curation Archive", url: "https://darts.isas.jaxa.jp/en/missions/curation" }
     ],
-    relatedPaths: [{ label: "Read asteroid light curves", href: "/guides/asteroid-light-curves-and-rotation" }, { label: "Explore near-Earth objects", href: "/guides/what-is-a-near-earth-object" }]
+    relatedPaths: [
+      { label: "How heat shields protect returning samples", href: "/guides/why-do-spacecraft-need-heat-shields" },{ label: "Read asteroid light curves", href: "/guides/asteroid-light-curves-and-rotation" }, { label: "Explore near-Earth objects", href: "/guides/what-is-a-near-earth-object" }]
   },
   {
     slug: "read-landsat-false-color-images", publishedAt: "2026-11-09",
@@ -1241,7 +2413,8 @@ const entries: GuideEntry[] = [
       { label: "NOAA NESDIS: Why Satellites Have Different Orbits", url: "https://www.nesdis.noaa.gov/about/k-12-education/satellites-technology/why-do-satellites-have-different-orbits" },
       { label: "ESA: Spacecraft Orbits", url: "https://www.esa.int/Science_Exploration/Space_Science/Spacecraft_orbits" }
     ],
-    relatedPaths: [{ label: "Understand orbit fundamentals", href: "/guides/orbits-and-lagrange-points" }, { label: "Decode satellite colors", href: "/guides/read-landsat-false-color-images" }]
+    relatedPaths: [
+      { label: "Space junk and collision risk", href: "/guides/what-is-space-junk" },{ label: "Understand orbit fundamentals", href: "/guides/orbits-and-lagrange-points" }, { label: "Decode satellite colors", href: "/guides/read-landsat-false-color-images" }]
   },
   {
     slug: "rocket-stages-fairings-and-deployment", publishedAt: "2026-11-09",
@@ -1252,7 +2425,8 @@ const entries: GuideEntry[] = [
       { label: "ESA: Ariane 6 Components", url: "https://www.esa.int/articles/about-us/directorates/space-transportation/ariane/ariane-6-what-s-it-made-of" },
       { label: "SpaceX: Falcon Payload User's Guide", url: "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf" }
     ],
-    relatedPaths: [{ label: "Understand countdowns and launch windows", href: "/guides/rocket-launch-windows-and-countdowns" }, { label: "Browse upcoming launches", href: "/events" }]
+    relatedPaths: [
+      { label: "How rockets work without air", href: "/guides/how-do-rockets-work-in-space" },{ label: "Understand countdowns and launch windows", href: "/guides/rocket-launch-windows-and-countdowns" }, { label: "Browse upcoming launches", href: "/events" }]
   },
   {
     slug: "radio-interferometry-and-alma", publishedAt: "2026-11-09",
@@ -1274,7 +2448,7 @@ const entries: GuideEntry[] = [
       { label: "NASA Goddard: Neutron Stars and Pulsars", url: "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html" },
       { label: "NASA Hubble: Pulsars", url: "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-pulsars/" }
     ],
-    relatedPaths: [{ label: "Follow stellar life cycles", href: "/guides/how-stars-are-born-and-die" }, { label: "See how mergers are measured", href: "/guides/gravitational-waves-and-ligo" }]
+    relatedPaths: [{ label: "Meet an extreme magnetar", href: "/guides/what-is-a-magnetar" }, { label: "Follow stellar life cycles", href: "/guides/how-stars-are-born-and-die" }, { label: "See how mergers are measured", href: "/guides/gravitational-waves-and-ligo" }]
   },
   {
     slug: "gravitational-waves-and-ligo", publishedAt: "2026-11-09",
@@ -1286,7 +2460,8 @@ const entries: GuideEntry[] = [
       { label: "LIGO Collaboration: The GW150914 Detection", url: "https://ligo.org/science-summaries/GW150914/" },
       { label: "LIGO Collaboration: Vetting GW150914", url: "https://ligo.org/science-summaries/GW150914Detchar/" }
     ],
-    relatedPaths: [{ label: "Understand black holes", href: "/guides/black-holes-explained" }, { label: "Meet neutron stars", href: "/guides/neutron-stars-and-pulsars" }]
+    relatedPaths: [
+      { label: "Where gold comes from in space", href: "/guides/where-does-gold-come-from-in-space" },{ label: "What happens when black holes merge?", href: "/guides/what-happens-when-black-holes-collide" }, { label: "Understand black holes", href: "/guides/black-holes-explained" }, { label: "Meet neutron stars", href: "/guides/neutron-stars-and-pulsars" }]
   },
   {
     slug: "cosmic-microwave-background", publishedAt: "2026-11-09",
@@ -1477,7 +2652,8 @@ const entries: GuideEntry[] = [
       { label: "ESO: The Belt of Venus", url: "https://www.eso.org/public/images/potw1331a/" },
       { label: "ESO: Twilight over Paranal", url: "https://www.hq.eso.org/public/images/potw1251a/" }
     ],
-    relatedPaths: [{ label: "Learn the stages of twilight", href: "/guides/twilight-civil-nautical-astronomical" }, { label: "Find the zodiacal light", href: "/guides/how-to-see-zodiacal-light" }]
+    relatedPaths: [
+      { label: "Rings around the Sun and Moon", href: "/guides/what-causes-a-ring-around-the-sun-or-moon" },{ label: "Learn the stages of twilight", href: "/guides/twilight-civil-nautical-astronomical" }, { label: "Find the zodiacal light", href: "/guides/how-to-see-zodiacal-light" }]
   },
   {
     slug: "starlink-train-lights-in-sky", publishedAt: "2026-11-17",
@@ -1523,7 +2699,7 @@ const entries: GuideEntry[] = [
       { label: "NASA Cassini: Enceladus", url: "https://science.nasa.gov/mission/cassini/science/enceladus/" },
       { label: "NASA: Evidence for possible Europa plumes", url: "https://www.nasa.gov/missions/are-water-plumes-spraying-from-europa-nasas-europa-clipper-is-on-the-case/" }
     ],
-    relatedPaths: [{ label: "Observe Jupiter's moons", href: "/guides/observing-jupiter-and-its-moons" }, { label: "What a habitable zone means", href: "/guides/what-the-habitable-zone-means" }]
+    relatedPaths: [{ label: "Methane rain on Titan", href: "/guides/does-it-rain-on-titan" }, { label: "Observe Jupiter's moons", href: "/guides/observing-jupiter-and-its-moons" }, { label: "What a habitable zone means", href: "/guides/what-the-habitable-zone-means" }]
   },
   {
     slug: "how-gps-finds-your-location", publishedAt: "2026-11-17",
@@ -1599,7 +2775,8 @@ const entries: GuideEntry[] = [
     relatedPaths: [
       { label: "Start with black-hole basics", href: "/guides/black-holes-explained" },
       { label: "Could a black hole swallow Earth?", href: "/guides/can-a-black-hole-swallow-earth" },
-      { label: "Are wormholes real?", href: "/guides/are-wormholes-real" }
+      { label: "Are wormholes real?", href: "/guides/are-wormholes-real" },
+      { label: "Can light orbit outside a black hole?", href: "/guides/can-light-orbit-a-black-hole" }
     ]
   },
   {
@@ -1631,7 +2808,8 @@ const entries: GuideEntry[] = [
     relatedPaths: [
       { label: "What is inside a black hole?", href: "/guides/what-is-inside-a-black-hole" },
       { label: "Understand gravitational waves", href: "/guides/gravitational-waves-and-ligo" },
-      { label: "Read about the universe's expansion", href: "/guides/what-is-the-universe-expanding-into" }
+      { label: "Read about the universe's expansion", href: "/guides/what-is-the-universe-expanding-into" },
+      { label: "What is a white hole?", href: "/guides/what-is-a-white-hole" }
     ]
   },
   {
@@ -1645,6 +2823,7 @@ const entries: GuideEntry[] = [
       { label: "NASA Webb: Studying the early universe", url: "https://science.nasa.gov/mission/webb/early-universe/" }
     ],
     relatedPaths: [
+      { label: "How big is the observable universe?", href: "/guides/how-big-is-the-observable-universe" },
       { label: "Does the universe have a center?", href: "/guides/does-the-universe-have-a-center" },
       { label: "Read redshift and lookback time", href: "/guides/cosmological-redshift-and-lookback-time" },
       { label: "Dark matter versus dark energy", href: "/guides/dark-matter-vs-dark-energy" }
@@ -1677,6 +2856,7 @@ const entries: GuideEntry[] = [
       { label: "NASA Hubble: Evidence for the Big Bang", url: "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-big-bang/" }
     ],
     relatedPaths: [
+      { label: "How old is the universe?", href: "/guides/how-old-is-the-universe" },
       { label: "Does the universe have a center?", href: "/guides/does-the-universe-have-a-center" },
       { label: "Read the cosmic microwave background", href: "/guides/cosmic-microwave-background" },
       { label: "What is space expanding into?", href: "/guides/what-is-the-universe-expanding-into" }
@@ -1693,6 +2873,7 @@ const entries: GuideEntry[] = [
       { label: "ESA: Dark matter and dark energy", url: "https://www.esa.int/Science_Exploration/Space_Science/What_are_dark_matter_and_dark_energy" }
     ],
     relatedPaths: [
+      { label: "How gravitational lensing works", href: "/guides/what-is-gravitational-lensing" },
       { label: "What is the universe expanding into?", href: "/guides/what-is-the-universe-expanding-into" },
       { label: "Read cosmic redshift and lookback time", href: "/guides/cosmological-redshift-and-lookback-time" },
       { label: "Understand galaxy structure", href: "/guides/galaxies-and-our-milky-way" }
@@ -1725,6 +2906,7 @@ const entries: GuideEntry[] = [
       { label: "NASA: Eclipse viewing safety", url: "https://science.nasa.gov/eclipses/safety/" }
     ],
     relatedPaths: [
+      { label: "Why sunspots look dark", href: "/guides/why-are-sunspots-dark" },
       { label: "Why are there no green stars?", href: "/guides/why-are-there-no-green-stars" },
       { label: "Read space-image colors", href: "/guides/how-to-read-space-images" },
       { label: "Learn safe solar viewing", href: "/guides/solar-eclipses-and-eye-safety" }
@@ -1788,6 +2970,7 @@ const entries: GuideEntry[] = [
       { label: "NASA Eclipse: Lunar secular acceleration", url: "https://eclipse.gsfc.nasa.gov/LEcat5/secular.html" }
     ],
     relatedPaths: [
+      { label: "How far away is the Moon?", href: "/guides/how-far-away-is-the-moon" },
       { label: "Could our Moon have a moon?", href: "/guides/can-moons-have-moons" },
       { label: "Why the Moon causes tides", href: "/guides/why-the-moon-causes-tides" },
       { label: "Why we see the same lunar face", href: "/guides/why-the-moon-has-a-far-side" },

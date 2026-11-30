@@ -2,6 +2,1806 @@ import type { Guide } from "@/lib/guides";
 
 // Editorial copy lives separately from routing, tags, and publication metadata.
 export const guideSections: Record<string, Guide["sections"]> = {
+  "what-is-a-light-echo": [
+    {
+      id: "short-answer", heading: "An old flash can reach us later by a longer route",
+      paragraphs: [
+        "A light echo occurs when light from a brief bright event interacts with surrounding material and reaches us after the direct light. Dust along different paths becomes visible at different times. The changing pattern can reveal structures that were present already, rather than material freshly thrown outward by the flash.",
+        "The name borrows from a sound echo, where a signal arrives after taking a longer route. A visible-light echo involves light scattering from dust. It is not sound moving through empty space, nor a mirror image produced by gravitational lensing."
+      ], sourceUrls: ["https://science.nasa.gov/missions/hubble/light-echoes-from-a-red-supergiant/"]
+    },
+    {
+      id: "moving-illumination", heading: "An expanding pattern need not trace expanding dust",
+      paragraphs: [
+        "Hubble's sequence around V838 Monocerotis followed light from the star's 2002 outburst illuminating different dust structures. The visible nebula appeared to expand dramatically as later-arriving scattered light reached Earth. That sequence mapped changing illumination, not the measured speed of every grain in the picture.",
+        "The apparent expansion can even look faster than light because different locations brighten in succession. No grain or information-carrying signal needs to travel between those bright locations at that apparent speed. The geometry of illumination and travel time produces the visual impression without violating relativity."
+      ], sourceUrls: ["https://science.nasa.gov/asset/hubble/light-echo-from-star-v838-monocerotis/"]
+    },
+    {
+      id: "infrared-echoes", heading: "Dust can also absorb a flash and reradiate its energy",
+      paragraphs: [
+        "Not every light echo is simply a visible reflection. Dust heated by a passing burst of radiation can emit infrared light, making a thermal echo. Webb observations of material illuminated by a historical supernova have revealed intricate interstellar structure through this changing emission.",
+        "The distinction matters when reading the image colors. An infrared picture often assigns visible colors to measured wavelengths, while a scattered-light image records a different interaction. Both can be echoes, but they do not show the dust behaving as the same kind of optical reflector."
+      ], sourceUrls: ["https://science.nasa.gov/missions/webb/nasas-webb-reveals-intricate-layers-of-interstellar-dust-gas/"]
+    },
+    {
+      id: "reading-an-echo", heading: "A sequence reveals more than one beautiful frame",
+      paragraphs: [
+        "A single photograph can show a striking shell or arc, but repeated observations establish how the illumination changes. Researchers combine the flash's timing with the echo's geometry to investigate material distributed around the source or along the wider line of sight.",
+        "Do not assume every illuminated cloud was ejected in the event that revealed it. Some material can predate the flash substantially. When an image seems to show a nebula growing rapidly, check whether the caption describes moving matter, changing illumination, or heat arriving at different places. That distinction is the central clue."
+      ], sourceUrls: ["https://science.nasa.gov/asset/hubble/light-echo-from-star-v838-monocerotis/","https://science.nasa.gov/missions/webb/nasas-webb-reveals-intricate-layers-of-interstellar-dust-gas/"]
+    }
+  ],
+  "why-does-io-have-so-many-volcanoes": [
+    {
+      id: "short-answer", heading: "Repeated tidal deformation heats the moon from within",
+      paragraphs: [
+        "Io has extraordinary volcanic activity because Jupiter's gravity repeatedly flexes its interior, generating tidal heat. Neighboring moons help maintain an eccentric orbit, so the deformation changes as Io travels around Jupiter. The energy source is primarily this continuing mechanical process, not unusually strong sunlight reaching the moon.",
+        "Io is only a little larger than Earth's Moon, yet the two have very different geological activity. Size and distance from the Sun are therefore not enough to predict a world's interior. Its orbital relationships and the way its material responds to stress matter too."
+      ], sourceUrls: ["https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"]
+    },
+    {
+      id: "solid-tides", heading: "Tides can deform rock as well as move oceans",
+      paragraphs: [
+        "Gravity acts more strongly on the near side of an extended body than on its far side. The resulting differential pull creates tides even without a surface ocean. As Io moves through its noncircular orbit, its changing relationship with Jupiter repeatedly alters the deformation.",
+        "Rock is not perfectly rigid. Repeated flexing dissipates energy as heat inside the moon, somewhat as repeated bending can warm a material. That analogy captures energy loss, but Io's actual interior requires models of layered material and changing tidal forces rather than a simple elastic ball."
+      ], sourceUrls: ["https://spaceplace.nasa.gov/io-tides/en/","https://www.nasa.gov/missions/juno/nasas-juno-mission-uncovers-heart-of-jovian-moons-volcanic-rage/"]
+    },
+    {
+      id: "neighbors", heading: "Europa and Ganymede help keep the heating cycle going",
+      paragraphs: [
+        "Io's orbit is linked gravitationally with those of Europa and Ganymede. These interactions maintain the orbital eccentricity needed for sustained changing tides. Without that context, the explanation Jupiter pulls hard would be incomplete: a strong pull alone does not specify how much energy is dissipated.",
+        "Tidal heating connects a whole orbital system to local geology. It also helps explain why researchers study the potential interiors of other moons rather than treating each world in isolation. Similar mechanisms can act elsewhere, although different compositions and orbital circumstances lead to different outcomes."
+      ], sourceUrls: ["https://science.nasa.gov/jupiter/jupiter-moons/io/facts/","https://spaceplace.nasa.gov/io-tides/en/"]
+    },
+    {
+      id: "interior-evidence", heading: "Active volcanoes do not require one global ocean of magma",
+      paragraphs: [
+        "Juno's close flybys and gravity measurements let researchers test how Io deforms. NASA reported that the measured response favors a more rigid interior over a shallow global magma ocean powering every volcano. Local magma reservoirs can exist without one continuous molten layer beneath the whole surface.",
+        "This refines the interior picture rather than removing tidal heating as the energy source. Volcano images show where material reaches the surface; gravity and deformation measurements constrain what lies beneath. Separating those observations helps avoid turning a spectacular lava landscape into an unsupported cutaway of the entire moon."
+      ], sourceUrls: ["https://www.nasa.gov/missions/juno/nasas-juno-mission-uncovers-heart-of-jovian-moons-volcanic-rage/"]
+    }
+  ],
+  "what-is-the-kuiper-belt": [
+    {
+      id: "short-answer", heading: "A broad population of icy worlds orbits beyond Neptune",
+      paragraphs: [
+        "The Kuiper Belt is a region of icy small bodies beyond Neptune, with its main population extending roughly from 30 to 50 astronomical units from the Sun. Pluto belongs to this wider outer-solar-system population. The belt is a large volume of space, not a dense solid ring.",
+        "One astronomical unit is approximately the Earth-Sun distance. This scale places the main belt far beyond the asteroid belt between Mars and Jupiter. Both contain remnants of planet formation, but their locations, temperatures, and typical materials differ substantially."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/kuiper-belt/facts/"]
+    },
+    {
+      id: "orbital-families", heading: "Its objects occupy several distinct orbital families",
+      paragraphs: [
+        "Some Kuiper Belt objects follow relatively circular, low-inclination orbits, while others have resonances with Neptune. Pluto's 3:2 resonance means it completes two solar orbits while Neptune completes three. Orbital patterns preserve evidence of how the giant planets influenced the region.",
+        "The associated scattered disk includes bodies on more stretched and tilted paths, reaching much farther outward. Terminology and boundaries can vary with context, so a diagram's neat edge should not be mistaken for a physical wall. These are dynamically related populations rather than uniformly packed lanes of identical objects."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/kuiper-belt/facts/"]
+    },
+    {
+      id: "direct-exploration", heading: "Telescopes found the population and a spacecraft provided close views",
+      paragraphs: [
+        "After Pluto, the discovery of 1992 QB1 helped establish the belt's broader population observationally. Telescopes have since supplied much of the evidence about these distant bodies. Their faintness means a discovery catalog is a sample shaped by observing limits, not a complete inventory.",
+        "New Horizons flew past Pluto in 2015 and Arrokoth in 2019, returning close-up observations. Those visits revealed unexpectedly rich geology at Pluto and a very different two-lobed small world at Arrokoth. Two encounters cannot represent every object, but they transform unresolved dots into physical landscapes."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/kuiper-belt/exploration/","https://science.nasa.gov/solar-system/kuiper-belt/arrokoth-2014-mu69/facts/"]
+    },
+    {
+      id: "not-oort-cloud", heading: "The Kuiper Belt and Oort Cloud are different reservoirs",
+      paragraphs: [
+        "The Kuiper Belt is a flattened outer population with many directly observed members. The proposed Oort Cloud lies much farther away and is inferred largely from the orbits of arriving comets. Confusing the two erases an important distinction in both geometry and observational evidence.",
+        "Nor is the belt simply the place where the solar system stops. Gravity, solar-wind influence, and populations of distant objects define different kinds of boundaries. The Kuiper Belt is best understood as a region preserving formative history, not a single final fence around the Sun."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/kuiper-belt/facts/","https://science.nasa.gov/solar-system/kuiper-belt/exploration/"]
+    }
+  ],
+  "can-a-comet-look-like-an-asteroid": [
+    {
+      id: "short-answer", heading: "A missing tail does not settle an object's history",
+      paragraphs: [
+        "Yes. A comet with little or no detectable activity can look like an asteroid, while some objects on asteroid-like orbits release dust. Appearance alone does not provide a complete history or composition. Astronomers use activity, orbital behavior, spectra, and repeated observations to understand these overlapping populations.",
+        "The familiar picture of a comet with a spectacular tail shows an active phase under favorable conditions. A small inactive nucleus can be far less distinctive. The absence of an obvious tail in one image is therefore not enough to prove that a body has never behaved like a comet."
+      ], sourceUrls: ["https://www.esa.int/articles/about-us/directorates/science/comet-interceptor/what-types-of-comets-are-there"]
+    },
+    {
+      id: "dormant-and-exhausted", heading: "Low activity can have more than one explanation",
+      paragraphs: [
+        "A comet can be quiet because it is far from the Sun, because accessible volatile material has been depleted, or because surface material limits the escape of gas. These possibilities imply different histories. Dormant and exhausted are useful ideas, but one faint photograph cannot reliably distinguish all of them.",
+        "Activity also changes as an object follows its orbit. A nucleus observed during one interval may look point-like and later develop a coma. Connecting observations across time is more informative than treating a temporary appearance as a permanent physical identity."
+      ], sourceUrls: ["https://www2.boulder.swri.edu/~bottke/Reprints/Weissman-Bottke-Levison_2002_AstIII_Cometary_Ast.pdf"]
+    },
+    {
+      id: "quadrantid-parent", heading: "The Quadrantids offer an example with an uncertain past",
+      paragraphs: [
+        "The parent associated with the Quadrantid meteor shower is the small body 2003 EH1. NASA describes possibilities including a dead comet or rock-comet-like object. Its relationship to a debris stream illustrates why an asteroid-like present appearance can coexist with evidence of past material loss.",
+        "That does not establish a fully settled reconstruction of every earlier orbit or outburst. NASA's discussion of meteors observed from space notes the proposed connection with an older recorded comet. A hypothesis about ancestry should remain labeled as such, even when the meteor-shower association is useful for observing."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/","https://science.nasa.gov/earth/earth-observatory/watching-meteors-from-space-146171/"]
+    },
+    {
+      id: "active-asteroids", heading: "Dust production also does not automatically mean ordinary cometary activity",
+      paragraphs: [
+        "Active asteroids occupy asteroid-like orbits while displaying material loss. Sublimating ice can drive some activity, but impacts or rotational disruption can also release dust from small bodies. The mechanism matters more scientifically than attaching a familiar label to every fuzzy image.",
+        "A good report separates what was seen from the proposed cause: a dust tail is an observation; buried ice or a recent collision is an interpretation requiring evidence. The comet-asteroid boundary is useful, but nature supplies transitional cases that reward a closer look rather than a forced yes-or-no classification."
+      ], sourceUrls: ["https://www.oas.inaf.it/en/active-asteroids/"]
+    }
+  ],
+  "what-is-a-contact-binary": [
+    {
+      id: "short-answer", heading: "Two joined lobes can make one small solar-system body",
+      paragraphs: [
+        "A contact binary in the small-body context is an object with two lobes touching or joined together, often interpreted as formerly separate bodies that merged. Arrokoth in the Kuiper Belt is a well-known example. It is different from a binary asteroid whose two members remain separated while orbiting each other.",
+        "The term also has a different application to interacting stars, so context matters when searching for it. Here it describes the structure and formation of small icy or rocky worlds. A snowman or rubber-duck comparison conveys the silhouette, not a claim that their surfaces resemble those everyday objects."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/kuiper-belt/arrokoth-2014-mu69/facts/"]
+    },
+    {
+      id: "arrokoth", heading: "Arrokoth preserves clues to gentle assembly",
+      paragraphs: [
+        "New Horizons' 2019 flyby revealed Arrokoth's two lobes joined at a narrow neck. Their shapes and relationship help researchers investigate how early building blocks of planets accumulated. A slow merger can preserve recognizable lobes that a much more energetic collision might destroy or reshape.",
+        "The formation explanation comes from comparing observations with physical models, not from having watched the original joining event. Arrokoth is valuable because its distant environment can preserve early structure. Its appearance constrains possible histories without supplying a literal recording of planet formation."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/kuiper-belt/arrokoth-2014-mu69/facts/"]
+    },
+    {
+      id: "rosetta-layers", heading: "Comet 67P provides a separate geological test",
+      paragraphs: [
+        "Rosetta's comet, 67P/Churyumov-Gerasimenko, also has two conspicuous lobes and a neck. Scientists considered whether this came from joining two objects or preferentially eroding one. Detailed mapping of layers on each lobe supported the interpretation that separately formed bodies merged at low speed.",
+        "The important evidence was not merely the duck-like outline. Layer orientations and their relationship to each lobe's geometry allowed competing explanations to be tested. This is a useful example of planetary geology moving beyond resemblance toward a history that accounts for multiple observations."
+      ], sourceUrls: ["https://blogs.esa.int/rosetta/2015/09/28/how-rosettas-comet-got-its-shape/"]
+    },
+    {
+      id: "later-changes", heading: "Formation and later sculpting both affect the shape we see",
+      paragraphs: [
+        "A merged object does not remain untouched forever. Rosetta-based research examined how stresses associated with 67P's shape contributed to fractures and surface evolution. Solar heating and cometary activity can further alter exposed terrain, so today's landscape contains more than the signature of its initial assembly.",
+        "Do not assume every two-lobed body formed under identical conditions or has retained the same amount of original structure. Compare surface layers, composition, orbit, and later activity. Contact binaries are useful precisely because their geometry links formation models with the subsequent geological history of individual worlds."
+      ], sourceUrls: ["https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Rosetta_s_comet_sculpted_by_stress"]
+    }
+  ],
+  "what-causes-a-ring-around-the-sun-or-moon": [
+    {
+      id: "short-answer", heading: "A large ring often comes from ice crystals high above you",
+      paragraphs: [
+        "A broad ring around the Sun or Moon is often a halo formed as light is refracted through atmospheric ice crystals. The common 22-degree halo is named for its approximate angular radius from the light source. It is an effect in Earth's atmosphere, not a ring of material around the Sun or Moon.",
+        "Thin high clouds can supply the crystals even when the ground feels warm. Temperature where you stand does not determine whether ice exists several kilometers overhead. A lunar halo uses reflected sunlight coming from the Moon, but its immediate optical cause is still in our atmosphere."
+      ], sourceUrls: ["https://www.weather.gov/arx/why_halos_sundogs_pillars","https://www.weather.gov/owlie/weird-weather"]
+    },
+    {
+      id: "crystal-prisms", heading: "Many tiny crystals send light toward a recognizable angle",
+      paragraphs: [
+        "Hexagonal ice crystals can act as small prisms. Light changes direction as it enters and leaves them, with different wavelengths bending somewhat differently. A population of suitably oriented crystals sends light toward the observer in a pattern that can outline a large circle around the source.",
+        "The circle is centered on the observer's line of sight to the Sun or Moon. It is not a physical hoop hanging at one fixed distance. Two observers can see corresponding patterns produced by different crystals, just as a rainbow's appearance depends on each viewer's geometry."
+      ], sourceUrls: ["https://www.weather.gov/arx/why_halos_sundogs_pillars"]
+    },
+    {
+      id: "different-patterns", heading: "Halos, sundogs, and small coronas are not interchangeable",
+      paragraphs: [
+        "Sundogs are bright patches to the sides of the Sun associated with light refracted through preferentially oriented ice crystals. Other crystal shapes and orientations can produce arcs or pillars. A large circular halo is therefore one member of a wider family of atmospheric optical effects.",
+        "A much smaller colored ring close to the light source may instead be a corona, commonly associated with diffraction by small cloud droplets. Size, structure, and cloud conditions help distinguish the phenomena. A ring around the Moon is not automatically an eclipse, a planetary ring, or a camera defect."
+      ], sourceUrls: ["https://www.weather.gov/owlie/weird-weather","https://www.weather.gov/arx/why_halos_sundogs_pillars","https://science.nasa.gov/image-article/apod-2015-june-15-a-colorful-lunar-corona/"]
+    },
+    {
+      id: "safe-observation", heading: "Look at the surrounding sky without staring at the Sun",
+      paragraphs: [
+        "Never stare directly at the Sun to investigate a halo, and never use unfiltered binoculars, telescopes, or optical camera viewfinders. The halo does not make the solar disk safe. Keeping the Sun blocked by an opaque building edge can help you notice surrounding sky without looking into it.",
+        "High cloud can accompany changing weather, but a halo alone is not a reliable forecast of when rain will arrive. Note the time, location, cloud type, and ring shape instead of treating it as a prediction. The Moon provides a more comfortable setting for recognizing the same broad optical geometry."
+      ], sourceUrls: ["https://science.nasa.gov/eclipses/safety/","https://www.weather.gov/arx/why_halos_sundogs_pillars"]
+    }
+  ],
+  "why-does-the-sun-look-flattened-at-sunset": [
+    {
+      id: "short-answer", heading: "The atmosphere distorts the Sun's apparent shape near the horizon",
+      paragraphs: [
+        "The Sun can look flattened near sunset because Earth's atmosphere bends light from its lower edge more strongly than light from its upper edge. This differential refraction compresses the disk's apparent vertical dimension. The Sun itself is not being physically squeezed each evening.",
+        "The effect is strongest near the horizon, where light follows a long, low-angle path through the atmosphere. A round distant source can therefore produce a distorted observed image. Solar appearance at the horizon tells you about the intervening air as well as about the star."
+      ], sourceUrls: ["https://science.nasa.gov/learn/basics-of-space-flight/chapter6-6/"]
+    },
+    {
+      id: "unequal-bending", heading: "The lower limb is lifted more than the upper limb",
+      paragraphs: [
+        "Atmospheric refraction generally raises the apparent altitude of a low celestial object. Across the Sun's roughly half-degree disk, the bending changes appreciably near the horizon. The lower limb receives a larger apparent upward displacement, reducing its separation from the upper limb.",
+        "This is a geometric explanation of the squashed image, not a claim that the Sun has become closer or smaller. Refraction also affects the apparent timing of sunrise and sunset. The visible horizon crossing differs from the purely geometric crossing you would calculate without an atmosphere."
+      ], sourceUrls: ["https://science.nasa.gov/learn/basics-of-space-flight/chapter6-6/"]
+    },
+    {
+      id: "mirage-shapes", heading: "Layered air can produce shapes stranger than a simple oval",
+      paragraphs: [
+        "When atmospheric temperature structure changes the bending more sharply, mirage effects can make the low Sun appear stacked, stepped, or unusually angular. NASA's image of a seemingly square Sun is an example of atmospheric distortion, not evidence that the star's physical outline changed into a polygon.",
+        "The exact appearance depends on the air along that line of sight. A photograph from one evening therefore cannot guarantee the same effect from the same beach the next day. Strong distortion can be real optical physics without making every dramatic solar image an unedited record."
+      ], sourceUrls: ["https://science.nasa.gov/image-article/apod-1998-may-26-a-seemingly-square-sun/"]
+    },
+    {
+      id: "safe-comparisons", heading: "A dim-looking sunset is not automatically safe to inspect",
+      paragraphs: [
+        "Atmospheric haze can make the Sun appear less glaring, but that does not provide dependable eye protection. Do not stare directly at it or aim unfiltered magnifying optics at it for inspection. Proper solar viewing and imaging equipment requires suitable filters and informed use.",
+        "Compare published observations rather than trying to verify the shape with an unprotected eye. The key distinction is between angular distortion and the Sun's true dimensions. A changing outline near the horizon is usually a record of light passing through structured air, not a star changing shape over minutes."
+      ], sourceUrls: ["https://science.nasa.gov/eclipses/safety/","https://science.nasa.gov/image-article/apod-1998-may-26-a-seemingly-square-sun/"]
+    }
+  ],
+  "how-can-we-see-the-milky-way-from-inside": [
+    {
+      id: "short-answer", heading: "The bright band is our view along the galaxy's disk",
+      paragraphs: [
+        "We can see the Milky Way while living inside it because we look toward other parts of its stellar disk. Along the disk's plane, many distant stars combine into a broad band of light. Looking away from that plane sends our view through a thinner portion of the galaxy.",
+        "You do not need to leave a forest to see a dense line of trees through it. The analogy is only geometric, but it captures the essential idea: an observer inside a structure can still see its other parts. What we lack is an external photographic viewpoint of the whole system."
+      ], sourceUrls: ["https://science.nasa.gov/asset/hubble/milky-way-center-in-multiple-wavelengths/"]
+    },
+    {
+      id: "band-and-dust", heading: "The band includes light and dark structure",
+      paragraphs: [
+        "The Milky Way is not a uniformly glowing ribbon. Dense star fields, bright regions, and intervening dust make its visible pattern uneven. Dust can block visible light from more distant regions, creating dark lanes that appear to divide the bright band.",
+        "Infrared observations penetrate some dust more effectively and reveal structure hidden in visible images. A multiwavelength picture can therefore look different from the unaided-eye view without either being false. Each wavelength records different interactions between stars, gas, dust, and the light traveling through them."
+      ], sourceUrls: ["https://science.nasa.gov/asset/hubble/milky-way-center-in-multiple-wavelengths/"]
+    },
+    {
+      id: "external-maps", heading: "A top-down Milky Way image is built from measurements",
+      paragraphs: [
+        "Human spacecraft have not traveled outside the Milky Way to photograph it from above. The familiar spiral-galaxy portraits labeled as our home are reconstructions or illustrations informed by observations. Distances, motions, and other measurements help researchers place material into a three-dimensional model.",
+        "ESA's Gaia-based top-down view explicitly identifies itself as such a reconstruction. The distinction does not make it an arbitrary drawing. It means the image synthesizes evidence, while individual details depend on the data, assumptions, and parts of the galaxy that can be measured well."
+      ], sourceUrls: ["https://www.esa.int/media/top-down-view-of-the-milky-way-annotated"]
+    },
+    {
+      id: "what-you-see", heading: "A sky panorama and a galaxy model answer different questions",
+      paragraphs: [
+        "A panorama records light arriving from different directions around our position. A top-down map assigns those directions estimated distances and displays the structure from another viewpoint. Without distance information, two stars appearing side by side need not be near one another in space.",
+        "Side-view reconstructions also show that the disk is not a perfectly rigid flat plate. For observing, seek a dark sky and suitable seasonal timing; for structure, examine the map's measurement basis. The visible band is real, but it is a perspective through the galaxy rather than its outside silhouette."
+      ], sourceUrls: ["https://science.nasa.gov/image-article/apod-2025-may-12-gaia-reconstructs-a-side-view-of-our-galaxy/","https://www.esa.int/media/top-down-view-of-the-milky-way-annotated"]
+    }
+  ],
+  "do-all-stars-have-planets": [
+    {
+      id: "short-answer", heading: "Planets are common, but every individual star is not confirmed",
+      paragraphs: [
+        "Astronomical surveys show that planets are very common around stars, and many researchers expect most stars to host planetary systems. That does not mean a planet has been confirmed around every star. A population estimate and an inventory of individual systems are different kinds of knowledge.",
+        "NASA describes a galaxy rich in planets rather than one where the Sun is an isolated exception. This is a major change from the era before exoplanet discoveries. Still, the word all is stronger than the evidence needed to establish that planets are widespread."
+      ], sourceUrls: ["https://science.nasa.gov/exoplanets/where-are-exoplanets/"]
+    },
+    {
+      id: "survey-inference", heading: "Researchers infer frequency from samples and detection limits",
+      paragraphs: [
+        "An exoplanet survey observes a selected set of stars with instruments sensitive to particular signals. Finding planets in that sample can reveal how frequently certain kinds occur. Estimating the wider population requires accounting for planets the survey would miss, rather than simply dividing discoveries by all stars in the sky.",
+        "ESO's introductory explanation emphasizes that planetary companions occur around many stars. Such summaries describe a broad scientific conclusion, not a complete census. The inferred fraction depends on which stars, planet sizes, orbital periods, and detection methods are being discussed."
+      ], sourceUrls: ["https://supernova.eso.org/exhibition/0501/?lang=en","https://science.nasa.gov/exoplanets/where-are-exoplanets/"]
+    },
+    {
+      id: "missing-signals", heading: "No detected planet is not the same as no planet",
+      paragraphs: [
+        "A transit search needs an orbit aligned so the planet crosses the star from our viewpoint. Radial-velocity measurements instead look for stellar motion caused by an orbiting companion. Each approach has limitations, including signal strength, observing duration, and activity on the star itself.",
+        "A small planet far from its star may require a long observing campaign or remain below an instrument's sensitivity. Conversely, a tentative signal may turn out not to be a planet. Scientists distinguish nondetections, candidates, and confirmations so these different situations do not collapse into one misleading list."
+      ], sourceUrls: ["https://science.nasa.gov/exoplanets/big-questions/"]
+    },
+    {
+      id: "different-systems", heading: "Common planets do not imply common copies of Earth",
+      paragraphs: [
+        "Known planetary systems include tightly packed orbits, giant planets close to their stars, and worlds around multiple stars. Our arrangement of rocky inner planets and distant giants is not the only possibility. Knowing that a star likely has planets says little by itself about their environments.",
+        "A habitable-zone orbit also does not establish a surface ocean, atmosphere, or life. The useful follow-up questions concern the planet's size, mass, orbit, host star, and measured properties. Planet abundance is an important starting discovery, not a shortcut to counting inhabited Earth twins."
+      ], sourceUrls: ["https://science.nasa.gov/exoplanets/big-questions/","https://supernova.eso.org/exhibition/0501/?lang=en"]
+    }
+  ],
+  "how-do-stars-get-their-names": [
+    {
+      id: "short-answer", heading: "Names and catalog identifiers serve different purposes",
+      paragraphs: [
+        "Stars can have traditional proper names, standardized names, and identifiers from several catalogs. The International Astronomical Union's Working Group on Star Names standardizes a limited set of proper names, drawing on astronomical traditions from different cultures. Most stars are identified in research by catalog designations rather than memorable personal names.",
+        "Those parallel systems explain why one star can appear under several labels without being several different objects. A familiar name is convenient for conversation, while a precise identifier connects observations and databases. The goal is reliable identification, not giving every point of light a unique everyday nickname."
+      ], sourceUrls: ["https://www.iau.org/IAU/IAU/News/Ann2026/New-Star-Names-2026.aspx","https://vizier.cfa.harvard.edu/vizier/ftp/cats/more/HIP/cdroms/docs/vol1/sect2_10.pdf"]
+    },
+    {
+      id: "letters-and-numbers", heading: "The prefix tells you which naming system you are reading",
+      paragraphs: [
+        "A Bayer designation combines a Greek letter with a constellation name, while a Flamsteed designation uses a number and constellation. Survey catalogs add their own prefixes and identifiers. These labels encode membership in a system, not a universal ranking of importance or an object's physical nature.",
+        "The IAU's star-name tables cross-reference proper names with identifiers such as HR, HIP, and Bayer designations. Cross-references are essential because discoveries and measurements arrive from different observing programs. When matching sources, the full identifier is more useful than an isolated number without its catalog prefix."
+      ], sourceUrls: ["https://vizier.cfa.harvard.edu/vizier/ftp/cats/more/HIP/cdroms/docs/vol1/sect2_10.pdf","https://www.iau.org/IAU/IAU/News/Ann2026/New-Star-Names-2026.aspx"]
+    },
+    {
+      id: "cultural-names", heading: "Standardization need not erase a wider cultural history",
+      paragraphs: [
+        "Sky traditions have assigned meanings and names to stars for many centuries. The IAU's standardized catalog provides agreed labels for communication; it does not claim that a single modern list exhausts every community's astronomical knowledge. Recent naming work explicitly includes a range of languages and cultural geographies.",
+        "Multiple-star systems introduce an additional precision problem: a name may apply to one component rather than the entire group. Read the designation and explanatory notes when that distinction matters. The same familiar point of light can contain several physically distinct stars revealed by closer observations."
+      ], sourceUrls: ["https://www.iau.org/IAU/IAU/News/Ann2026/New-Star-Names-2026.aspx","https://vizier.cfa.harvard.edu/vizier/ftp/cats/more/HIP/cdroms/docs/vol1/sect2_10.pdf"]
+    },
+    {
+      id: "purchased-certificates", heading: "A commercial certificate does not rename a star for astronomy",
+      paragraphs: [
+        "The IAU does not sell star names and does not recognize commercial certificates as official astronomical naming decisions. A purchased listing can be a personal keepsake, but it does not require observatories, scientific journals, or public databases to adopt the chosen name.",
+        "Before paying, separate the sentimental product from its claimed status. An astronomical society membership, planetarium visit, or observing experience can also honor someone's interest in the sky. For identifying the actual star, keep a recognized catalog designation and coordinates rather than relying only on the certificate's invented label."
+      ], sourceUrls: ["https://www.iau.org/IAU/IAU/Astronomy-FAQs/FAQs.aspx"]
+    }
+  ],
+  "why-do-spacecraft-need-heat-shields": [
+    {
+      id: "short-answer", heading: "Fast atmospheric entry creates an extreme thermal environment",
+      paragraphs: [
+        "Spacecraft need heat shields when they enter an atmosphere at high speed because their interaction with the gas creates intense heating. A thermal protection system keeps that energy from reaching vulnerable structures, instruments, and people too quickly. Simply making the outer shell thicker is not an adequate design strategy.",
+        "A returning spacecraft carries substantial kinetic energy. Slowing through the atmosphere transfers energy to the surrounding flow and the vehicle. The challenge is controlling the heat transfer and deceleration along a safe trajectory, rather than treating the atmosphere as a convenient cushion with no consequences."
+      ], sourceUrls: ["https://www.nasa.gov/ames/core-area-of-expertise-entry-systems/"]
+    },
+    {
+      id: "shock-heating", heading: "The explanation is more than rubbing against air",
+      paragraphs: [
+        "At hypersonic speed, a strong shock wave forms ahead of an entry vehicle. Gas crossing it is rapidly compressed and heated. Energy can then reach the spacecraft through the hot flow and, under some conditions, radiation. Describing everything as friction leaves out this important shock-layer physics.",
+        "A blunt capsule can place a detached bow shock ahead of its surface, changing how the hot gas interacts with the vehicle. Shape, speed, atmosphere, and trajectory all matter. There is no single reentry temperature that applies equally to every capsule, planet, or point on a heat shield.",
+      ], sourceUrls: ["https://www.nasa.gov/ames/entry-systems-and-technology-division/thermophysics-facilities-faq/"]
+    },
+    {
+      id: "ablation", heading: "Some shields protect the spacecraft by sacrificing material",
+      paragraphs: [
+        "An ablative shield is designed to change and lose material as it handles entry heating. That process helps manage incoming energy while the underlying structure remains protected. NASA's PICA material is one example developed for demanding atmospheric-entry missions, including returning small samples at very high speeds.",
+        "Ablation is intended material response, but that does not make any cracking, shedding, or damage acceptable. Engineers test specific materials and designs against expected conditions. Other thermal protection systems use different approaches, including reusable insulating surfaces; the word heat shield does not identify one universal construction."
+      ], sourceUrls: ["https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/protecting-future-planetary-missions-from-extreme-heat/"]
+    },
+    {
+      id: "testing-and-trajectory", heading: "Protection depends on the flight path as well as the material",
+      paragraphs: [
+        "The entry angle and speed affect heating, deceleration, and where the spacecraft travels. Thermal protection must be designed together with the vehicle's shape and guidance. A material that survives one laboratory exposure is not automatically qualified for every atmospheric entry.",
+        "NASA uses specialized facilities, including arc-jet testing, to investigate materials under intense heating. Tests and computer models complement flight measurements because no single experiment reproduces every detail. The successful landing is the outcome of that whole system, not a fireproof coating applied at the end."
+      ], sourceUrls: ["https://www.nasa.gov/ames/entry-systems-and-technology-division/thermophysics-facilities-faq/","https://www.nasa.gov/ames/core-area-of-expertise-entry-systems/"]
+    }
+  ],
+  "why-do-launch-pads-use-so-much-water": [
+    {
+      id: "short-answer", heading: "The water helps protect hardware from sound and pressure",
+      paragraphs: [
+        "Rocket launch pads use large water flows partly to suppress powerful acoustic loads and ignition pressure effects. Cooling exposed structures can also be important. The water is therefore not just putting out a fire: it helps make the launch environment survivable for the rocket, payload, and nearby infrastructure.",
+        "At NASA's Pad 39B, sound suppression is a central purpose of the deluge system. Loudness here is an engineering load rather than merely a spectator's experience. Pressure fluctuations can vibrate structures and damage hardware even without direct contact between a component and the engine flame."
+      ], sourceUrls: ["https://www.nasa.gov/centers-and-facilities/kennedy/pad-39b-water-flow-test-comes-through-loud-and-clear/"]
+    },
+    {
+      id: "acoustic-loads", heading: "The rocket and its launch pad form a coupled environment",
+      paragraphs: [
+        "An engine plume generates intense noise, and nearby structures redirect its flow and sound. Flame trenches, deflectors, the launch platform, and water systems all influence the resulting loads. Moving the exhaust away is not the same as eliminating every acoustic source around the vehicle.",
+        "NASA engineers use microphone arrays to locate important noise sources during launch. This helps evaluate suppression and distinguish plume effects from those associated with redirected flow. The measurements explain why launch-pad design must be tested as a system rather than chosen from appearance alone."
+      ], sourceUrls: ["https://www.nasa.gov/centers-and-facilities/nesc/identification-of-noise-sources-during-launch-using-phased-array-microphone-systems/"]
+    },
+    {
+      id: "timed-deluge", heading: "The flow is deliberately timed and distributed",
+      paragraphs: [
+        "Water begins flowing at a planned point in the countdown so the protective system is operating when ignition and liftoff occur. Outlets distribute it across selected parts of the pad and launch structure. The impressive volume reflects a brief, severe event rather than a continuous cooling requirement during the entire flight.",
+        "A film of water from a small hose would not reproduce the designed flow field. Engineers must account for where water actually travels while exhaust pushes through the same area. Required amounts and timing differ between launch sites and vehicles, so one pad's published figures are not universal rocket rules."
+      ], sourceUrls: ["https://www.nasa.gov/centers-and-facilities/kennedy/pad-39b-water-flow-test-comes-through-loud-and-clear/","https://www.nasa.gov/aeronautics/artemis-sls-launch-sim/"]
+    },
+    {
+      id: "simulation", heading: "More water is not automatically a better solution everywhere",
+      paragraphs: [
+        "NASA simulations using Artemis I data examined interactions between the plume and water system. They showed that suppression can reduce sound-related pressure waves while redirected water can increase pressure in particular areas. The design problem is therefore more subtle than maximizing the number of gallons.",
+        "Testing, measurements, and modeling help engineers find the useful distribution. When watching a launch, the white cloud alone cannot reveal whether each load stayed within limits. A successful system is judged by the protection it provides, not by how spectacular the water looks on camera."
+      ], sourceUrls: ["https://www.nasa.gov/aeronautics/artemis-sls-launch-sim/"]
+    }
+  ],
+  "why-is-earths-sky-blue": [
+    {
+      id: "short-answer", heading: "Air redirects more short-wavelength sunlight toward us",
+      paragraphs: [
+        "Earth's clear daytime sky looks blue because air molecules scatter shorter visible wavelengths more strongly than longer ones. Sunlight arriving from the Sun is redirected across the sky, and some of that scattered light reaches your eyes. The ocean is not painting the atmosphere blue by reflection.",
+        "Sunlight contains a mixture of visible colors. Looking away from the Sun, you see light that has changed direction in the atmosphere rather than only the direct solar beam. This distinction explains why the color of the sky and the apparent color of the Sun need not match."
+      ], sourceUrls: ["https://spaceplace.nasa.gov/blue-sky/en/"]
+    },
+    {
+      id: "rayleigh-scattering", heading: "The wavelength dependence is called Rayleigh scattering",
+      paragraphs: [
+        "Molecules are much smaller than visible-light wavelengths, placing their scattering in the Rayleigh regime. Blue light is redirected more strongly than red light. The perceived color also depends on sunlight's spectrum and human color vision, so the result is not simply whichever wavelength scatters most.",
+        "This is why saying the sky must be violet is incomplete. Our eyes do not respond equally to every wavelength, and the incoming light is not equally strong everywhere in the spectrum. A physical scattering law and a human color experience are related but different parts of the explanation."
+      ], sourceUrls: ["https://www.weather.gov/fgz/SkyBlue"]
+    },
+    {
+      id: "sunsets", heading: "A longer atmospheric path changes the direct sunlight",
+      paragraphs: [
+        "Near sunrise or sunset, direct sunlight crosses a longer path through the atmosphere. More short-wavelength light is scattered out of that beam, allowing warmer colors to become prominent. The Sun does not physically cool into a red star each evening; the path of its light has changed.",
+        "Aerosols, cloud arrangement, and other atmospheric conditions alter the exact appearance. A vivid sunset does not have one guaranteed cause or imply a particular pollution level. NASA's observations of light scattering show that several processes can act together within the same scene."
+      ], sourceUrls: ["https://spaceplace.nasa.gov/blue-sky/en/","https://science.nasa.gov/earth/earth-observatory/crepuscular-rays-and-light-scattering-150090/"]
+    },
+    {
+      id: "white-clouds-black-space", heading: "Cloud droplets and empty space give different views",
+      paragraphs: [
+        "Cloud water droplets are much larger than molecules and scatter visible wavelengths less selectively, helping clouds look white when sufficiently illuminated. Near the horizon, longer paths and repeated scattering can also make otherwise clear sky appear pale rather than the deep blue seen overhead.",
+        "Above most of the atmosphere, far less sunlight is scattered into the observer's surroundings, so the sky becomes dark. The change connects our familiar blue ceiling with the black background in space photographs. Blue sky is evidence of illuminated atmosphere, not a solid colored surface around Earth."
+      ], sourceUrls: ["https://science.nasa.gov/earth/earth-observatory/crepuscular-rays-and-light-scattering-150090/","https://www.weather.gov/fgz/SkyBlue"]
+    }
+  ],
+  "why-does-the-moon-look-upside-down": [
+    {
+      id: "short-answer", heading: "Changing your viewpoint changes which way the Moon appears upright",
+      paragraphs: [
+        "The Moon can look upside down when viewed from the opposite hemisphere because observers stand at different orientations around Earth. Its familiar markings rotate relative to their local horizons. The Moon has not suddenly flipped over, and the lunar phase is essentially the same worldwide at the same moment.",
+        "There is no universal top edge of the lunar disk defined by your horizon. Maps often place lunar north at the top for consistency, while the actual sky view depends on where you stand and the direction you look. Both can correctly show the same world."
+      ], sourceUrls: ["https://science.nasa.gov/moon/top-moon-questions/","https://science.nasa.gov/moon/daily-moon-guide/faq/"]
+    },
+    {
+      id: "hemisphere-view", heading: "Observers look at one object from differently oriented local frames",
+      paragraphs: [
+        "Imagine two people facing a distant picture while holding their heads at different angles. The picture's details stay fixed, but their personal sense of up changes. Across Earth's hemispheres, the geometry of the horizon and the celestial poles creates an analogous change in the Moon's appearance.",
+        "The effect varies continuously with location and viewing circumstances, rather than switching instantly at the equator. NASA's lunar guide asks for the observer's hemisphere to make its presentation more recognizable. This is a display-orientation choice, not evidence that the two hemispheres receive different lunar phases."
+      ], sourceUrls: ["https://science.nasa.gov/moon/daily-moon-guide/faq/","https://science.nasa.gov/moon/top-moon-questions/"]
+    },
+    {
+      id: "phase-versus-tilt", heading: "A rotated crescent is still the same crescent phase",
+      paragraphs: [
+        "The Sun illuminates one half of the Moon, and the Earth-Moon-Sun geometry determines how much of that half we see. Turning the apparent disk relative to the horizon does not change the fraction illuminated. A crescent can therefore look upright, tilted, or bowl-shaped without becoming a different phase.",
+        "The bright limb points toward the Sun's projected direction in the sky. Rules such as waxing means bright on the right assume a particular viewing orientation and are not globally reliable. Follow the phase's progression over time rather than using a fixed left-or-right shortcut everywhere."
+      ], sourceUrls: ["https://science.nasa.gov/moon/moon-phases/","https://science.nasa.gov/moon/top-moon-questions/"]
+    },
+    {
+      id: "maps-and-motion", heading: "Orientation, libration, and optical inversion are separate effects",
+      paragraphs: [
+        "The Moon's apparent angle can change as it moves across your sky. Libration also reveals slightly different portions around its edges, a different effect from rotating the entire view. Neither requires the Moon to stop keeping approximately the same face toward Earth.",
+        "A telescope or image-processing choice may additionally rotate or mirror the scene. Before matching a crater to a map, check the image orientation and the instrument's optical arrangement. A familiar lunar feature appearing in an unfamiliar corner is often a coordinate problem, not a change in lunar geography."
+      ], sourceUrls: ["https://science.nasa.gov/moon/moon-phases/","https://science.nasa.gov/moon/daily-moon-guide/faq/"]
+    }
+  ],
+  "why-does-the-sun-make-a-figure-eight": [
+    {
+      id: "short-answer", heading: "The pattern combines a year's solar positions at one clock time",
+      paragraphs: [
+        "The Sun traces a figure-eight pattern called an analemma when its position is recorded from one location at the same clock time over a year. Earth's tilted axis changes the Sun's seasonal height, while tilt and uneven orbital motion make apparent solar time run ahead of or behind a uniform clock.",
+        "It is not the Sun's path through one day. An analemma photograph combines many observations, often with a separate foreground exposure. Recognizing that time structure prevents mistaking a carefully assembled record for eight-shaped motion occurring between a single sunrise and sunset."
+      ], sourceUrls: ["https://science.nasa.gov/image-article/apod-2006-december-23-the-analemma-and-the-temple-of-olympian-zeus/"]
+    },
+    {
+      id: "seasonal-height", heading: "Earth's tilt creates the north-south seasonal change",
+      paragraphs: [
+        "As Earth orbits the Sun, the direction of its tilted axis remains approximately fixed relative to distant stars. The Sun's declination consequently changes through the year. At a fixed observing site and time, this moves its apparent position higher or lower in the seasonal pattern.",
+        "Latitude and the chosen clock time determine how the completed figure sits relative to the local horizon. A pattern photographed in the morning can lean differently from one made later in the day. Its orientation in a landscape is therefore not a universal diagram that every observer must reproduce."
+      ], sourceUrls: ["https://science.nasa.gov/image-article/apod-2006-december-23-the-analemma-and-the-temple-of-olympian-zeus/","https://science.nasa.gov/image-article/apod-2025-june-21-two-worlds-two-analemmas/"]
+    },
+    {
+      id: "clock-difference", heading: "Apparent solar time does not advance uniformly through the year",
+      paragraphs: [
+        "Earth moves faster along some parts of its elliptical orbit than others. Together with the projection effects of axial tilt, that makes the apparent Sun lead or lag a uniform daily time reference. This difference is associated with the equation of time and supplies the pattern's sideways component.",
+        "Other planets need not produce Earth's familiar shape. NASA's comparison of Earth and Mars shows how different orbital eccentricity changes the analemma. The figure eight is therefore a consequence of a world's rotation and orbit, not a fundamental symbol that sunlight draws everywhere."
+      ], sourceUrls: ["https://science.nasa.gov/image-article/apod-2025-june-21-two-worlds-two-analemmas/"]
+    },
+    {
+      id: "safe-records", heading: "Consistency and solar safety are essential to a meaningful record",
+      paragraphs: [
+        "A useful record keeps the camera position, framing, and time reference consistent. A daylight-saving clock change must not silently shift the observation by an hour. Published composites often explain their exposure sequence because the method is part of the scientific meaning of the image.",
+        "Do not look directly at the Sun or through an unfiltered optical viewfinder. Solar imaging requires appropriate front-mounted filters and equipment-specific guidance. Studying a published analemma or a simulation is the simplest safe way to explore the geometry without attempting a year-long solar photography project."
+      ], sourceUrls: ["https://science.nasa.gov/eclipses/safety/","https://science.nasa.gov/image-article/apod-2006-december-23-the-analemma-and-the-temple-of-olympian-zeus/"]
+    }
+  ],
+  "can-fire-burn-in-space": [
+    {
+      id: "short-answer", heading: "A spacecraft cabin can support a fire",
+      paragraphs: [
+        "Yes, fire can burn inside a spacecraft because the cabin contains oxygen. Microgravity changes how the flame behaves; it does not switch off combustion. An ordinary candle exposed to vacuum would lack its surrounding supply of oxygen, while rocket propellants can carry their own oxidizer.",
+        "The useful distinction is environment, not simply altitude. A pressurized laboratory in orbit and the vacuum outside its wall have very different conditions. NASA studies combustion in controlled spacecraft experiments precisely because real flames can exist there and can threaten crew safety."
+      ], sourceUrls: ["https://www.nasa.gov/glenn/glenn-expertise-space-exploration/physical-sciences-program/combustion-science/","https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-008-fire-protection.pdf"]
+    },
+    {
+      id: "round-flames", heading: "Removing buoyant flow changes the familiar teardrop shape",
+      paragraphs: [
+        "On Earth, hot combustion gases rise while cooler air moves toward the flame. This buoyant circulation helps shape a candle's upward-pointing flame. In orbital microgravity, that circulation is greatly reduced, so fuel and oxygen can meet in a more nearly spherical arrangement under suitable experimental conditions.",
+        "NASA's comparison images show a yellow terrestrial candle flame beside a rounder blue microgravity flame. The difference also involves soot production and transport. It illustrates a particular setup, not a rule that every burning material in every spacecraft always makes a perfect blue ball."
+      ], sourceUrls: ["https://science.nasa.gov/image-detail/candle-flames-3/"]
+    },
+    {
+      id: "ventilation", heading: "Cabin ventilation can feed a flame and carry its products",
+      paragraphs: [
+        "A spacecraft still circulates air mechanically. Fan-driven flow can supply oxygen to burning material and influence the direction of spread. A flame in a ventilated cabin therefore behaves differently from an idealized experiment with almost still surroundings, even though both are in microgravity.",
+        "Smoke and harmful gases also do not simply rise into a familiar ceiling layer. Detection, material selection, and fire response must account for the actual airflow. Less buoyancy does not make fire harmless; it changes the assumptions engineers can safely use when designing protection."
+      ], sourceUrls: ["https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-008-fire-protection.pdf"]
+    },
+    {
+      id: "why-study-it", heading: "Controlled experiments help separate chemistry from fluid motion",
+      paragraphs: [
+        "Earth's buoyant circulation can obscure the slower processes controlling a flame. Microgravity experiments let researchers investigate fuel chemistry, diffusion, soot, and extinction under carefully specified conditions. That work informs combustion models as well as the design of safer spacecraft materials and systems.",
+        "These investigations use specialized equipment and procedures, not informal candle demonstrations in an occupied cabin. When you see a striking orbital flame photograph, ask what fuel, atmosphere, and airflow were used. Those details explain much more than the statement that the fire happened in space."
+      ], sourceUrls: ["https://www.nasa.gov/glenn/glenn-expertise-space-exploration/physical-sciences-program/combustion-science/","https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-008-fire-protection.pdf"]
+    }
+  ],
+  "can-astronauts-cry-in-space": [
+    {
+      id: "short-answer", heading: "Tears can form, but they do not fall down the cheek normally",
+      paragraphs: [
+        "Astronauts can produce tears in space. In orbital microgravity, the liquid tends to cling around the eye rather than falling as familiar drops down the face. The change is mainly in how liquid moves, not a loss of the body's ability to make tears.",
+        "Canadian astronaut Chris Hadfield demonstrated the effect aboard the International Space Station. Because he could not cry on command, he placed drinking water near his eye to show what accumulating liquid would do. It was a fluid-physics demonstration, not a recording of an emotional crying episode."
+      ], sourceUrls: ["https://www.asc-csa.gc.ca/eng/multimedia/search/video/17848?type=2"]
+    },
+    {
+      id: "surface-tension", heading: "The forces holding liquid together become easier to notice",
+      paragraphs: [
+        "Surface tension comes from interactions between molecules at a liquid's surface. It exists on Earth too, where you can notice it in small droplets. In microgravity, the usual downward drainage is much less important, allowing surface forces and contact with the face to shape larger accumulations.",
+        "The water does not acquire stronger molecular bonds merely because it reaches orbit. NASA's surface-tension teaching material emphasizes that the underlying mechanism remains the same. What changes is the balance between that familiar force and the gravity-driven behavior dominating many everyday situations on Earth."
+      ], sourceUrls: ["https://www.nasa.gov/wp-content/uploads/2018/06/stemonstrations_surface-tension.pdf"]
+    },
+    {
+      id: "what-hadfield-showed", heading: "Liquid can collect, spread, and be wiped away",
+      paragraphs: [
+        "In Hadfield's demonstration, the added water collected near his eye and grew into a conspicuous blob. He explained that accumulating tears could spread across the face or nose rather than dropping away. A towel can remove the liquid, returning an unusual situation to a familiar practical task.",
+        "This observation supports the narrow claim that tears do not fall normally in microgravity. It does not show that every person's tears always form an identical shape. Blinking, movement, contact with skin, and the amount of liquid all influence the visible result."
+      ], sourceUrls: ["https://www.asc-csa.gc.ca/eng/multimedia/search/video/17848?type=2"]
+    },
+    {
+      id: "floating-liquid", heading: "The same physics appears in many orbital water demonstrations",
+      paragraphs: [
+        "Floating water drops and capillary experiments make surface tension unusually visible. Without the usual settling into a puddle, a drop can maintain a rounded form until another influence disturbs it. Contact with a surface changes its behavior, which is why water around an eye is not an isolated perfect sphere.",
+        "The broader lesson is that microgravity changes fluid handling rather than suspending ordinary physics. Tears, drinking water, and experimental droplets share molecular behavior, but their boundaries differ. Watching where the liquid touches something often explains more than watching the free-floating part alone."
+      ], sourceUrls: ["https://www.nasa.gov/wp-content/uploads/2018/06/stemonstrations_surface-tension.pdf"]
+    }
+  ],
+  "why-are-spacesuits-white": [
+    {
+      id: "short-answer", heading: "White helps limit heating from direct sunlight",
+      paragraphs: [
+        "Spacewalk suits are commonly white because their outer covering reflects much of the incoming sunlight, helping control heating. The suit must also protect the astronaut in shadow and remove body heat. Its color is one part of a complete thermal system, not the entire reason a person can survive outside.",
+        "The question applies especially to suits designed for spacewalks. Launch-and-entry pressure suits serve a different operating role and can use other colors. A photograph of an orange cabin suit therefore does not contradict the thermal reasoning behind a white spacewalk suit."
+      ], sourceUrls: ["https://www.nasa.gov/centers-and-facilities/johnson/spacewalk-spacesuit-basics/","https://www.nasa.gov/humans-in-space/what-is-a-spacesuit/"]
+    },
+    {
+      id: "layered-protection", heading: "Different layers solve different engineering problems",
+      paragraphs: [
+        "Under the outer fabric, a spacewalk suit includes layers for pressure retention, restraint, insulation, and protection. The pressure bladder holds the breathing environment, while restraint material limits how it expands. Other layers help resist tearing, abrasion, and small particles encountered during work outside.",
+        "NASA describes the insulation as working somewhat like a thermos, reducing unwanted heat exchange. The white outer material also has mechanical and protective duties. Painting ordinary clothing white would provide neither a pressure vessel nor the life-support functions needed in a vacuum."
+      ], sourceUrls: ["https://www.nasa.gov/centers-and-facilities/johnson/spacewalk-spacesuit-basics/"]
+    },
+    {
+      id: "body-heat", heading: "An astronaut can need cooling even while surrounded by vacuum",
+      paragraphs: [
+        "Working astronauts generate metabolic heat, and vacuum provides no surrounding air to carry it away by normal convection. A liquid-cooling garment circulates water through small tubes near the body. The life-support system handles that heat along with other tasks needed to maintain a usable internal environment.",
+        "This is why the phrase space is cold can be misleading when applied to a person inside equipment. Sunlight, shade, exertion, and the suit's thermal properties all matter. A white covering reduces one heat input; it does not eliminate the need to manage heat produced inside."
+      ], sourceUrls: ["https://www.nasa.gov/humans-in-space/what-is-a-spacesuit/","https://www.nasa.gov/podcasts/houston-we-have-a-podcast/spacesuits/"]
+    },
+    {
+      id: "helmet-and-mission", heading: "The visor and mission plan add separate protections",
+      paragraphs: [
+        "Spacewalk helmets include a pressure enclosure and protective visor systems. Gold-coated visors help protect the eyes from intense sunlight; that coating has a different job from the white fabric covering the body. The visible suit combines several materials because no single surface solves every environmental problem.",
+        "Designers also consider mobility, work duration, and expected exposure. A suit for orbital maintenance and one intended for walking on dusty ground face different demands. Understanding its purpose explains the appearance better than assuming all astronaut clothing must follow one universal color rule."
+      ], sourceUrls: ["https://www.nasa.gov/humans-in-space/what-is-a-spacesuit/","https://www.nasa.gov/podcasts/houston-we-have-a-podcast/spacesuits/"]
+    }
+  ],
+  "how-do-space-toilets-work": [
+    {
+      id: "short-answer", heading: "Airflow replaces the usual gravity-assisted collection",
+      paragraphs: [
+        "Space toilets use airflow to guide urine and feces away from the body into collection systems. They cannot rely on waste falling into a bowl. The user also needs positioning aids so that the collection openings and the person's body remain properly aligned in microgravity.",
+        "That makes the system closer to controlled air-assisted collection than an ordinary household water flush. Different spacecraft use different designs, but the central challenge is consistent: capture waste reliably, contain it, and keep the cabin atmosphere clean without relying on a downward direction."
+      ], sourceUrls: ["https://www.nasa.gov/humans-in-space/boldly-go-nasas-new-space-toilet-offers-more-comfort-improved-efficiency-for-deep-space-missions/"]
+    },
+    {
+      id: "separate-paths", heading: "Liquid and solid waste follow different routes",
+      paragraphs: [
+        "A urine funnel and hose collect liquid, while a separate seat opening serves solid waste. Fans create the needed flow, and separators help remove liquid from the air stream. This is an engineered fluid-handling task rather than simply connecting the entire toilet to the vacuum outside.",
+        "NASA's technical work on a dual fan separator describes combining collection functions in compact hardware. Reducing size, mass, maintenance, and user effort matters on a spacecraft. The system must work within a limited cabin while remaining usable for people with different bodies and operating needs."
+      ], sourceUrls: ["https://ntrs.nasa.gov/citations/20140009944"]
+    },
+    {
+      id: "position-and-privacy", heading: "Restraints and usable controls matter as much as plumbing",
+      paragraphs: [
+        "In orbit, sitting does not automatically hold a person against a seat. Foot restraints, handholds, and suitable interfaces help users stay in position. Good collection therefore depends on ergonomics as well as fan performance, especially during a task that must be repeated routinely throughout a mission.",
+        "NASA's waste-system specialists describe training and maintenance as part of normal spacecraft hygiene. Features such as automatic airflow initiation can simplify use, but designs vary. A demonstration of one toilet should not be treated as a complete operating manual for every spacecraft bathroom."
+      ], sourceUrls: ["https://www.nasa.gov/podcasts/houston-we-have-a-podcast/space-hygiene/","https://www.nasa.gov/humans-in-space/boldly-go-nasas-new-space-toilet-offers-more-comfort-improved-efficiency-for-deep-space-missions/"]
+    },
+    {
+      id: "recycling", heading: "Water recovery is a connected system, not the toilet's only job",
+      paragraphs: [
+        "On the space station, collected urine can feed water-recovery equipment that processes wastewater into reusable water. Collection, purification, and water-quality control are separate stages. The often-repeated phrase about drinking yesterday's coffee leaves out the substantial treatment and monitoring between those steps.",
+        "Solid waste is handled differently and should not be imagined flowing through that same drinking-water route. A shorter mission may also make different storage and recycling choices from a long stay in orbit. Waste management is designed around the mission's duration, resources, and life-support architecture."
+      ], sourceUrls: ["https://www.nasa.gov/podcasts/houston-we-have-a-podcast/space-hygiene/","https://www.nasa.gov/humans-in-space/boldly-go-nasas-new-space-toilet-offers-more-comfort-improved-efficiency-for-deep-space-missions/"]
+    }
+  ],
+  "why-do-spacecraft-have-gold-foil": [
+    {
+      id: "short-answer", heading: "The shiny covering is usually a carefully designed thermal blanket",
+      paragraphs: [
+        "The gold-colored covering on many spacecraft is multilayer insulation used to control heat exchange. It is often not gold foil at all. Cassini's blankets looked golden because amber-colored outer material lay over reflective aluminized material, producing the familiar color seen in spacecraft assembly photographs.",
+        "Actual gold does have useful optical properties and is used in some spacecraft applications. The mistake is identifying every golden surface as the same material. A photograph's color alone cannot establish the coating, layer structure, or thermal job of the part being shown."
+      ], sourceUrls: ["https://science.nasa.gov/mission/cassini/thermal-blankets/","https://science.nasa.gov/learn/basics-of-space-flight/chapter11-4/"]
+    },
+    {
+      id: "heat-in-vacuum", heading: "Sunlight and infrared radiation dominate many exposed surfaces",
+      paragraphs: [
+        "In vacuum, there is no surrounding air to provide ordinary convective cooling. A spacecraft absorbs radiation, produces heat internally, conducts heat through its structure, and emits infrared radiation. Engineers must balance those processes to keep equipment within its allowed temperature range.",
+        "The same mission can need protection from solar heating and protection against excessive cooling. Calling the blanket simply a shield against the cold misses half the problem. The useful question is how much energy a component receives, produces, transfers, and radiates under each operating condition."
+      ], sourceUrls: ["https://science.nasa.gov/learn/basics-of-space-flight/chapter11-4/"]
+    },
+    {
+      id: "many-thin-layers", heading: "Several reflective layers reduce radiative transfer",
+      paragraphs: [
+        "Multilayer insulation uses a stack of thin layers rather than one thick metallic shell. Reflective surfaces and separation between layers limit unwanted radiative heat transfer. The blanket is tailored around hardware, attachments, and openings; its wrinkled appearance does not mean a technician wrapped the probe casually.",
+        "Cassini's covering was engineered for its particular thermal environment and mission. Choosing which surfaces to cover is as important as choosing the blanket material. An instrument needing a clear view or a deliberately exposed thermal surface cannot simply be buried under insulation everywhere."
+      ], sourceUrls: ["https://science.nasa.gov/mission/cassini/thermal-blankets/"]
+    },
+    {
+      id: "radiators-and-limits", heading: "Insulation must work alongside surfaces that release heat",
+      paragraphs: [
+        "Electronics and other spacecraft systems generate heat that eventually needs to leave. Thermal-control designs therefore include appropriate radiating surfaces and heat-transfer paths alongside insulation. Covering every exterior surface with a reflective blanket could prevent necessary heat rejection rather than improve the spacecraft.",
+        "Nor is a thin thermal blanket a replacement for an atmospheric-entry heat shield. Those systems face different heating mechanisms and loads. A useful reading of a spacecraft photograph distinguishes insulation, radiators, solar arrays, antennas, and entry protection instead of assigning every shiny layer the same purpose."
+      ], sourceUrls: ["https://science.nasa.gov/learn/basics-of-space-flight/chapter11-4/"]
+    }
+  ],
+  "why-do-some-asteroids-have-moons": [
+    {
+      id: "short-answer", heading: "A moon does not need a planet-sized parent",
+      paragraphs: [
+        "Some asteroids have moons because even a small body's gravity can hold a companion in a suitable orbit. These systems can form through processes including collisions and the shedding of material from a rapidly rotating asteroid. Different systems need not share exactly the same origin.",
+        "An asteroid moon is still a natural satellite, even if both objects are small and irregular. The pair also travels around the Sun. Orbiting a larger asteroid and orbiting the Sun are compatible descriptions at different scales, not competing definitions of where the smaller object is going."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/asteroids/facts/"]
+    },
+    {
+      id: "spinning-apart", heading: "Fast rotation can shed material from a loosely bound body",
+      paragraphs: [
+        "Many asteroids are not single solid boulders. A loosely assembled body can respond to rapid rotation by redistributing or losing material. Some of that material may become a companion rather than escaping completely. Researchers call one related formation mechanism rotational fission.",
+        "Didymos' fast rotation is one reason scientists investigate this explanation for its moon, Dimorphos. A plausible mechanism is not the same as having directly watched the moon's birth. Surface properties, shapes, spin, and orbital behavior help researchers test how well the proposed history fits."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/asteroids/didymos/"]
+    },
+    {
+      id: "finding-companions", heading: "Light changes, radar, and spacecraft reveal small companions",
+      paragraphs: [
+        "Asteroid moons can be difficult to separate from their parent in an ordinary image. Radar echoes, repeated brightness changes, and suitable high-resolution observations can reveal a binary system. A moon passing in front of or behind its parent can produce a recognizable pattern in the combined light.",
+        "Spacecraft observations can provide a much closer view, but a newly announced image is not necessarily the first evidence that a companion exists. NASA describes radar observations as an early clue to Didymos' moon. The discovery method and the later detailed portrait answer different questions."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/asteroids/didymos/","https://science.nasa.gov/solar-system/asteroids/facts/"]
+    },
+    {
+      id: "planetary-defense", heading: "A binary system made a deflection test measurable",
+      paragraphs: [
+        "NASA's DART spacecraft struck Dimorphos in September 2022 to test kinetic-impact deflection. Changing the smaller object's orbit around Didymos provided a measurable outcome. This was a controlled planetary-defense experiment, not an attempt to stop that pair from colliding with Earth.",
+        "A binary orbit also helps researchers investigate mass and the response to an impact. However, a result for one system does not make every asteroid equally easy to move. Internal structure, shape, and ejected material affect momentum transfer, which is why studying these small companions has practical scientific value."
+      ], sourceUrls: ["https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos","https://science.nasa.gov/solar-system/asteroids/didymos/"]
+    }
+  ],
+  "what-is-antimatter": [
+    {
+      id: "short-answer", heading: "Antimatter is measured physics, not just science fiction",
+      paragraphs: [
+        "Antimatter is made from antiparticles: counterparts of ordinary matter particles with the same mass but different properties such as opposite electric charge. The electron's antiparticle is the positively charged positron. Scientists produce and study antimatter, so its existence is not merely a proposed explanation for an unexplained astronomical observation.",
+        "Opposite charge is a helpful starting example, not a definition requiring every antiparticle to be electrically charged. Antihydrogen, for example, combines an antiproton and a positron into an electrically neutral anti-atom. Neutrality does not turn it into ordinary hydrogen."
+      ], sourceUrls: ["https://home.cern/science/physics/antimatter/","https://home.cern/science/experiments/alpha"]
+    },
+    {
+      id: "annihilation", heading: "Annihilation transforms particles into other products",
+      paragraphs: [
+        "When a particle meets its corresponding antiparticle, they can annihilate, converting their mass and motion into other particles. Electron-positron annihilation can produce photons; other particle-antiparticle combinations can produce more complicated outcomes. The process obeys conservation laws rather than making energy appear from nothing.",
+        "The word annihilate can sound like everything simply disappears. Detectors instead register the resulting products, allowing experiments to identify what happened. Early antihydrogen production at CERN relied on such signals to establish that the anti-atoms had been created and then encountered ordinary matter."
+      ], sourceUrls: ["https://home.cern/first-atoms-antimatter-produced-cern/"]
+    },
+    {
+      id: "storage", heading: "An ordinary bottle cannot hold an antimatter sample",
+      paragraphs: [
+        "Contact with ordinary matter makes storage difficult. Experiments isolate tiny amounts using high vacuum and carefully controlled fields. Charged antiparticles can be confined electromagnetically, while neutral antihydrogen requires a different trapping approach based on its magnetic properties and suitably low energies.",
+        "CERN's ALPHA experiment studies trapped antihydrogen to compare matter and antimatter precisely. These are delicate laboratory systems, not fuel tanks filled with a visible glowing liquid. Creating and maintaining an experimental sample is very different from storing a useful industrial quantity."
+      ], sourceUrls: ["https://home.cern/science/experiments/alpha","https://home.cern/science/physics/antimatter/"]
+    },
+    {
+      id: "cosmic-question", heading: "The real mystery is why ordinary matter dominates",
+      paragraphs: [
+        "Known antimatter does not explain dark matter simply by having a mysterious name. Its interactions and annihilation behavior are experimentally studied. One major open question is why the observable universe contains so much more ordinary matter than antimatter, given the near symmetry suggested by basic physical processes.",
+        "Its large energy release per unit mass also does not provide a free energy source for starships. Antimatter must first be produced and contained, requiring substantial resources. Separate the established existence of antiparticles from speculative propulsion systems and from the still-unresolved cosmic matter-antimatter imbalance."
+      ], sourceUrls: ["https://home.cern/science/physics/antimatter/","https://home.cern/first-atoms-antimatter-produced-cern/"]
+    }
+  ],
+  "where-does-gold-come-from-in-space": [
+    {
+      id: "short-answer", heading: "Gold's nuclei were assembled before Earth formed",
+      paragraphs: [
+        "Gold formed through nuclear processes in earlier cosmic events, before the material of our solar system became Earth. Rapid neutron capture, called the r-process, can build heavy nuclei in extremely neutron-rich environments. Neutron-star mergers are an important observed setting, but they may not account for every part of cosmic gold production.",
+        "The Sun does not manufacture gold through its normal hydrogen-burning reactions. Neither does an earthly mine create gold atoms from rock. Mining concentrates an element whose nuclei already existed, while geological processes determine where useful deposits accumulate on our planet."
+      ], sourceUrls: ["https://science.nasa.gov/universe/stars/neutron-stars/magnetars/where-does-gold-come-from-nasa-data-has-clues/"]
+    },
+    {
+      id: "rapid-neutron-capture", heading: "A flood of neutrons changes which nuclei can be built",
+      paragraphs: [
+        "An atom's element is set by the number of protons in its nucleus. Adding neutrons changes its isotope rather than immediately making a different element. In the r-process, nuclei capture neutrons rapidly, and subsequent radioactive decays can turn neutrons into protons, producing different elements.",
+        "This requires unusual conditions, not merely a star being hot. Dense neutron-rich matter released during a neutron-star disruption provides such an environment. The final mix of elements depends on the material's properties and how it expands and cools, so one catchy phrase cannot describe every nuclear step."
+      ], sourceUrls: ["https://science.nasa.gov/universe/stars/neutron-stars/magnetars/where-does-gold-come-from-nasa-data-has-clues/","https://science.nasa.gov/missions/fermi/nasa-missions-probe-game-changing-cosmic-explosion/"]
+    },
+    {
+      id: "merger-evidence", heading: "A kilonova connects a violent merger with heavy elements",
+      paragraphs: [
+        "In 2017, astronomers detected gravitational waves from a neutron-star merger and followed its fading light with telescopes. The associated kilonova provided evidence for newly made heavy elements in expanding material. Observations across different wavelengths helped connect the event with r-process production.",
+        "This does not mean a telescope photographed individual gold atoms or a shining gold cloud. Researchers compare spectra, brightness, and their evolution with physical models. The inference concerns nuclear products and their radiation, not the familiar metallic appearance of a ring under room lighting."
+      ], sourceUrls: ["https://www.hq.eso.org/public/news/eso1733/","https://science.nasa.gov/missions/fermi/nasa-missions-probe-game-changing-cosmic-explosion/"]
+    },
+    {
+      id: "not-one-origin-story", heading: "The full cosmic accounting is still being worked out",
+      paragraphs: [
+        "Researchers investigate additional sites, including material ejected in giant magnetar flares, to explain heavy-element enrichment across cosmic history. Different sources may contribute on different timescales. Evidence for a potential contribution should not be inflated into a claim that one mechanism has replaced every other origin.",
+        "Material from earlier generations of cosmic activity mixed into the gas and dust that formed the solar system. That broad history is well motivated, but tracing a particular wedding ring to one named stellar collision is not possible. The compelling story is inherited cosmic matter, with some details still under investigation."
+      ], sourceUrls: ["https://science.nasa.gov/universe/stars/neutron-stars/magnetars/where-does-gold-come-from-nasa-data-has-clues/","https://www.hq.eso.org/public/news/eso1733/"]
+    }
+  ],
+  "what-is-gravitational-lensing": [
+    {
+      id: "short-answer", heading: "Foreground mass changes the path of background light",
+      paragraphs: [
+        "Gravitational lensing happens when light from a distant object travels through spacetime curved by foreground mass. The background object's image can be distorted, magnified, or split into multiple images. The lens need not be a transparent piece of material: gravity changes the light's path without a glass surface.",
+        "The alignment among observer, foreground lens, and background source determines the appearance. A galaxy cluster can create dramatic arcs, while a star can cause a temporary brightness increase. These are different observational scales of the same underlying gravitational effect."
+      ], sourceUrls: ["https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubbles-gravitational-lenses/"]
+    },
+    {
+      id: "arcs-and-rings", heading: "Repeated images do not mean repeated galaxies exist",
+      paragraphs: [
+        "In strong lensing, light can reach us along different routes around a foreground mass distribution. We may therefore see multiple images of a single background object. Close alignment can produce a ring-like pattern, although real lenses often create partial arcs and irregular configurations rather than perfect circles.",
+        "Magnification can help astronomers study otherwise faint, distant sources. It also stretches and distorts their appearance, requiring a lens model to reconstruct the source. A gravitational lens is not an unlimited telescope that provides any requested view or bypasses the information limits of the observation."
+      ], sourceUrls: ["https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubbles-gravitational-lenses/"]
+    },
+    {
+      id: "weak-lensing", heading: "Subtle distortions reveal a statistical map of mass",
+      paragraphs: [
+        "Weak lensing usually does not produce a dramatic ring. Instead, small changes in the apparent shapes of many background galaxies reveal the collective gravitational influence of foreground structure. Researchers measure patterns across large samples because a single galaxy's original shape is not known directly.",
+        "These measurements help map mass, including matter that does not emit detectable light. They support studies of dark matter, but the map is an inference from gravitational effects rather than a direct photograph of dark-matter particles. Shape measurement, distances, and instrumental effects require careful analysis."
+      ], sourceUrls: ["https://www.esa.int/ESA_Multimedia/Videos/2024/09/Weak_gravitational_lensing_how_Euclid_maps_dark_matter"]
+    },
+    {
+      id: "microlensing", heading: "A temporary brightening can reveal a star or planet",
+      paragraphs: [
+        "With microlensing, the separate images are generally too close together to resolve. Astronomers instead track how a background star's total brightness changes as a foreground object passes near its line of sight. A planet associated with the lens can add a shorter feature to that pattern.",
+        "This method can detect objects through their gravity even when they contribute little visible light. An event still needs enough observations and modeling to constrain its properties. It is a time-dependent alignment, not a permanent magnifying window that researchers can revisit at will."
+      ], sourceUrls: ["https://science.nasa.gov/mission/roman-space-telescope/microlensing/"]
+    }
+  ],
+  "how-do-we-know-what-is-inside-the-sun": [
+    {
+      id: "short-answer", heading: "Several independent measurements test an invisible interior",
+      paragraphs: [
+        "Scientists study the Sun's interior using its natural oscillations, neutrinos produced by nuclear reactions, and physical models checked against observations. We cannot take an ordinary photograph through the photosphere to the core. The interior picture comes from combining different kinds of evidence rather than simply guessing what a star contains.",
+        "A cutaway illustration is therefore a reconstruction, not a camera view. Its layers summarize a physical model of pressure, temperature, composition, and energy transport. The model earns confidence when it explains measurements that were not used merely to draw an attractive diagram."
+      ], sourceUrls: ["https://soho.nascom.nasa.gov/gallery/Helioseismology/mdi004.html","https://www.nobelprize.org/uploads/2018/06/mcdonald-lecture.pdf"]
+    },
+    {
+      id: "solar-seismology", heading: "Solar vibrations reveal conditions along their paths",
+      paragraphs: [
+        "The Sun oscillates in many modes, with waves traveling through its material and producing small changes at the surface. Their frequencies and travel behavior depend on interior conditions. Helioseismology uses these measurements to infer properties such as internal structure and rotation.",
+        "The analogy is listening to an instrument to learn about its construction, although scientists use precise measurements and mathematics rather than a human ear. Different modes sample different parts of the star. Surface motion can therefore carry information about depths that cannot be seen directly."
+      ], sourceUrls: ["https://soho.nascom.nasa.gov/gallery/Helioseismology/mdi004.html","https://science.nasa.gov/universe/exoplanets/symphony-of-stars-the-science-of-stellar-sound-waves/"]
+    },
+    {
+      id: "neutrinos", heading: "Neutrinos bring evidence from nuclear reactions in the core",
+      paragraphs: [
+        "Nuclear fusion produces neutrinos that interact only weakly with matter. Most can escape the solar interior, unlike visible light that cannot travel straight out from the core. Detecting solar neutrinos gives researchers a direct messenger associated with the nuclear processes powering the Sun.",
+        "Early experiments detected fewer electron neutrinos than expected. The Sudbury Neutrino Observatory helped show that neutrinos change type during their journey. Counting the different types resolved the apparent deficit; it did not mean the Sun had secretly stopped producing its expected fusion energy."
+      ], sourceUrls: ["https://www.nobelprize.org/uploads/2018/06/mcdonald-lecture.pdf"]
+    },
+    {
+      id: "tested-not-perfect", heading: "A well-tested model can still have unresolved details",
+      paragraphs: [
+        "Helioseismology and neutrinos test different aspects of the Sun. Their agreement with a nuclear-powered stellar model is stronger evidence than either an illustrative cutaway or a surface color alone. Spectra of the visible layers add information, but they are not a direct chemical sample taken from the core.",
+        "Inference still has limits: wave measurements require modeling, detectors have uncertainties, and solar composition affects predicted structure. Scientists refine the picture as observations improve. Knowing the broad physical architecture does not require claiming perfect knowledge of every motion or ingredient inside the star."
+      ], sourceUrls: ["https://science.nasa.gov/universe/exoplanets/symphony-of-stars-the-science-of-stellar-sound-waves/","https://soho.nascom.nasa.gov/gallery/Helioseismology/mdi004.html","https://www.nobelprize.org/uploads/2018/06/mcdonald-lecture.pdf"]
+    }
+  ],
+  "why-do-we-have-leap-years": [
+    {
+      id: "short-answer", heading: "The seasonal year does not contain a whole number of days",
+      paragraphs: [
+        "We have leap years because the cycle of Earth's seasons takes about 365.2422 days, not exactly 365. Adding an occasional February 29 keeps the civil calendar close to that seasonal cycle. Without the correction, dates would gradually drift relative to equinoxes and solstices.",
+        "The relevant measure is the tropical year, associated with the cycle of seasons. A calendar must assign whole days to years, while nature does not provide an exact whole-number fit. Leap days are bookkeeping that handles the mismatch, not a change in how Earth moves."
+      ], sourceUrls: ["https://aa.usno.navy.mil/faq/leap_years"]
+    },
+    {
+      id: "gregorian-rule", heading: "Every fourth year is only the first part of the rule",
+      paragraphs: [
+        "In the Gregorian calendar, a year divisible by four is normally a leap year. However, a year divisible by 100 is not a leap year unless it is also divisible by 400. These exceptions prevent the simple four-year pattern from adding slightly too many days.",
+        "The year 2000 qualified because it was divisible by 400. The year 1900 did not, and 2100 will not. Test a century year with the full rule rather than assuming the final two zeros make it an exception in every case."
+      ], sourceUrls: ["https://aa.usno.navy.mil/faq/leap_years","https://aa.usno.navy.mil/faq/calendars"]
+    },
+    {
+      id: "small-mismatch", heading: "A nearly correct rule still needs long-term adjustment",
+      paragraphs: [
+        "A leap day every four years gives an average of 365.25 days. The Gregorian system instead includes 97 leap days per 400 years, producing an average of 365.2425 days. That is much closer to the tropical year, although it is not a permanent exact identity.",
+        "The earlier Julian calendar used the simpler four-year pattern. Its accumulated drift helped motivate Gregorian reform. Calendar history also involves cultural and religious choices, so the astronomical explanation should not be mistaken for a claim that every society uses the same calendar for every purpose."
+      ], sourceUrls: ["https://aa.usno.navy.mil/faq/calendars"]
+    },
+    {
+      id: "not-extra-orbit", heading: "Leap day changes the calendar, not the planet",
+      paragraphs: [
+        "Earth does not take an extra revolution around the Sun in a leap year, nor does February 29 mean that each ordinary day becomes longer. We are grouping days into calendar years differently. The seasonal cycle continues while our date labels make their periodic correction.",
+        "Equinox and solstice times can shift within the calendar from one year to the next, partly because of the leap-year cycle. Earth's closest approach to the Sun follows a different orbital timing measure. Keeping those definitions separate explains why a calendar year is not simply one universal astronomical clock."
+      ], sourceUrls: ["https://aa.usno.navy.mil/faq/seasons_orbit","https://aa.usno.navy.mil/faq/leap_years"]
+    }
+  ],
+  "why-are-sunspots-dark": [
+    {
+      id: "short-answer", heading: "Sunspots are cooler than their surroundings, not cold",
+      paragraphs: [
+        "Sunspots look dark because they are cooler and emit less visible light than the surrounding photosphere. They are still extremely hot and luminous. Their apparent darkness is a contrast effect, not evidence that holes have opened through the Sun or that parts of it have stopped existing.",
+        "A photograph usually exposes for the brilliant solar surroundings. A region producing less light then looks dark beside them. The distinction is similar to calling a dim lamp dark against a much brighter background: relative brightness and the absence of light are not the same thing."
+      ], sourceUrls: ["https://science.nasa.gov/earth/earth-observatory/sunspots-and-the-solar-max/"]
+    },
+    {
+      id: "magnetic-heat-flow", heading: "Strong magnetic fields interfere with heat transport",
+      paragraphs: [
+        "The Sun's outer layers transport energy partly through convection, with hot material rising and cooler material sinking. Intense magnetic fields in sunspot regions inhibit this motion, reducing the energy brought toward the visible surface locally. The resulting region is cooler than its surroundings.",
+        "This is not a patch of solid ground casting a shadow onto the Sun. The photosphere is part of a dynamic plasma environment. Describing a magnetic field as blocking heat is a useful shorthand, provided it does not suggest a rigid lid resting on an ordinary flame."
+      ], sourceUrls: ["https://science.nasa.gov/image-article/apod-2005-november-6-a-sunspot-up-close/"]
+    },
+    {
+      id: "structure-and-activity", heading: "A spot's structure traces a changing magnetic region",
+      paragraphs: [
+        "A developed sunspot often has a darker central umbra surrounded by a lighter penumbra. Magnetic field strength and geometry vary through these regions. Spots can grow, change shape, and disappear, while their numbers generally rise and fall through the Sun's roughly eleven-year activity cycle.",
+        "Active regions can be associated with solar flares and coronal mass ejections, but a spot is not itself an explosion. A photograph of a large spot does not establish that an Earth-directed eruption is imminent. Space-weather assessment requires measurements of the magnetic environment and actual solar activity."
+      ], sourceUrls: ["https://science.nasa.gov/earth/earth-observatory/sunspots-and-the-solar-max/"]
+    },
+    {
+      id: "safe-viewing", heading: "Observe the Sun only with suitable solar protection",
+      paragraphs: [
+        "Never look directly at the Sun through unfiltered eyes, binoculars, telescopes, or camera viewfinders. Ordinary sunglasses are not safe solar viewers. Magnifying optics require appropriate solar filters securely placed at the front of the instrument and guidance from a knowledgeable observer or manufacturer.",
+        "Do not place eclipse glasses behind binoculars or a telescope: concentrated sunlight can damage the filter and injure your eyes. Solar observatory images are the simplest safe way to inspect sunspots without equipment. Their detail reveals real magnetic structure without requiring you to risk direct viewing."
+      ], sourceUrls: ["https://science.nasa.gov/eclipses/safety/"]
+    }
+  ],
+  "what-is-the-solar-wind": [
+    {
+      id: "short-answer", heading: "The Sun continually releases a flow of charged particles",
+      paragraphs: [
+        "The solar wind is an outward flow of plasma from the Sun's outer atmosphere. It contains charged particles, mainly protons and electrons, and carries magnetic fields into interplanetary space. It is not ordinary air, visible sunlight, or a gust that an astronaut would feel like a breeze on Earth.",
+        "Sunlight is electromagnetic radiation; solar-wind material is matter. The two travel differently and affect spacecraft and planets in different ways. Keeping them separate helps explain why observing a solar eruption does not mean all of its possible effects arrive at Earth immediately."
+      ], sourceUrls: ["https://science.nasa.gov/sun/what-is-the-solar-wind/"]
+    },
+    {
+      id: "coronal-source", heading: "Its source is the Sun's hot and magnetized corona",
+      paragraphs: [
+        "The corona is an extremely hot, extended solar atmosphere. Material escapes outward, shaped and accelerated by processes involving heat, plasma, and magnetic fields. The details of that acceleration remain a research subject; the solar wind is not simply smoke rising from a chemical fire.",
+        "Coronal holes are regions with relatively low density and magnetic connections that allow material to escape into space. They can supply high-speed streams. The word hole describes their appearance in certain observations, not a tunnel drilled through the Sun or a place where all matter is absent."
+      ], sourceUrls: ["https://science.nasa.gov/reference/the-heliopedia/"]
+    },
+    {
+      id: "earth-and-storms", heading: "Earth's magnetic environment responds to a changing flow",
+      paragraphs: [
+        "Earth's magnetic field forms a magnetosphere that interacts with the solar wind. Changes in the incoming plasma and magnetic field can transfer energy into this environment. Processes in the magnetosphere help accelerate particles that produce auroras when they interact with the upper atmosphere.",
+        "A coronal mass ejection is a large solar eruption, not another name for the continuous wind. Fast streams can also disturb Earth's environment. Whether an event causes significant effects depends on its arrival, field orientation, and other conditions; a generic explanation is not a live aurora forecast."
+      ], sourceUrls: ["https://science.nasa.gov/sun/what-is-the-solar-wind/","https://science.nasa.gov/reference/the-heliopedia/"]
+    },
+    {
+      id: "solar-system-scale", heading: "The flow helps shape a vast solar neighborhood",
+      paragraphs: [
+        "The solar wind expands through the planetary system and helps define the heliosphere, the Sun's surrounding region of influence. Its interaction with interstellar material creates distant boundaries. These are plasma boundaries rather than a solid shell with an edge that spacecraft must break through.",
+        "Solar-wind measurements also help explain comet plasma tails and conditions experienced by missions between planets. For a current alert, consult an operational space-weather service rather than assuming the flow is always equally strong. The basic phenomenon is continuous, while its speed, density, and magnetic properties vary."
+      ], sourceUrls: ["https://science.nasa.gov/learn/basics-of-space-flight/chapter1-1/","https://science.nasa.gov/sun/what-is-the-solar-wind/"]
+    }
+  ],
+  "why-is-olympus-mons-so-big": [
+    {
+      id: "short-answer", heading: "Long-lived volcanism built a very broad shield",
+      paragraphs: [
+        "Olympus Mons grew enormous because repeated volcanic activity could build up in the same general region over a long time. Mars lacks Earth's style of moving tectonic plates, and its lower gravity helps permit large volcanic structures. No single explanation alone accounts for every detail of the mountain.",
+        "It is a shield volcano with broad, gently sloping flanks, not a narrow needle towering above Mars. ESA describes it as rising about 22 kilometers above surrounding plains. Quoted heights vary with the reference level, so comparisons should say what the measurement is relative to."
+      ], sourceUrls: ["https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/At_the_foot_of_the_Red_Planet_s_giant_volcano"]
+    },
+    {
+      id: "stationary-building", heading: "The volcanic source could feed one region repeatedly",
+      paragraphs: [
+        "On Earth, plate motion can carry a volcano away from its underlying magma source, helping produce a chain rather than continually enlarging one edifice. Mars does not show the same global plate-tectonic system. A long-lived source could keep adding material to a relatively fixed location.",
+        "That explanation is a geological interpretation supported by landforms and modeling, not a movie of the mountain's entire history. Repeated lava flows, loading of the crust, and deformation all contribute to the structure scientists investigate. The mountain is not simply one eruption that happened to be unusually tall."
+      ], sourceUrls: ["https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015JE004896"]
+    },
+    {
+      id: "broad-not-steep", heading: "Its size includes the footprint, slopes, and surrounding deformation",
+      paragraphs: [
+        "Olympus Mons extends across hundreds of kilometers, making its width as important as its height. Its gently rising shield and striking edge scarps are different features. A dramatic perspective illustration can compress the horizontal scale or exaggerate relief, making the whole volcano look much steeper than it is.",
+        "The weight of the edifice also affects the crust beneath it. Researchers study flexure and gravitational spreading to understand fractures and deformation around the volcano. Those processes connect its enormous dimensions with its geological history rather than treating the mountain as a rigid cone on an unchanged floor."
+      ], sourceUrls: ["https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/At_the_foot_of_the_Red_Planet_s_giant_volcano","https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015JE004896"]
+    },
+    {
+      id: "reading-its-history", heading: "A volcanic landscape is not proof of an eruption today",
+      paragraphs: [
+        "The summit's overlapping calderas record a complex history of collapse and volcanic activity. Geological mapping compares structures and surface relationships to reconstruct that sequence. Different parts of the volcano can record different episodes rather than sharing one simple age.",
+        "Olympus Mons is not known to be erupting now. Calling a flow young in planetary geology does not necessarily mean it formed within recorded human history. When reading a spectacular headline, distinguish an ancient landform, an estimated geological age, and a directly observed current eruption."
+      ], sourceUrls: ["https://www.usgs.gov/maps/geologic-map-olympus-mons-caldera-mars"]
+    }
+  ],
+  "can-meteorites-come-from-mars": [
+    {
+      id: "short-answer", heading: "Some rocks on Earth really started on another planet",
+      paragraphs: [
+        "Yes. Some meteorites found on Earth are rocks ejected from Mars by large impacts. They traveled through space before reaching our atmosphere and surviving to the ground. Their Martian origin is established through laboratory evidence, not merely because they look red or resemble a rover photograph.",
+        "Most meteorites come from asteroids, and some come from the Moon. These different origins are why scientists examine mineral composition, chemistry, ages, and other signatures. A meteorite is defined by surviving its journey to a surface, not by belonging to one particular parent world."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/meteors-meteorites/facts/"]
+    },
+    {
+      id: "escape-and-transfer", heading: "An impact can launch a small fraction of rock into space",
+      paragraphs: [
+        "A sufficiently energetic impact excavates material and can accelerate some fragments beyond Mars' escape speed. Much of the debris does not escape, and much of what escapes never reaches Earth. Interplanetary transfer depends on the resulting orbit and later gravitational encounters, not a direct throw aimed at our planet.",
+        "The process can shock and alter the rock, leaving additional evidence for researchers. Its travel history is distinct from its formation age: a rock may have crystallized long before the impact that launched it. Neither date automatically tells you when it finally landed on Earth."
+      ], sourceUrls: ["https://ntrs.nasa.gov/search.jsp?R=20000085942","https://science.nasa.gov/solar-system/meteors-meteorites/facts/"]
+    },
+    {
+      id: "gas-fingerprint", heading: "Trapped gases provide a powerful planetary fingerprint",
+      paragraphs: [
+        "Some Martian meteorites contain gas trapped in material affected by impact. Scientists compare its elemental and isotopic composition with measurements of Mars' atmosphere, including those made by the Viking landers. The match is much more diagnostic than a general resemblance in color or shape.",
+        "Mineralogy and rock chemistry support the identification across the meteorite group. Not every sample contains an equally useful pocket of atmospheric gas, so classification uses the full body of evidence. The strongest explanation combines mutually consistent measurements rather than relying on one dramatic clue."
+      ], sourceUrls: ["https://science.nasa.gov/resource/cleaning-a-martian-meteorite/","https://ntrs.nasa.gov/search.jsp?R=20000085942"]
+    },
+    {
+      id: "limits-of-samples", heading: "A natural sample is valuable but loses some geological context",
+      paragraphs: [
+        "Meteorites let laboratories study Martian material with instruments that cannot all fit on a rover. But a naturally delivered rock usually lacks a precisely documented collection site on Mars. Its relationship to neighboring layers and landforms can therefore be harder to reconstruct than for a carefully collected sample.",
+        "Arrival on Earth also introduces contamination concerns, which researchers manage during analysis. Organic compounds or an unusual microscopic shape alone do not prove Martian life. These rocks provide evidence about planetary history, but identifying where a rock came from is a different question from identifying biology."
+      ], sourceUrls: ["https://science.nasa.gov/resource/cleaning-a-martian-meteorite/","https://science.nasa.gov/solar-system/meteors-meteorites/facts/"]
+    }
+  ],
+  "how-do-astronauts-drink-water": [
+    {
+      id: "short-answer", heading: "Contain the water instead of expecting it to pour",
+      paragraphs: [
+        "Astronauts commonly drink from sealed pouches or containers with straws. In orbital microgravity, water does not reliably settle at the bottom of an ordinary cup and pour toward a person's mouth. Keeping it contained lets the astronaut control where the liquid goes.",
+        "Water has not lost its ability to flow or become weightless in the sense of having no mass. Instead, the usual gravity-driven arrangement of liquid and air changes. Surface tension, wetting, and forces from handling the container become much more noticeable than at the kitchen table."
+      ], sourceUrls: ["https://svs.gsfc.nasa.gov/11412/"]
+    },
+    {
+      id: "floating-drops", heading: "A floating drop is held together by surface tension",
+      paragraphs: [
+        "When released carefully, water can form floating blobs rather than falling into a puddle. Surface tension tends to reduce the exposed surface area, favoring a rounded shape. Contact with a hand or another surface can change the shape because the liquid also interacts with that material.",
+        "Astronaut Andy Thomas described everyday water handling aboard Mir, including water clinging to hands and drinks stored in bags with closable straws. His account illustrates why a dramatic floating-droplet demonstration is not a complete picture of routine spacecraft housekeeping. Uncontained liquid creates cleanup problems around equipment."
+      ], sourceUrls: ["https://www.nasa.gov/history/SP-4225/documentation/thomas-letters/typical.htm"]
+    },
+    {
+      id: "special-cups", heading: "A carefully shaped cup can guide liquid to its rim",
+      paragraphs: [
+        "Space cups use geometry and capillary effects to make an open container practical in microgravity. A specially shaped corner provides a route for liquid to move toward the drinking edge. The design works with surface forces rather than trying to recreate the downward pull of an ordinary tabletop setting.",
+        "NASA's Capillary Beverage investigation tested this approach aboard the International Space Station, including drinking from specialized cups. This is an example of fluid-physics research informing a familiar activity. It does not mean every drink on every mission has been served in an open cup ever since."
+      ], sourceUrls: ["https://www.nasa.gov/blogs/stationreport/2015/07/08/iss-daily-summary-report-07-08-15/","https://svs.gsfc.nasa.gov/11412/"]
+    },
+    {
+      id: "small-design-big-use", heading: "The cup solves a delivery problem, not missing gravity inside the body",
+      paragraphs: [
+        "The central engineering challenge is moving liquid predictably from storage to a person's mouth without letting it escape. A pouch, closable straw, or capillary cup offers a different way to control that route. Their usefulness depends on the task, container, and fluid properties.",
+        "Look beyond the novelty of a floating water sphere. These experiments help researchers understand how fluids behave when gravity no longer organizes them in the familiar way. A simple drink becomes a compact demonstration of principles that also matter in tanks and other spacecraft fluid systems."
+      ], sourceUrls: ["https://svs.gsfc.nasa.gov/11412/","https://www.nasa.gov/blogs/stationreport/2015/07/08/iss-daily-summary-report-07-08-15/"]
+    }
+  ],
+  "how-do-rockets-work-in-space": [
+    {
+      id: "short-answer", heading: "A rocket pushes exhaust backward, not against surrounding air",
+      paragraphs: [
+        "Rockets work in a vacuum because they accelerate and expel material. The exhaust gains momentum in one direction while the rocket gains momentum in the other. There is no requirement for nearby air, a solid surface, or another external object to push against.",
+        "The interaction happens between the rocket and its propellant. The engine and nozzle direct the outgoing flow, producing thrust on the vehicle. Saying that the exhaust pushes against empty space obscures the real mechanism: a controlled exchange of momentum as material leaves the rocket."
+      ], sourceUrls: ["https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/rocket-thrust/"]
+    },
+    {
+      id: "carried-oxidizer", heading: "A chemical rocket carries what its reaction needs",
+      paragraphs: [
+        "A jet engine typically takes oxygen from the surrounding atmosphere. A chemical rocket carries its oxidizer along with its fuel, whether in separate liquid tanks or combined within a solid propellant formulation. It therefore does not need atmospheric oxygen to keep the reaction operating.",
+        "Fuel and oxidizer are not interchangeable terms. They play different roles in the chemical reaction, and together they form the propellants. Carrying the required ingredients increases the vehicle's launch mass, which helps explain why rocket design is so sensitive to propellant and structural weight."
+      ], sourceUrls: ["https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/rocket-thrust/"]
+    },
+    {
+      id: "momentum", heading: "The principle is motion, not a wall of exhaust",
+      paragraphs: [
+        "Newton's laws connect the expelled propellant and the accelerating rocket. Faster exhaust and the rate at which mass is expelled influence thrust. The rocket does not need to catch up with a previous cloud of exhaust or build a platform behind itself to continue accelerating.",
+        "This also explains why a rocket can change course in space by directing thrust appropriately. The absence of air removes familiar aerodynamic steering, but it does not remove forces. A spacecraft's velocity changes when engines apply a net force, regardless of whether an atmosphere is present."
+      ], sourceUrls: ["https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/"]
+    },
+    {
+      id: "coasting", heading: "Engine shutdown does not make a spacecraft stop",
+      paragraphs: [
+        "On a road, friction and drag slow an unpowered vehicle. Spacecraft face different conditions, so they can spend long intervals coasting between engine burns. Gravity still changes their paths; coasting does not mean that all forces have vanished or that the route must remain straight.",
+        "Thrust is needed to change motion, not simply to possess motion. This distinction explains why a mission can turn its engines off and remain in orbit. It also separates two questions often confused in science fiction: how a spacecraft produces acceleration and how it continues traveling afterward."
+      ], sourceUrls: ["https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/"]
+    }
+  ],
+  "why-do-rockets-curve-after-launch": [
+    {
+      id: "short-answer", heading: "Reaching orbit requires sideways speed as well as height",
+      paragraphs: [
+        "Orbital rockets curve after launch because going up is not enough to stay in orbit. They must build substantial horizontal velocity so that, while gravity pulls them toward Earth, their path continually carries them around it. The changing direction is usually a planned part of reaching the target orbit.",
+        "A vehicle can cross a conventional boundary of space and still fall back without completing an orbit. Altitude tells you how high it is, not whether it has the right velocity. That distinction is central to understanding why a launch does not remain vertical all the way."
+      ], sourceUrls: ["https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/flight-to-orbit/"]
+    },
+    {
+      id: "initial-climb", heading: "The early climb and later acceleration solve different problems",
+      paragraphs: [
+        "A rocket initially climbs clear of its launch infrastructure and the densest lower atmosphere. As the ascent continues, its flight direction changes toward the required orbital path. Designers balance atmospheric loads, gravity losses, vehicle performance, and safety rather than choosing one ideal curve for every mission.",
+        "Orbit depends on a velocity vector: both speed and direction matter. An orbit-bound launch and a suborbital flight therefore need not follow the same profile. Even two orbital launches can take different routes because their destinations, launch sites, and vehicle capabilities differ."
+      ], sourceUrls: ["https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/flight-to-orbit/","https://ntrs.nasa.gov/api/citations/20150000182/downloads/20150000182.pdf"]
+    },
+    {
+      id: "gravity-turn", heading: "A gravity turn is a trajectory technique, not an uncontrolled fall",
+      paragraphs: [
+        "After an initial change away from vertical, gravity can help bend the velocity direction as the vehicle ascends. In an idealized gravity turn, thrust is aligned with the direction of travel. Real guidance systems manage the trajectory within practical constraints rather than leaving a rocket to tip over accidentally.",
+        "The vehicle's orientation and its direction of motion are related but not identical concepts. Pitch describes rotation of the rocket; the flight path describes where it is going. Watching the nose tilt does not by itself reveal every detail of the guidance program or aerodynamic loading."
+      ], sourceUrls: ["https://ntrs.nasa.gov/api/citations/20150000182/downloads/20150000182.pdf","https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/rocket-rotations/"]
+    },
+    {
+      id: "camera-perspective", heading: "A curved trail is not enough to diagnose a launch",
+      paragraphs: [
+        "A ground camera compresses a three-dimensional flight into a two-dimensional image. As the rocket travels downrange, perspective changes how steep or horizontal its path appears. A bright exhaust trail can make that projected curve especially dramatic without showing the vehicle's full trajectory.",
+        "Use official flight commentary and mission telemetry rather than judging success from a single photograph. A planned turn is normal, but that does not make every unusual motion harmless. The scientific point is narrower: orbit requires the right motion around Earth, not simply the highest possible vertical climb."
+      ], sourceUrls: ["https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/flight-to-orbit/","https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/rocket-rotations/"]
+    }
+  ],
+  "what-is-space-junk": [
+    {
+      id: "short-answer", heading: "Orbital debris is human-made material that no longer serves a purpose",
+      paragraphs: [
+        "Space junk, or orbital debris, includes nonfunctional satellites, discarded rocket stages, and fragments left by breakups or collisions. It ranges from large structures to tiny particles. A working satellite is not automatically debris, although it can become debris if it stops functioning and remains in orbit.",
+        "Natural meteoroids are a different population, even though both can damage spacecraft. The distinction matters because human activity can prevent or reduce some orbital debris. A fragment released today may remain a hazard long after the original mission has ended."
+      ], sourceUrls: ["https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-orbital-debris/"]
+    },
+    {
+      id: "speed-and-size", heading: "A small fragment can carry a dangerous amount of energy",
+      paragraphs: [
+        "Objects in Earth orbit move rapidly, and intersecting paths can create very high relative collision speeds. The danger is not determined by size alone. A small fast fragment can puncture or seriously damage hardware that would easily withstand a similar object moving slowly on Earth.",
+        "ESA highlights the destructive energy of centimeter-scale debris to explain why even apparently minor fragments deserve attention. Impact direction, relative speed, material, and shielding all affect the outcome. There is no universal safe size below which every spacecraft can ignore a collision."
+      ], sourceUrls: ["https://www.esa.int/media/the-impact-of-space-debris"]
+    },
+    {
+      id: "tracking-limits", heading: "Tracking helps, but the catalog is not the whole population",
+      paragraphs: [
+        "Ground-based radars and telescopes track many objects and help operators assess close approaches. Not every small piece can be followed individually. Estimates of the smaller population also use models and evidence such as impact marks on returned space-exposed surfaces.",
+        "A warning is an assessment under uncertainty, not a guarantee that two objects will collide. Operators may maneuver when the predicted risk warrants it, provided their spacecraft can do so. Smaller untracked particles instead motivate protective design and limiting the production of new debris."
+      ], sourceUrls: ["https://www.esa.int/articles/space-debris-faq-frequently-asked-questions"]
+    },
+    {
+      id: "preventing-more", heading: "Avoiding new fragments is easier than collecting every old one",
+      paragraphs: [
+        "Debris mitigation includes reducing accidental breakups, managing stored energy, and planning what happens after a mission. Appropriate disposal depends on the orbit and spacecraft. Atmospheric reentry is not equally quick or practical from every altitude, so an abandoned object does not necessarily disappear soon.",
+        "Collisions can generate additional fragments, increasing later risks. This feedback is the concern behind discussions of a debris cascade, not a prediction that all of space instantly becomes impassable. Sustainable operations combine prevention, monitoring, avoidance, and carefully targeted removal rather than one giant cleanup sweep."
+      ], sourceUrls: ["https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-orbital-debris/","https://www.esa.int/articles/space-debris-faq-frequently-asked-questions"]
+    }
+  ],
+  "how-do-spacecraft-get-power-far-from-sun": [
+    {
+      id: "short-answer", heading: "Some missions turn radioactive decay heat into electricity",
+      paragraphs: [
+        "Some distant spacecraft use radioisotope thermoelectric generators, or RTGs, instead of relying on sunlight. An RTG converts heat from the natural radioactive decay of plutonium-238 into electrical power. Other missions use large solar arrays where the available sunlight and mission requirements make them practical.",
+        "The choice is not simply that every spacecraft beyond Mars needs nuclear power. NASA's Juno demonstrates solar power at Jupiter. Engineers weigh distance, required electricity, thermal conditions, pointing, mass, and available technology rather than applying one fixed boundary to the solar system."
+      ], sourceUrls: ["https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/overview/","https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/faq/"]
+    },
+    {
+      id: "weak-sunlight", heading: "Solar panels must work with a diminishing energy supply",
+      paragraphs: [
+        "Sunlight spreads out as it travels, so the available solar energy per unit area falls with the square of distance from the Sun. At twice the distance, a similarly oriented panel receives roughly one quarter of the sunlight, before considering efficiency and other engineering factors.",
+        "Larger arrays and efficient low-light cells can extend the reach of solar power, but they bring their own constraints. An instrument-rich mission in deep space has to support communications, computing, and thermal needs as well as science. A power system must fit the entire operating plan."
+      ], sourceUrls: ["https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/faq/"]
+    },
+    {
+      id: "not-a-reactor", heading: "An RTG is not a miniature fission reactor",
+      paragraphs: [
+        "An RTG's heat source decays naturally; it does not rely on a controlled chain reaction as a nuclear reactor does. Thermocouples use a temperature difference to produce electricity. Conventional RTGs have no moving parts, which is valuable for missions that cannot receive maintenance visits.",
+        "Only part of the heat becomes electricity. The rest still has to be managed and can sometimes help keep spacecraft components warm. A radioisotope heater is a related but different device: it supplies heat directly and should not automatically be counted as an electrical generator."
+      ], sourceUrls: ["https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/overview/"]
+    },
+    {
+      id: "power-budget", heading: "Long life still comes with a finite power budget",
+      paragraphs: [
+        "Radioisotope systems do not provide unlimited energy or constant electrical output forever. Fuel decay and changes in conversion performance reduce available power over time. Mission teams must plan how instruments, transmitters, heaters, and other loads fit within the electrical supply at each stage.",
+        "Cassini's power engineering illustrates why electricity and propulsion are separate systems. Power runs spacecraft functions, while propulsion changes motion using its own design and propellants. Calling an RTG a nuclear engine confuses the source of onboard electricity with the mechanism that pushes the spacecraft."
+      ], sourceUrls: ["https://science.nasa.gov/missions/cassini/insiders-cassini-power-propulsion-and-andrew-ging/"]
+    }
+  ],
+  "why-is-moon-dust-dangerous": [
+    {
+      id: "short-answer", heading: "Tiny rock fragments can cause surprisingly large problems",
+      paragraphs: [
+        "Moon dust is troublesome because its fine particles can be sharp, abrasive, and difficult to remove. They work into seals, cling to equipment, and travel indoors on spacesuits. A material that looks like soft gray powder can behave more like a collection of microscopic cutting edges.",
+        "The wider surface layer is called regolith: broken rock, mineral grains, and impact-produced material. Dust is its fine fraction, not a separate layer of ordinary garden soil. Lunar regolith lacks the organic ingredients and familiar weathering history associated with much of Earth's soil."
+      ], sourceUrls: ["https://science.nasa.gov/biological-physical/what-is-lunar-regolith/"]
+    },
+    {
+      id: "sharp-grains", heading: "The Moon does not polish grains like an earthly beach",
+      paragraphs: [
+        "On Earth, flowing water and wind repeatedly move and wear down many exposed grains. The Moon has no comparable weather system. Impacts shatter and modify surface material, leaving angular fragments rather than reliably smoothing every grain into a tiny rounded pebble.",
+        "That texture matters wherever two surfaces must move or fit tightly together. Dust can abrade suit joints and interfere with seals. A coating on a radiator or optical surface can also change how equipment handles heat or collects light, even without a dramatic mechanical failure."
+      ], sourceUrls: ["https://www.nasa.gov/centers-and-facilities/kennedy/nasa-technology-helps-guard-against-lunar-dust/"]
+    },
+    {
+      id: "clinging-and-cabins", heading: "Keeping dust outside is harder than brushing off a boot",
+      paragraphs: [
+        "Electrical charging adds another complication. Sunlight, charged particles, and contact between materials can affect how dust interacts with surfaces. NASA experiments investigate these processes because behavior measured in an earthly laboratory does not automatically reproduce the lunar environment or reduced gravity.",
+        "Dust carried into a cabin becomes an exposure concern as well as a cleaning task. Fine particles should not be treated as harmless simply because they are natural. Engineers must control contamination and inhalation while protecting equipment; a single universal claim about safe lunar dust would hide important uncertainties."
+      ], sourceUrls: ["https://www.nasa.gov/missions/artemis/nasa-experiment-sheds-light-on-highly-charged-moon-dust/","https://science.nasa.gov/biological-physical/what-is-lunar-regolith/"]
+    },
+    {
+      id: "keeping-it-out", heading: "Exploration needs dust management, not one magic coating",
+      paragraphs: [
+        "An electrodynamic dust shield uses changing electric fields to lift and move particles from a surface. NASA has developed this approach for applications such as optical windows and thermal surfaces. Its appeal is removing contamination without relying entirely on rubbing an abrasive layer across delicate hardware.",
+        "A lunar habitat still needs coordinated choices about suits, seals, cleaning, and operations. Protecting one panel does not dustproof an entire base. The practical lesson is that lunar engineering must account for the small material underfoot as carefully as the large rocket that reaches it."
+      ], sourceUrls: ["https://www.nasa.gov/centers-and-facilities/kennedy/nasa-technology-helps-guard-against-lunar-dust/"]
+    }
+  ],
+  "how-hot-and-cold-is-the-moon": [
+    {
+      id: "short-answer", heading: "There is no single temperature for the Moon",
+      paragraphs: [
+        "The Moon's surface can reach about 127 degrees Celsius in full sunlight and fall to around minus 173 degrees Celsius in darkness, according to NASA's overview. These are illustrative surface extremes, not a temperature that applies everywhere. Local time, latitude, terrain, and the material being measured all matter.",
+        "A weather forecast on Earth usually describes air temperature under specified conditions. On the Moon, with its extremely thin exosphere, that familiar comparison breaks down. A sunlit rock, nearby shadow, and spacecraft instrument can have very different temperatures without sharing a common surrounding air temperature."
+      ], sourceUrls: ["https://science.nasa.gov/moon/facts/"]
+    },
+    {
+      id: "long-days", heading: "Long daylight and darkness amplify the contrast",
+      paragraphs: [
+        "The cycle from one lunar sunrise to the next takes about 29.5 Earth days. Away from the poles, a location therefore experiences roughly two weeks of daylight followed by two weeks of night. That gives exposed ground a long interval to heat and then lose energy.",
+        "The Moon has neither a thick atmosphere nor oceans to redistribute heat as Earth does. Sunlight heats exposed surfaces, while those surfaces radiate energy away. This does not mean vacuum itself has a thermostat set to an extreme value; it means the balance of incoming and outgoing energy is different."
+      ], sourceUrls: ["https://science.nasa.gov/moon/facts/","https://science.nasa.gov/moon/weather-on-the-moon/"]
+    },
+    {
+      id: "polar-shadows", heading: "A polar crater can be colder than an ordinary lunar night",
+      paragraphs: [
+        "Near the poles, low-angle sunlight and crater walls create places that remain permanently shadowed. These cold traps can reach temperatures far below the typical nighttime examples quoted for other terrain. Some provide conditions where water ice can persist instead of quickly escaping into space.",
+        "Not every polar surface is permanently dark, and not every cold spot contains accessible ice. A crater floor, rim, and sun-facing slope can occupy different thermal environments. When a headline names the Moon's coldest temperature, ask where the measurement was made and whether sunlight ever reaches that location."
+      ], sourceUrls: ["https://science.nasa.gov/moon/weather-on-the-moon/"]
+    },
+    {
+      id: "measuring-temperature", heading: "Infrared maps reveal rocks, slopes, and cooling rates",
+      paragraphs: [
+        "The Diviner instrument aboard Lunar Reconnaissance Orbiter measures infrared radiation to map surface temperatures. Repeated observations show changes through the lunar day and night. The resulting maps are measurements of thermal behavior, not simply visible-light pictures recolored to look hot or cold.",
+        "Rocks retain heat differently from fine regolith, so their nighttime cooling can reveal surface properties. This is useful for understanding geology and planning equipment that must survive long darkness. Before comparing two temperature claims, check location, local time, surface type, and the measurement's definition."
+      ], sourceUrls: ["https://science.nasa.gov/wp-content/uploads/2024/01/lrolitho7temperaturevariation27may2014.pdf"]
+    }
+  ],
+  "how-long-do-footprints-last-on-the-moon": [
+    {
+      id: "short-answer", heading: "They can outlast earthly footprints, but not forever",
+      paragraphs: [
+        "Footprints on the Moon can persist far longer than footprints on an exposed earthly beach because there is no wind or rain to wash them away. But they do not have a guaranteed expiration date. Impacts and the movement of impact debris gradually disturb the surface, sometimes changing particular places suddenly.",
+        "Apollo landing areas provide real evidence of persistence. Lunar Reconnaissance Orbiter has imaged equipment and disturbed paths long after the missions. Those observations show that recognizable traces survive for decades; they do not establish that every individual bootprint will remain unchanged for a million years."
+      ], sourceUrls: ["https://science.nasa.gov/mission/lro/about/"]
+    },
+    {
+      id: "missing-weather", heading: "The missing weather system removes familiar erasers",
+      paragraphs: [
+        "On Earth, rain can fill a footprint, wind can cover it, and flowing water can carry its grains away. The Moon's extremely tenuous exosphere cannot drive that kind of weather. Once an astronaut compresses and displaces regolith, there is no daily breeze restoring the original surface.",
+        "This explains preservation without requiring the Moon to be physically frozen in time. The absence of ordinary weather removes several fast processes, but it does not remove incoming projectiles. Comparing the Moon with a beach works only if we also remember what replaces the beach's erosion mechanisms."
+      ], sourceUrls: ["https://science.nasa.gov/mission/lro/about/","https://svs.gsfc.nasa.gov/4505/"]
+    },
+    {
+      id: "impact-gardening", heading: "Impacts continually turn over the lunar surface",
+      paragraphs: [
+        "Impact gardening is the mixing and rearranging of surface material by incoming objects and their ejecta. An impact can scatter material beyond its crater, disturbing areas that were not directly struck. Small projectiles matter collectively even when their individual marks are too small for an orbiter to resolve.",
+        "Before-and-after LRO images have revealed newly formed craters and surrounding changes. This directly tests the idea of an unchanging lunar surface. Rates inferred for a particular depth or area are statistical descriptions, not a countdown clock attached to a specific Apollo footprint."
+      ], sourceUrls: ["https://svs.gsfc.nasa.gov/4505/","https://science.nasa.gov/resource/dynamic-moon/"]
+    },
+    {
+      id: "what-survives", heading: "A surviving track is not a promise of perfect preservation",
+      paragraphs: [
+        "An orbital photograph can reveal a rover route or a trail of disturbed ground without resolving the tread of one boot. Lighting angle, image resolution, and contrast affect what remains recognizable. Distinguish an observed path from a close-up photograph of an individual impression.",
+        "The sensible answer is therefore conditional: protected traces may last a very long time, while a nearby impact can alter them sooner. Lunar heritage is unusually persistent, not indestructible. Its value does not depend on choosing an impressive but unsupported number of years."
+      ], sourceUrls: ["https://science.nasa.gov/mission/lro/about/","https://science.nasa.gov/resource/dynamic-moon/"]
+    }
+  ],
+  "can-you-see-great-wall-from-space": [
+    {
+      id: "short-answer", heading: "Not from the Moon with unaided eyes",
+      paragraphs: [
+        "The Great Wall of China is not visible from the Moon with unaided human eyes. From low Earth orbit, identifying it is difficult and depends on conditions and equipment. An astronaut's telephoto photograph of the wall is not evidence that it is an obvious landmark through a spacecraft window.",
+        "NASA has published an orbital photograph taken by astronaut Leroy Chiao in which sections of the wall can be identified. The important detail is how the image was made. Camera lenses and image enlargement reveal features differently from the naked eye at the same distance."
+      ], sourceUrls: ["https://www.nasa.gov/image-article/great-wall/"]
+    },
+    {
+      id: "width-not-length", heading: "Being very long does not make something easy to resolve",
+      paragraphs: [
+        "A narrow feature can stretch for a great distance and still be difficult to separate from its background. The wall's width and low contrast against surrounding terrain matter more than its total length. From far away, neighboring details blend together rather than retaining their familiar appearance on a map.",
+        "Think of a fine pencil line viewed across a room: making the line longer does not necessarily make its thickness distinguishable. That analogy is not a calculation of orbital visibility, but it explains why claims based only on the wall's length miss the central problem."
+      ], sourceUrls: ["https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf"]
+    },
+    {
+      id: "which-space", heading: "Low orbit and the Moon are very different viewpoints",
+      paragraphs: [
+        "The phrase from space hides an enormous range of distances. A crewed spacecraft a few hundred kilometers above Earth is far closer than an observer on the Moon. A feature captured from one altitude cannot simply be assumed visible from another, especially when the camera systems also differ.",
+        "Sun angle, shadows, atmospheric haze, and knowledge of the exact location can influence identification. Knowing where to look in a labeled photograph is different from recognizing the same structure unaided. Ask for altitude, lens information, and viewing conditions before accepting a yes-or-no claim."
+      ], sourceUrls: ["https://www.nasa.gov/image-article/great-wall/","https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf"]
+    },
+    {
+      id: "other-human-traces", heading: "The wall is not the only human feature seen from orbit",
+      paragraphs: [
+        "The companion claim that the Great Wall is the only human-made object visible from space is also wrong. Astronaut imagery shows many human alterations, including cities, reservoirs, and agricultural patterns. Broad areas with strong contrast are often easier to recognize than a narrow structure.",
+        "Satellite images can resolve still smaller features with suitable instruments, but that is a statement about imaging technology rather than human eyesight. The more useful question is not whether something is visible from space in general, but who or what is observing it, and from where."
+      ], sourceUrls: ["https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf"]
+    }
+  ],
+  "how-do-astronauts-sleep": [
+    {
+      id: "short-answer", heading: "A secured sleeping bag replaces the need for a bed",
+      paragraphs: [
+        "Astronauts in orbit usually sleep in sleeping bags secured inside a crew sleeping area. Microgravity means they do not need a mattress to support their weight. Restraints keep them from drifting into equipment or following air currents around the cabin while asleep.",
+        "Up and down are not useful guides to comfort in the same way they are at home. A sleeping area can be oriented against a wall or another available surface. What looks upright in a photograph does not mean the astronaut is holding their body upright all night."
+      ], sourceUrls: ["https://www.asc-csa.gc.ca/eng/astronauts/living-in-space/sleeping-in-space.asp"]
+    },
+    {
+      id: "airflow", heading: "The sleeping area still needs moving air",
+      paragraphs: [
+        "Exhaled carbon dioxide must be carried away from the sleeper's face. On Earth, buoyancy helps warm exhaled air move; that familiar process is greatly reduced in orbital microgravity. Spacecraft ventilation deliberately circulates air, making airflow an important part of sleep accommodation design.",
+        "A sleeping bag is therefore not an independently sealed breathing environment. It sits within a carefully managed cabin, and ventilation near the head matters. Fan noise, temperature, privacy, and access to personal items also affect whether a technically functional space feels comfortable enough for rest."
+      ], sourceUrls: ["https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-041-sleep-accommodations.pdf"]
+    },
+    {
+      id: "body-clock", heading: "Repeated orbital sunrises do not define bedtime",
+      paragraphs: [
+        "A low-orbit space station passes between daylight and darkness many times in an Earth day. Astronauts do not start a complete sleep cycle after each sunset. Mission schedules and controlled lighting help provide a more familiar daily rhythm despite the changing view outside.",
+        "Circadian timing, workload, noise, and operational demands can still interfere with rest. NASA treats sleep as a human-performance and health issue, not merely a question of where to attach a bag. Being able to float comfortably does not guarantee consistently good or sufficient sleep."
+      ], sourceUrls: ["https://www.nasa.gov/reference/fundamentals-of-human-health/"]
+    },
+    {
+      id: "ordinary-needs", heading: "Weightlessness changes the setting, not the need for sleep",
+      paragraphs: [
+        "Astronauts still need regular rest for attention, learning, and safe work. A scheduled sleep opportunity and the amount actually slept are not necessarily identical. Individual experiences differ, so one astronaut's account should not be read as a promise that everyone sleeps better in orbit.",
+        "The striking part is how ordinary the goal remains: a quiet, private place with suitable light, temperature, and airflow. The restraints solve a microgravity problem, while many other design choices solve familiar bedroom problems under much tighter space and engineering constraints."
+      ], sourceUrls: ["https://www.nasa.gov/reference/fundamentals-of-human-health/","https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-041-sleep-accommodations.pdf"]
+    }
+  ],
+  "what-is-a-white-dwarf": [
+    {
+      id: "short-answer", heading: "A white dwarf glows with leftover heat",
+      paragraphs: [
+        "A white dwarf is the compact remnant left after a star like the Sun loses its outer layers. It can remain extremely hot and luminous without sustaining the ordinary core fusion of its earlier life. Its continuing glow largely comes from stored thermal energy released as it cools.",
+        "Calling it a dead star means its main nuclear-burning life has ended, not that it instantly becomes cold or invisible. The exposed remnant can initially be hotter at the surface than its parent star was. Temperature, total luminosity, and physical size are different properties."
+      ], sourceUrls: ["https://imagine.gsfc.nasa.gov/science/objects/dwarfs1.html"]
+    },
+    {
+      id: "quantum-support", heading: "Quantum pressure holds up an Earth-sized stellar remnant",
+      paragraphs: [
+        "A typical white dwarf packs a substantial fraction of the Sun's mass into a volume comparable to Earth's. Its support against gravity comes primarily from electron degeneracy pressure. Quantum rules restrict how electrons can occupy states, producing pressure even without ordinary fusion-powered support.",
+        "This is not unlimited protection against collapse. The idealized nonrotating white-dwarf mass limit is about 1.4 solar masses, with physical details affecting the outcome near that regime. A white dwarf is therefore neither a small ordinary star nor a black hole with a luminous surface."
+      ], sourceUrls: ["https://imagine.gsfc.nasa.gov/science/objects/dwarfs2.html"]
+    },
+    {
+      id: "cooling-and-crystals", heading: "Cooling can change the interior's physical state",
+      paragraphs: [
+        "As suitable carbon-oxygen white dwarfs cool, material in their dense interiors can crystallize. Research using the observed white-dwarf population finds a buildup consistent with cooling delays associated with that transition. Releasing energy during crystallization alters how quickly a remnant moves through its cooling history.",
+        "The popular comparison with a giant diamond is only a rough analogy. A compressed stellar interior is not an ordinary gemstone you could cut out and carry away. Composition, extreme density, and the mixture of ions and electrons make the physical setting very different from jewelry."
+      ], sourceUrls: ["https://arxiv.org/abs/1908.00370","https://imagine.gsfc.nasa.gov/science/objects/dwarfs2.html"]
+    },
+    {
+      id: "stellar-clocks", heading: "Their fading light helps reconstruct stellar populations",
+      paragraphs: [
+        "A cooling white dwarf can act as an astronomical clock, but temperature alone does not supply a complete birth date. Researchers need its mass, composition, cooling model, and the earlier lifetime of its parent star. Cooling age and total stellar age answer different questions.",
+        "An isolated remnant also differs from one gaining material from a companion, where additional activity can occur. When reading that a white dwarf no longer fuses fuel, understand the ordinary cooling-remnant context. It is not a claim that every white dwarf is forever incapable of interacting, flaring, or changing."
+      ], sourceUrls: ["https://imagine.gsfc.nasa.gov/science/objects/dwarfs1.html","https://arxiv.org/abs/1908.00370"]
+    }
+  ],
+  "how-can-ice-volcanoes-exist": [
+    {
+      id: "short-answer", heading: "A cold volcano can erupt water-rich material instead of rock",
+      paragraphs: [
+        "An ice volcano, or cryovolcano, transports volatile-rich material such as water or slush from an interior onto a cold surface. The erupted material can be cold by Earth's standards yet mobile compared with its surroundings. Volcanism does not require every world to melt the same rocky ingredients.",
+        "Ceres' mountain Ahuna Mons is a leading example of a landform interpreted as cryovolcanic. Dawn's observations suggest a dome built from salty, water-rich material, possibly mixed with mud. The explanation concerns geological evidence, not footage of an eruption currently spraying out of the summit."
+      ], sourceUrls: ["https://www.nasa.gov/missions/nasa-discovers-lonely-mountain-on-ceres-likely-a-salty-mud-cryovolcano/"]
+    },
+    {
+      id: "cold-and-mobile", heading: "Frozen surfaces can coexist with mobile material underneath",
+      paragraphs: [
+        "Surface temperature alone does not establish the state of every deeper layer. Interior heat and dissolved substances can keep some material mobile under a frozen exterior. On Ceres, salts are important because they lower water's freezing point, helping brines remain liquid under conditions where pure water would freeze.",
+        "That does not mean the entire dwarf planet hides an open Earthlike ocean. A small amount of salty liquid in a mixed icy, rocky interior can produce geological effects. The relevant questions are where that material resides, how it moves upward, and what evidence it leaves after freezing or drying."
+      ], sourceUrls: ["https://science.nasa.gov/mission/dawn/toolkit/highlights/"]
+    },
+    {
+      id: "dawn-evidence", heading: "Researchers combine shape, composition, and geological context",
+      paragraphs: [
+        "Ahuna Mons resembles a dome, and its relationship to surrounding terrain does not look like a simple central peak inside an impact crater. Researchers examined Dawn images, terrain models, and comparisons with volcanic landforms to evaluate its origin. Bright material on its slopes adds compositional information.",
+        "No single volcano-shaped mountain proves cryovolcanism on its own. An interpretation must explain the shape, materials, and setting together while considering alternatives. Ceres' other evidence for ice and brine-related deposits strengthens the broader picture of a world that was not geologically inert."
+      ], sourceUrls: ["https://www.jpl.nasa.gov/news/ceres-geological-activity-ice-revealed-in-new-research/"]
+    },
+    {
+      id: "not-always-a-geyser", heading: "Ice volcanism need not look like a familiar eruption",
+      paragraphs: [
+        "The phrase ice volcano can suggest an enormous cone firing solid snowballs. Actual proposed processes include slow extrusion of viscous material and the buildup of domes. Ahuna Mons is not known to be erupting now, even though its formation is relatively recent on Ceres' geological timescale.",
+        "This matters for exploration because surface deposits can expose ingredients from otherwise inaccessible interiors. Look for the measured material and landform rather than judging whether an illustration looks fiery enough. A cold world's geology follows the behavior of its own materials, not Earth's visual stereotype of lava."
+      ], sourceUrls: ["https://www.nasa.gov/missions/nasa-discovers-lonely-mountain-on-ceres-likely-a-salty-mud-cryovolcano/","https://science.nasa.gov/mission/dawn/toolkit/highlights/"]
+    }
+  ],
+  "does-it-rain-on-titan": [
+    {
+      id: "short-answer", heading: "Titan has a weather cycle built around methane",
+      paragraphs: [
+        "Yes, Saturn's moon Titan has rain, clouds, rivers, lakes, and seas. Its surface weather involves liquid hydrocarbons, especially methane, instead of Earth's liquid-water cycle. Titan's extreme cold lets a substance familiar as a gas on Earth play the role of a flowing landscape-shaping liquid.",
+        "The resemblance is physical, not a claim that Titan is comfortable or breathable. Its atmosphere is mostly nitrogen, but the surface is intensely cold and lacks an Earthlike supply of oxygen. Having lakes does not make a world automatically habitable for people or prove the existence of life."
+      ], sourceUrls: ["https://science.nasa.gov/saturn/moons/titan/facts/"]
+    },
+    {
+      id: "recycling-liquid", heading: "Evaporation and rainfall can carve familiar-looking terrain",
+      paragraphs: [
+        "Methane evaporates, enters the atmosphere, forms clouds, and returns as precipitation. Flowing liquids can cut channels, transport sediment, and collect in low places. Water ice serves as hard landscape material under Titan's conditions, so familiar river shapes can arise in unfamiliar chemical surroundings.",
+        "Cassini followed clouds and surface changes over many years, revealing seasonal behavior rather than one unchanging orange globe. Rainfall need not occur everywhere at once or continuously. A dry channel seen at one moment can preserve evidence of earlier flow without carrying liquid during the observation."
+      ], sourceUrls: ["https://science.nasa.gov/missions/cassini/nine-ways-cassini-matters-no-2/"]
+    },
+    {
+      id: "huygens-evidence", heading: "Huygens measured the atmosphere and saw drainage patterns",
+      paragraphs: [
+        "ESA's Huygens probe descended to Titan in 2005, returning atmospheric measurements and images. The observations included humidity information and a landscape showing channels and evidence of fluid flow. These different measurements helped connect surface geology with a methane-based weather system.",
+        "Huygens did not land in a methane sea and film a passing rainstorm. Its local view and atmospheric profile are pieces of the larger case, complemented by Cassini's remote observations. Keeping the actual measurement separate from a plausible reconstruction makes the discovery more informative, not less impressive."
+      ], sourceUrls: ["https://www.esa.int/Science_Exploration/Space_Science/Results_from_Mars_Express_and_Huygens/Rain_winds_and_haze_during_the_descent_to_Titan"]
+    },
+    {
+      id: "water-versus-methane", heading: "Surface rain and a possible buried water ocean are different",
+      paragraphs: [
+        "Titan's surface lakes contain hydrocarbons such as methane and ethane. A possible deeper water-rich ocean belongs to a different part of its structure. A headline about liquid on Titan should specify which liquid and where, rather than quietly turning a methane shoreline into a surface water beach.",
+        "Scientists also investigate how atmospheric methane is replenished as sunlight gradually breaks it down. The existence of the cycle does not settle that supply question. Titan is valuable precisely because it combines recognizable weather processes with chemistry and long-term balances that differ from those on Earth."
+      ], sourceUrls: ["https://science.nasa.gov/saturn/moons/titan/facts/","https://science.nasa.gov/missions/cassini/nine-ways-cassini-matters-no-2/"]
+    }
+  ],
+  "what-is-a-magnetar": [
+    {
+      id: "short-answer", heading: "A magnetar is an unusually magnetic neutron star",
+      paragraphs: [
+        "A magnetar is a neutron star with an exceptionally intense magnetic field. It belongs to the family of compact stellar remnants, not to a separate class of giant planets or ordinary magnets drifting through space. Its magnetic energy helps drive dramatic bursts of high-energy radiation.",
+        "A neutron star compresses more than a Sun's worth of mass into a roughly city-sized object. Magnetars add an unusually strong magnetic environment to that extreme density. Their small physical size does not imply a weak influence on nearby matter or a modest energy output."
+      ], sourceUrls: ["https://science.nasa.gov/universe/stories/quick-reads/neutron-stars-are-weird/"]
+    },
+    {
+      id: "magnetic-activity", heading: "Magnetic stress can power sudden flares",
+      paragraphs: [
+        "A changing magnetic configuration can stress the star's crust and surroundings. Sudden disturbances can release powerful X-ray or gamma-ray bursts, sometimes associated with crustal fractures called starquakes. This activity differs from the steady fusion that supports the Sun during its ordinary life.",
+        "Descriptions comparing a magnetar with a refrigerator magnet convey scale, not a uniform field extending unchanged across the galaxy. Magnetic influence varies with distance and geometry. A frightening claim about what a magnetar does needs a specified distance, not just a huge surface-field number."
+      ], sourceUrls: ["https://science.nasa.gov/universe/stories/quick-reads/neutron-stars-are-weird/"]
+    },
+    {
+      id: "pulsar-comparison", heading: "Pulsar describes a signal; magnetar emphasizes magnetic activity",
+      paragraphs: [
+        "A pulsar is observed through repeating pulses as a rotating neutron star's radiation pattern sweeps our line of sight. A magnetar is identified through its extreme field and associated behavior. The labels describe different properties, so treating them as completely incompatible kinds of object is misleading.",
+        "NASA's Hubble account places magnetars within the wider neutron-star population while discussing their distinctive magnetic energy. Researchers use timing, radiation, and motion together to understand individual objects. A burst alone does not give a complete formation history or reveal every property of the remnant that produced it."
+      ], sourceUrls: ["https://science.nasa.gov/missions/hubble/nasas-hubble-tracks-a-roaming-magnetar-of-unknown-origin/"]
+    },
+    {
+      id: "tracing-origins", heading: "Their birthplaces are still an active research question",
+      paragraphs: [
+        "Tracking a magnetar across the sky can help test where it originated. Hubble measurements of SGR 0501+4516 challenged a proposed link to a nearby supernova remnant, illustrating that apparent proximity on a sky map does not prove two objects share the same birthplace.",
+        "Uncertain origins leave room to investigate different formation channels. That is why a good magnetar story separates the observed motion and emission from a proposed history. The broader payoff is understanding how stellar remnants acquire extreme magnetic fields and contribute to powerful transient events."
+      ], sourceUrls: ["https://science.nasa.gov/missions/hubble/nasas-hubble-tracks-a-roaming-magnetar-of-unknown-origin/"]
+    }
+  ],
+  "why-do-planets-move-backwards": [
+    {
+      id: "short-answer", heading: "The reversal is in our view against the stars",
+      paragraphs: [
+        "Planets sometimes appear to reverse direction against the distant stars because Earth and the other planets are moving along different orbits. This apparent retrograde motion does not mean a planet stops circling the Sun and turns around. Mars offers an especially clear example when Earth overtakes it.",
+        "Picture passing a slower vehicle: its position relative to a distant background can shift in an unexpected direction even though both vehicles keep moving forward. The analogy captures changing perspective, not a literal straight highway in space. Planetary paths curve, so the viewing angle keeps changing."
+      ], sourceUrls: ["https://science.nasa.gov/resource/whats-up-october-2022/"]
+    },
+    {
+      id: "mars-loop", heading: "Earth's faster inner orbit changes the line of sight",
+      paragraphs: [
+        "Earth travels around the Sun on a smaller, faster orbit than Mars. Around the time we pass the Red Planet, the direction from Earth to Mars changes so that Mars temporarily moves westward relative to the stars. Eventually its usual eastward drift resumes as the orbital geometry changes again.",
+        "NASA's sky charts show the resulting loop across many months. The exact path depends on the planets' orbital geometry and the reference stars used to chart it. A retrograde interval is therefore an observational consequence of the same orbital motion that continues throughout the supposed reversal."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/skywatching/night-sky-network/jan2025-night-sky-notes/"]
+    },
+    {
+      id: "recording-motion", heading: "You need repeated observations, not one night's glance",
+      paragraphs: [
+        "To see the effect yourself, mark a planet's position relative to recognizable nearby stars on several clear nights over weeks. Use a consistent chart or record coordinates. NASA's composite Mars photograph shows why a series is revealing: positions that seem unremarkable individually combine into a distinct loop.",
+        "Do not confuse this slow background drift with the daily east-to-west movement of the whole sky caused by Earth's rotation. A planet can rise in the east and set in the west while its position among the stars changes eastward from one date to the next."
+      ], sourceUrls: ["https://science.nasa.gov/image-article/apod-2003-december-16-retrograde-mars/","https://science.nasa.gov/resource/whats-up-october-2022/"]
+    },
+    {
+      id: "different-retrogrades", heading: "Retrograde rotation and apparent retrograde motion are different",
+      paragraphs: [
+        "Venus' backward axial spin is a physical rotation property. Mars' temporary backward track in our sky is a perspective effect. Astronomers use retrograde in more than one context, so the crucial question is what is moving backward: an object's spin, its actual orbit, or its apparent position.",
+        "The visible reversal does not indicate that planetary physics has changed during that interval. For observing, its usefulness is practical: it helps you understand a planet's path and its relationship to opposition. Use a dated sky chart for an upcoming interval rather than recycling dates from an older example."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/skywatching/night-sky-network/jan2025-night-sky-notes/","https://science.nasa.gov/image-article/apod-2003-december-16-retrograde-mars/"]
+    }
+  ],
+  "what-is-a-white-hole": [
+    {
+      id: "short-answer", heading: "A white hole is a theoretical object, not an established discovery",
+      paragraphs: [
+        "A white hole is the time-reversed counterpart of a black hole in certain mathematical descriptions of spacetime. Material and light can emerge from its interior, but outside objects cannot enter it. No white hole has been confirmed as an astronomical object; the mathematics is not a detection.",
+        "The reversal concerns the allowed paths through a spacetime geometry. It does not mean that people nearby would remember tomorrow or that a bright object in a telescope must be a white hole. Brightness is not the defining property; the unusual one-way boundary is."
+      ], sourceUrls: ["https://jila.colorado.edu/~ajsh/bh/schww.html"]
+    },
+    {
+      id: "mathematical-solution", heading: "An extended solution need not describe a star's real collapse",
+      paragraphs: [
+        "Idealized black-hole solutions can be mathematically extended to include regions beyond those needed to describe a collapsed star. Some extensions contain white-hole regions and connections between different spacetime regions. These constructions are useful for studying relativity, but their full geometry is not automatically produced in nature.",
+        "Andrew Hamilton's JILA explanation emphasizes this distinction for an ideal charged black hole. A formally valid continuation can still fail as a realistic account once physical disturbances and the object's history matter. Solving equations is a necessary step in a model, not a guarantee of a realizable object."
+      ], sourceUrls: ["https://jila.colorado.edu/~ajsh/insidebh/rn.html"]
+    },
+    {
+      id: "remnant-proposals", heading: "Quantum remnant scenarios are proposals, not observations",
+      paragraphs: [
+        "Some researchers investigate whether quantum-gravity effects could connect a black-hole stage with a later white-hole-like remnant. One published scenario uses quantum tunneling to describe that transition. It explores possible physics beyond the classical description rather than reporting an observed black hole turning inside out.",
+        "Such proposals depend on assumptions that have not been established experimentally. They should not be presented as the known fate of every black hole. Their value is in asking what a consistent model might predict and which consequences could eventually distinguish it from competing explanations."
+      ], sourceUrls: ["https://arxiv.org/abs/1802.04264"]
+    },
+    {
+      id: "recognizing-evidence", heading: "A spectacular outburst alone would not identify one",
+      paragraphs: [
+        "An unfamiliar flash or an outward jet does not demonstrate the white-hole boundary described by relativity. Many physical systems eject material without possessing that geometry. A convincing claim would need observations and predictions that discriminate a white-hole model from ordinary astrophysical processes, not merely a resemblance in a visualization.",
+        "The useful distinction is between an exact mathematical construction, a proposed formation mechanism, and confirmed observational evidence. White-hole discussions occupy the first two categories. Keeping those categories separate lets you explore an unusual idea without turning a theoretical possibility into a discovery announcement."
+      ], sourceUrls: ["https://jila.colorado.edu/~ajsh/bh/schww.html","https://arxiv.org/abs/1802.04264"]
+    }
+  ],
+  "can-light-orbit-a-black-hole": [
+    {
+      id: "short-answer", heading: "Circular light paths exist outside the horizon, but are unstable",
+      paragraphs: [
+        "Light can follow circular paths around an idealized black hole at a region called the photon sphere. For a nonrotating black hole, this lies outside the event horizon. The paths are unstable: a small change sends light inward or outward instead of keeping it in a lasting ring.",
+        "Gravity does not need a photon to have ordinary rest mass before it can affect its path. In relativity, light follows the geometry of spacetime. Near a sufficiently compact object, that geometry permits strong bending and, under special conditions, a circular trajectory."
+      ], sourceUrls: ["https://jila.colorado.edu/~ajsh/courses/insidebh/schw.html"]
+    },
+    {
+      id: "different-boundaries", heading: "The photon sphere is not the event horizon",
+      paragraphs: [
+        "For the simple nonrotating case, the photon sphere is at 1.5 times the event-horizon radius. This is a model-specific relation, not a universal diagram for every spinning black hole. Rotation changes the possible photon paths and makes the geometry more complicated.",
+        "The event horizon marks the no-return boundary. The photon sphere describes special paths outside it, where light can still escape if its trajectory allows. Saying light orbits at the horizon blurs two distinct concepts and makes it harder to understand how we receive strongly bent light."
+      ], sourceUrls: ["https://jila.colorado.edu/~ajsh/courses/insidebh/schw.html","https://science.nasa.gov/universe/black-holes/anatomy/"]
+    },
+    {
+      id: "rings-and-images", heading: "Repeatedly bent light can produce multiple images",
+      paragraphs: [
+        "A photon passing close to the critical trajectory can swing around the black hole before escaping. Light that takes different routes can produce distorted, repeated views of the surrounding emitting material. NASA's anatomy illustration shows thin image rings near the edge of the dark shadow.",
+        "These features are not a solid luminous shell sitting at one radius. Nor is the bright emission in every black-hole picture solely a photon ring. Hot surrounding gas, its motion, gravitational bending, and observing resolution all influence the image that reaches an instrument."
+      ], sourceUrls: ["https://science.nasa.gov/universe/black-holes/anatomy/"]
+    },
+    {
+      id: "not-a-light-storage-ring", heading: "An unstable orbit is not a place to store light forever",
+      paragraphs: [
+        "The ideal circular path requires exactly the right conditions. In realistic surroundings, slight deviations matter, so photons do not simply pile up into a permanent glowing necklace. NASA's visual explanation distinguishes rays that escape, fall inward, or loop near the compact object before leaving.",
+        "This also rules out a casual sightseeing orbit for a massive spacecraft at the same location. Following the circular photon trajectory would require light speed. The striking images are lessons in how spacetime redirects information, not evidence that the horizon is a safe circular racetrack."
+      ], sourceUrls: ["https://science.nasa.gov/apod/visual-distortions-near-a-black-hole-and-neutron-star/"]
+    }
+  ],
+  "what-happens-when-black-holes-collide": [
+    {
+      id: "short-answer", heading: "They can become one black hole and radiate gravitational waves",
+      paragraphs: [
+        "When two black holes merge, they form a single black hole while carrying energy away in gravitational waves. The final mass is therefore less than the simple sum of the original masses. This is measured astrophysics: LIGO's first detection came from a merging black-hole pair.",
+        "The signal called GW150914 reached Earth on September 14, 2015. Researchers inferred a collision far away and long ago by matching the observed waveform with relativistic models. The detectors did not photograph two dark spheres touching; they measured tiny changes in distance caused by passing spacetime ripples."
+      ], sourceUrls: ["https://www.ligo.caltech.edu/page/press-release-gw150914"]
+    },
+    {
+      id: "inspiral-merger-ringdown", heading: "The signal has an inspiral, merger, and ringdown",
+      paragraphs: [
+        "As the pair radiates orbital energy, its orbit tightens and the objects circle faster. The rising-frequency, rising-strength signal is often described as a chirp. Close to merger, the gravitational field changes violently and a common black hole forms, rather than one hole simply passing through the other.",
+        "The newly formed remnant then settles toward a quieter rotating state, producing the ringdown portion of the waveform. These stages give scientists different tests of the same event. They are features of a calculated and measured gravitational signal, not literal sound traveling through interstellar air."
+      ], sourceUrls: ["https://www.ligo.caltech.edu/system/media_files/binaries/301/original/detection-science-summary.pdf"]
+    },
+    {
+      id: "missing-mass", heading: "The mass difference is energy, not vanished material",
+      paragraphs: [
+        "The original analysis of GW150914 estimated initial masses around 36 and 29 Suns, and a remnant around 62 Suns. Approximately three solar masses' worth of energy went into gravitational waves. These are rounded inferred values with uncertainties, not exact numbers read from a cosmic weighing scale.",
+        "Einstein's mass-energy relation connects the difference to the radiated energy. The black holes did not need a supply of ordinary burning fuel to power it. The energy came from the relativistic system, demonstrating why adding initial masses without accounting for radiation gives the wrong final result."
+      ], sourceUrls: ["https://www.ligo.caltech.edu/system/media_files/binaries/306/original/ligo-press-kit.pdf"]
+    },
+    {
+      id: "what-we-learn", heading: "A dark event can still tell us masses and motion",
+      paragraphs: [
+        "The waveform's shape lets researchers estimate the components' masses, the remnant's properties, and the distance, within model and measurement uncertainties. Agreement between separated detectors helps establish that the signal is astrophysical rather than a local disturbance at one instrument. Timing also constrains the source's broad sky location.",
+        "Do not expect every such event to come with an optical fireball. A gravitational-wave detection does not by itself establish visible light from the merger. The achievement is that an event can be studied through the spacetime disturbance it sends us, even without a conventional photograph."
+      ], sourceUrls: ["https://www.ligo.caltech.edu/page/press-release-gw150914","https://www.ligo.caltech.edu/system/media_files/binaries/301/original/detection-science-summary.pdf"]
+    }
+  ],
+  "what-is-the-oort-cloud": [
+    {
+      id: "short-answer", heading: "It is an inferred comet reservoir, not a photographed shell",
+      paragraphs: [
+        "The Oort Cloud is a proposed, extremely distant population of icy bodies surrounding the solar system. Astronomers infer it largely from comet orbits and dynamical models. We do not have a direct photograph showing the whole cloud, and familiar bubble-shaped diagrams are illustrations rather than observational maps.",
+        "Calling it a cloud does not mean it is a visible mist. It would be a vast, sparse collection of separate objects. Its enormous extent and the faintness of individual bodies explain why a sensible population model can exist without a scenic image of the reservoir itself."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/oort-cloud/"]
+    },
+    {
+      id: "comet-clues", heading: "Long-period comets arrive from many directions",
+      paragraphs: [
+        "The planets occupy roughly the same orbital plane, but long-period comets can approach from widely different directions. Jan Oort proposed a distant reservoir to help explain these trajectories and the continuing supply of such comets. The broad distribution is the clue, not a single comet appearing unusually bright.",
+        "A passing star or other gravitational influence can alter a distant body's orbit, sending it toward the inner solar system. We then observe the visitor where it is easier to detect. Tracing its orbit back provides evidence about an otherwise difficult-to-observe population, while still leaving uncertainties about that population's structure."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/oort-cloud/facts/"]
+    },
+    {
+      id: "kuiper-belt-comparison", heading: "It is much farther away than the Kuiper Belt",
+      paragraphs: [
+        "The Kuiper Belt lies beyond Neptune and includes directly observed objects such as Pluto. The hypothesized Oort population reaches thousands to tens of thousands of astronomical units from the Sun. Its estimated boundaries vary between models; a sharp circular line on a diagram suggests more certainty than we possess.",
+        "The distinction is also geometrical: the Kuiper Belt is broadly disk-like, while the distant Oort Cloud is commonly pictured as a surrounding shell. Neither should be confused with the asteroid belt between Mars and Jupiter. Similar icy ingredients do not make these regions interchangeable."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/solar-system-facts/","https://science.nasa.gov/solar-system/oort-cloud/facts/"]
+    },
+    {
+      id: "different-boundaries", heading: "Leaving the solar wind is not leaving every solar orbit",
+      paragraphs: [
+        "The heliopause marks the outer limit of the solar-wind-dominated region, not the outer edge of every object gravitationally associated with the Sun. A spacecraft can enter interstellar plasma while still being far inside the distances assigned to the Oort Cloud. Solar-system boundary depends on which physical feature you mean.",
+        "When reading an Oort Cloud claim, check whether it describes a measured comet, a modeled reservoir, or an artist's scale diagram. Those are complementary kinds of information. The strongest explanation acknowledges the evidence for the reservoir without pretending we have counted its members or surveyed its complete outer edge."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/oort-cloud/facts/","https://science.nasa.gov/solar-system/oort-cloud/"]
+    }
+  ],
+  "why-do-galaxies-have-spiral-arms": [
+    {
+      id: "short-answer", heading: "Spiral arms are evolving patterns in a rotating disk",
+      paragraphs: [
+        "Spiral arms are regions of enhanced structure in a galaxy's disk, containing stars, gas, and dust. They are not rigid blades attached to a central axle. Gravity, disk rotation, and sometimes bars or encounters with other galaxies help generate the patterns; one mechanism need not describe every spiral.",
+        "This distinction solves an immediate puzzle. If each arm were a permanent row of the same stars, different orbital speeds would quickly distort it. A pattern can persist or recur while its constituent material changes, much as a traffic queue is not permanently made of the same cars."
+      ], sourceUrls: ["https://science.nasa.gov/missions/hubble/hubble-spies-galactic-traffic-jam/","https://arxiv.org/abs/2110.05615"]
+    },
+    {
+      id: "density-patterns", heading: "The traffic-jam analogy is helpful, but not universal",
+      paragraphs: [
+        "In a density-wave picture, material moves through a region where the disk is more crowded. Gas responds to the changing gravitational environment, and enhanced gas structure can accompany star formation. The visible arm is then a pattern, not a solid feature rotating exactly like a painted spoke.",
+        "Research also describes transient, recurring spiral structures, rather than only one long-lived wave with a single pattern speed. Bars and tidal interactions can drive other responses. Treating every arm in every galaxy as the same stationary traffic jam goes beyond what the analogy can explain."
+      ], sourceUrls: ["https://science.nasa.gov/missions/hubble/hubble-spies-galactic-traffic-jam/","https://arxiv.org/abs/2110.05615"]
+    },
+    {
+      id: "bright-arms", heading: "Young stars make parts of the pattern especially conspicuous",
+      paragraphs: [
+        "The Whirlpool Galaxy's arms show bright young stellar populations, glowing star-forming regions, and dark dust lanes. These features help the spiral stand out in optical photographs. They do not imply that all its stars reside in the arms or that the space between arms is empty.",
+        "Different wavelengths emphasize different ingredients. A visible-light image highlights luminous stars and obscuring dust, while other observations trace additional material. Consequently, the apparent strength of an arm in one photograph is not a direct measurement of its total mass or the age of every star there."
+      ], sourceUrls: ["https://science.nasa.gov/asset/hubble/out-of-this-whirl-the-whirlpool-galaxy-m51-and-companion-galaxy/"]
+    },
+    {
+      id: "galactic-diversity", heading: "Compare galaxies instead of expecting one perfect pinwheel",
+      paragraphs: [
+        "Some galaxies display two prominent arms; others have many patchy, loosely defined segments. The Whirlpool's nearby companion adds a gravitational interaction to consider. A clean two-arm picture is an instructive example, not a template that every disk galaxy must match at every point in its history.",
+        "The next time you inspect a spiral image, look separately for the central bar, dust lanes, young clusters, and possible companions. Those clues connect appearance to dynamics. Spiral arms reveal an evolving stellar system, rather than matter being sucked continuously down a cosmic drain."
+      ], sourceUrls: ["https://science.nasa.gov/asset/hubble/out-of-this-whirl-the-whirlpool-galaxy-m51-and-companion-galaxy/","https://arxiv.org/abs/2110.05615"]
+    }
+  ],
+  "why-does-jupiter-have-stripes": [
+    {
+      id: "short-answer", heading: "The stripes are clouds organized by atmospheric circulation",
+      paragraphs: [
+        "Jupiter's stripes are alternating cloud bands shaped by powerful atmospheric flows. The darker bands are called belts and the lighter ones zones. They are not layers of rock on a solid surface: the familiar striped disk is the visible top of a deep, dynamic atmosphere.",
+        "Jupiter rotates in about ten hours, despite its enormous size. That rapid rotation helps organize atmospheric motion into east-west flows. Clouds, rising and sinking material, chemistry, and temperature give those bands their different appearances rather than one simple ingredient painting every stripe."
+      ], sourceUrls: ["https://science.nasa.gov/jupiter/jupiter-facts/"]
+    },
+    {
+      id: "winds-below-clouds", heading: "Juno found that the winds are more than skin-deep",
+      paragraphs: [
+        "Visible clouds show where atmospheric features are, but do not directly reveal how far the circulation extends. Juno used precise gravity measurements to investigate the hidden structure. NASA reports that the alternating jet streams reach roughly 3,000 kilometers below the cloud tops.",
+        "That is a depth estimate inferred from measurements and models, not a camera photograph taken through the whole atmosphere. It changes the picture substantially: the belts are the visible expression of a deep moving system, rather than a thin decorative layer unrelated to the planet below."
+      ], sourceUrls: ["https://science.nasa.gov/mission/juno/"]
+    },
+    {
+      id: "colors-and-storms", heading: "Color does not map neatly to a single depth",
+      paragraphs: [
+        "Jupiter's clouds include compounds associated with ammonia, water, and ammonium hydrosulfide at different levels. Their appearance also depends on particle properties and other chemistry. A tan region is therefore not a simple exposed landmass, and bright white does not automatically mean the same cloud height everywhere.",
+        "Storms interrupt the bands with spots, swirls, and plumes. The Great Red Spot is one prominent example, but it is not the source of all the stripes. The cloud patterns change, so an observing sketch should record the date rather than assume yesterday's detail is permanent."
+      ], sourceUrls: ["https://science.nasa.gov/jupiter/jupiter-facts/"]
+    },
+    {
+      id: "observe-the-bands", heading: "Look for broad structure before fine color",
+      paragraphs: [
+        "An ordinary telescope may reveal the main dark belts when the air is steady. Juno's close views show a much more intricate atmosphere, and many published images deliberately enhance color or contrast. Your eyepiece view need not match those intense tones to be a successful observation.",
+        "Start with the number and position of broad bands, then note obvious spots or irregular boundaries. Comparing dated images shows a weather system in motion. The useful question is how cloud features trace changing winds, not whether Jupiter possesses permanently fixed orange and white rings."
+      ], sourceUrls: ["https://science.nasa.gov/mission/juno/"]
+    }
+  ],
+  "does-it-rain-diamonds-on-neptune": [
+    {
+      id: "short-answer", heading: "Experiments support the possibility; no camera has watched it there",
+      paragraphs: [
+        "Diamond rain inside Neptune is a scientifically supported possibility, not directly observed planetary weather. High-pressure experiments have produced tiny diamonds from materials chosen to resemble aspects of ice-giant interiors. Extending those results to Neptune requires models of conditions far below the visible atmosphere.",
+        "The word rain describes dense diamond particles forming and sinking through surrounding material. It does not mean gemstones falling from blue clouds onto a walkable surface. The proposed process occurs in a deep, hot, compressed interior, very unlike a rainstorm on Earth."
+      ], sourceUrls: ["https://www6.slac.stanford.edu/news/2017-08-21-scientists-create-diamond-rain-forms-interior-icy-giant-planets"]
+    },
+    {
+      id: "laboratory-evidence", heading: "Lasers let scientists test carbon under extreme pressure",
+      paragraphs: [
+        "At SLAC, researchers used intense laser-driven shocks to compress samples and X-rays to follow their changing structure. Carbon reorganized into nanodiamonds under the experimental conditions. This is stronger evidence than an artist's impression: the laboratory measured a material transformation while it happened.",
+        "Later experiments included oxygen as well as carbon and hydrogen, using PET as a controlled starting material. Oxygen helped diamond formation occur under a wider range of conditions. Scientists were testing chemistry relevant to planets, not claiming that Neptune is filled with plastic bottles."
+      ], sourceUrls: ["https://www6.slac.stanford.edu/news/2022-09-02-diamond-rain-giant-icy-planets-could-be-more-common"]
+    },
+    {
+      id: "planetary-extrapolation", heading: "A laboratory sample is not a complete ice giant",
+      paragraphs: [
+        "A sample contains selected ingredients and experiences a particular pressure-temperature history. A planet contains mixtures, gradients, and enormous timescales that cannot all be recreated at once. Particle growth and settling in Neptune therefore remain an extrapolation, even when the underlying diamond-making mechanism works in experiments.",
+        "The 2024 work explored conditions and longer experimental timescales that could alter where diamonds form. It also considered how descending particles might influence the motion of conductive material. Those are testable ideas about interiors, not a measurement of the size or frequency of actual Neptunian diamonds."
+      ], sourceUrls: ["https://www6.slac.stanford.edu/news/2024-01-08-diamond-rain-icy-planets-offers-clues-magnetic-field-mysteries"]
+    },
+    {
+      id: "why-it-matters", heading: "The interesting payoff is planetary physics, not jewelry",
+      paragraphs: [
+        "Separating carbon into a dense phase could redistribute material and energy inside an ice giant. Research also connects this possibility with the unusual magnetic fields of Uranus and Neptune. Understanding those effects helps scientists evaluate interior models that must otherwise be tested largely through remote measurements.",
+        "A careful headline is that experiments support conditions for diamond formation inside ice giants. A claim that a probe has photographed diamond showers would go beyond this evidence. Keep the experimental result, the planetary interpretation, and the artistic visualization separate; each serves a different purpose."
+      ], sourceUrls: ["https://www6.slac.stanford.edu/news/2017-08-21-scientists-create-diamond-rain-forms-interior-icy-giant-planets","https://www6.slac.stanford.edu/news/2024-01-08-diamond-rain-icy-planets-offers-clues-magnetic-field-mysteries"]
+    }
+  ],
+  "how-did-mars-lose-its-atmosphere": [
+    {
+      id: "short-answer", heading: "Mars lost gas to space over a long planetary history",
+      paragraphs: [
+        "Mars still has an atmosphere, but it is very thin. Solar radiation and the solar wind helped remove substantial amounts of gas over time, contributing to a colder, drier planet. Atmospheric loss was a prolonged evolution, not a single explosion that blew every molecule away.",
+        "Ancient river channels and water-altered materials make the contrast with modern Mars important. Reconstructing the former climate requires understanding where atmospheric gases went: some escaped into space, while material can also be stored in surface minerals and ice. One process need not explain every missing ingredient."
+      ], sourceUrls: ["https://www.nasa.gov/news-release/nasas-maven-reveals-most-of-mars-atmosphere-was-lost-to-space/","https://science.nasa.gov/mission/maven/"]
+    },
+    {
+      id: "escape-processes", heading: "The Sun can supply energy that helps atoms escape",
+      paragraphs: [
+        "Energetic sunlight can ionize atmospheric gas, and interactions with the solar wind can accelerate charged particles away. Another process, sputtering, occurs when energetic particles strike the atmosphere and knock material out. Multiple mechanisms work at different altitudes and respond differently to changing solar conditions.",
+        "MAVEN studied the upper atmosphere and its interaction with the space environment to measure these pathways. Its measurements connect present-day physics with models of the past. They do not let us rewind a perfectly recorded movie of Mars through billions of years."
+      ], sourceUrls: ["https://science.nasa.gov/mission/maven/"]
+    },
+    {
+      id: "argon-evidence", heading: "Argon isotopes preserve a clue to escape",
+      paragraphs: [
+        "NASA reported that MAVEN's argon measurements indicate extensive atmospheric loss. The lighter argon isotope is more easily removed, changing the balance left behind. Because argon is chemically unreactive, this isotope comparison provides a useful way to investigate physical escape rather than simply chemical trapping in rocks.",
+        "The published estimate that about 65 percent of atmospheric argon was lost is not a direct measurement that exactly 65 percent of every gas escaped. Applying the result to carbon dioxide and ancient climate involves additional reasoning. Keep an isotope-specific finding distinct from a total-atmosphere percentage."
+      ], sourceUrls: ["https://www.nasa.gov/news-release/nasas-maven-reveals-most-of-mars-atmosphere-was-lost-to-space/"]
+    },
+    {
+      id: "magnetic-field", heading: "A magnetic field is only part of the explanation",
+      paragraphs: [
+        "Mars lacks Earth's strong global magnetic field, but its interaction with the solar wind is not a simple unprotected-versus-protected switch. The upper atmosphere develops an induced magnetic environment. Gravity, solar history, gas chemistry, and the amount of material supplied also influence atmospheric survival.",
+        "MAVEN observed that a dramatic reduction in solar-wind pressure in 2022 allowed Mars' magnetic and atmospheric environment to expand. That response shows an active system, not a frozen relic. The larger story is how many small losses and changing conditions accumulate across geological time."
+      ], sourceUrls: ["https://www.nasa.gov/missions/maven/nasas-maven-observes-the-disappearing-solar-wind/"]
+    }
+  ],
+  "can-a-planet-orbit-two-stars": [
+    {
+      id: "short-answer", heading: "Yes: a circumbinary planet circles a stellar pair",
+      paragraphs: [
+        "A planet can orbit two stars together. This arrangement is called a circumbinary orbit: the stars circle their shared center of mass, while the planet follows a wider path around the pair. Kepler-16b is a confirmed example, not merely a fictional world with two suns.",
+        "NASA announced its discovery in 2011 using Kepler's observations. The result demonstrated that planets can exist in an orbital environment more complicated than our solar system. Two stars do not automatically make a planet's path impossible; the relative sizes and spacing of the orbits matter."
+      ], sourceUrls: ["https://www.jpl.nasa.gov/news/nasas-kepler-discovery-confirms-first-planet-orbiting-two-stars/"]
+    },
+    {
+      id: "orbital-layout", heading: "Orbiting both stars is different from orbiting one",
+      paragraphs: [
+        "In a circumbinary system, the planet's broad orbit encloses the stellar pair rather than weaving a figure eight between them. A different possible arrangement has a planet orbiting one member of a widely separated binary. The phrase two-sun system alone does not tell you which geometry applies.",
+        "Kepler-16b goes around its pair in roughly 229 days. The two stars move within that larger orbit, so the planet's illumination depends on both the planetary and stellar motions. An illustration should show the nested orbital scales, not two stationary suns placed beside a familiar Earth orbit."
+      ], sourceUrls: ["https://www.jpl.nasa.gov/news/nasas-kepler-discovery-confirms-first-planet-orbiting-two-stars/","https://science.nasa.gov/exoplanets/other-stars-other-worlds/kepler-16-b-almost-a-real-life-tatooine/"]
+    },
+    {
+      id: "discovery-evidence", heading: "The stars' changing brightness revealed the extra body",
+      paragraphs: [
+        "Kepler measured dips in the system's light. Some occurred when the stars eclipsed one another; additional dips happened when the planet crossed their faces. Because the stars were moving, these planetary transits were not the simple equally spaced sequence expected from one stationary-looking parent star.",
+        "Modeling the combined pattern allowed researchers to identify a planet orbiting both stars. The evidence was a consistent set of measurements and orbital calculations, not a resolved travel photograph. Artist-made double-sunset scenes illustrate the arrangement but are not the observations that established it."
+      ], sourceUrls: ["https://www.jpl.nasa.gov/news/nasas-kepler-discovery-confirms-first-planet-orbiting-two-stars/"]
+    },
+    {
+      id: "not-tatooine", heading: "Two suns do not imply a habitable desert landscape",
+      paragraphs: [
+        "Kepler-16b is approximately Saturn-sized and gaseous, not a rocky desert planet with a solid observing platform. NASA's discussion of a double sunset uses a hypothetical moon as one possible viewpoint. That imaginary vantage point should not be mistaken for a detected habitable companion.",
+        "The discovery expands the variety of real planetary systems, but it does not establish life or comfortable surface conditions. When reading about another two-sun planet, check its size, orbit, stellar properties, and measured evidence separately. The number of suns is only the opening question."
+      ], sourceUrls: ["https://science.nasa.gov/exoplanets/other-stars-other-worlds/kepler-16-b-almost-a-real-life-tatooine/"]
+    }
+  ],
+  "what-is-a-brown-dwarf": [
+    {
+      id: "short-answer", heading: "A brown dwarf cannot sustain ordinary stellar hydrogen fusion",
+      paragraphs: [
+        "A brown dwarf is a substellar object that does not sustain hydrogen fusion like the Sun. It can resemble a giant planet in size and atmosphere while forming in circumstances associated with stars. The nickname failed star describes a physical limitation, not an object that attempted something and broke.",
+        "Brown dwarfs still emit their own radiation as they release stored heat and cool. Not sustaining ordinary hydrogen fusion does not mean producing no light at all. Their faintness and relatively low temperatures make infrared observations especially valuable for studying them."
+      ], sourceUrls: ["https://science.nasa.gov/mission/webb/science-overview/science-explainers/what-makes-brown-dwarfs-unique/"]
+    },
+    {
+      id: "mass-and-formation", heading: "The planet boundary is not one perfectly tidy mass line",
+      paragraphs: [
+        "A commonly quoted brown-dwarf range is roughly 13 to 80 Jupiter masses. Those numbers are useful introductory landmarks, not a universal classification rule. Composition affects fusion thresholds, and formation-based definitions can classify objects differently from a rule based only on measured mass.",
+        "NASA's Hubble discussion of a small companion highlights the problem: size or mass alone may not settle whether a particular object should be called a planet or brown dwarf. Researchers also ask whether it formed by cloud collapse or through processes in a disk around another object."
+      ], sourceUrls: ["https://science.nasa.gov/universe/stars/types/","https://science.nasa.gov/missions/hubble/planet-or-failed-star-nasas-hubble-telescope-photographs-one-of-smallest-stellar-companions-ever-seen/"]
+    },
+    {
+      id: "cooling-atmospheres", heading: "A spectrum can reveal clouds rather than a stellar surface",
+      paragraphs: [
+        "Brown dwarfs have complex atmospheres with molecular signatures and clouds. Webb studies them because these cooler environments bridge questions usually separated into stellar and planetary astronomy. Their atmospheric chemistry is not simply the Sun's spectrum dimmed down to a lower brightness.",
+        "Age matters too: an object cools as it loses internal heat, so temperature is not a unique mass label. A young, relatively warm substellar object and an older, cooler one require evolutionary context. Astronomers combine spectra and models rather than identifying the category from color alone."
+      ], sourceUrls: ["https://science.nasa.gov/mission/webb/science-overview/science-explainers/what-makes-brown-dwarfs-unique/"]
+    },
+    {
+      id: "dwarf-names", heading: "Brown dwarfs and white dwarfs have different histories",
+      paragraphs: [
+        "A white dwarf is the dense remnant of a star that already passed through nuclear-burning stages. A brown dwarf never sustained the Sun's ordinary hydrogen-burning life. Sharing the word dwarf does not mean they are successive stages of the same typical object.",
+        "For a newly described companion, look for measured mass, estimated age, spectrum, and the authors' classification caveats. A scientific paper may deliberately keep the label tentative. That uncertainty is useful information about overlapping formation pathways, not evidence that astronomers cannot distinguish a star from Jupiter."
+      ], sourceUrls: ["https://science.nasa.gov/universe/stars/types/","https://science.nasa.gov/missions/hubble/planet-or-failed-star-nasas-hubble-telescope-photographs-one-of-smallest-stellar-companions-ever-seen/"]
+    }
+  ],
+  "why-no-stars-in-space-photos": [
+    {
+      id: "short-answer", heading: "The camera is exposing for the bright foreground",
+      paragraphs: [
+        "Stars are present in space even when a photograph does not show them. A camera aimed at sunlit lunar ground, white spacesuits, or the bright Earth usually uses an exposure too short to record faint background stars. The dark sky is not evidence that the stars were absent.",
+        "NASA's Earth Observatory describes the same effect in images of Earth: a short exposure preserves bright detail but misses the much weaker starlight. The issue is the range of brightness in the scene, not a special property that prevents cameras from seeing stars beyond Earth's atmosphere."
+      ], sourceUrls: ["https://science.nasa.gov/blogs/earth-matters/2011/09/28/where-are-the-stars/"]
+    },
+    {
+      id: "black-sky", heading: "A black sky does not mean the landscape is dark",
+      paragraphs: [
+        "On the Moon, a black sky can sit above ground in direct sunlight. There is no substantial atmosphere scattering sunlight into a blue daytime sky. Judging the scene by the background color therefore gives the wrong impression of the illumination falling on astronauts and terrain.",
+        "NASA's astronaut-photography FAQ explains why pictures with Earth's bright curve and black space can lack visible stars. A photograph records the light admitted by its settings; it does not automatically reproduce everything an observer might detect after looking in a different direction and adapting to darkness."
+      ], sourceUrls: ["https://eol.jsc.nasa.gov/FAQ/default.htm"]
+    },
+    {
+      id: "exposure-tradeoff", heading: "Recording stars calls for a different exposure",
+      paragraphs: [
+        "Collecting light for longer helps reveal dim stars, but can overexpose the sunlit subject. Opening the lens or increasing sensitivity also changes what is recorded. One exposure cannot always preserve a brilliant foreground and a faint star field with useful detail in both.",
+        "That tradeoff is why the absence of stars in one image is compatible with their presence in another. Compare the target and exposure before comparing backgrounds. A dark-side observing scene and a brightly illuminated Earth portrait are different photographic tasks, even when both cameras are in space."
+      ], sourceUrls: ["https://science.nasa.gov/blogs/earth-matters/2011/09/28/where-are-the-stars/"]
+    },
+    {
+      id: "try-the-comparison", heading: "Use your own Moon photo as a useful comparison",
+      paragraphs: [
+        "Try photographing a bright Moon with settings that preserve its surface detail, then compare a longer exposure of a dark patch of sky. Faint stars that appear in the second frame may vanish in the first. The stars did not move away between photographs.",
+        "For a spacecraft image, look for its caption, target, exposure, and processing notes. A missing star field alone tells you very little about authenticity. The useful question is whether the camera settings and scene brightness explain what was recorded, rather than whether the background matches a movie."
+      ], sourceUrls: ["https://eol.jsc.nasa.gov/FAQ/default.htm"]
+    }
+  ],
+  "does-the-moon-have-moonquakes": [
+    {
+      id: "short-answer", heading: "The Moon shakes, but not because of Earthlike plate tectonics",
+      paragraphs: [
+        "Yes, the Moon has moonquakes. Apollo seismometers recorded vibrations caused by tidal stresses, shallow fault movement, impacts, and changes in surface temperature. A cratered world can look unchanging through a telescope while its interior and crust still respond to forces and cooling.",
+        "Earth's moving tectonic plates are not the template for every lunar tremor. The Moon's quake sources differ in depth and mechanism. Separating them matters: a nearby impact and a deep, tidally triggered event can both shake an instrument without telling the same geological story."
+      ], sourceUrls: ["https://science.nasa.gov/moon/moonquakes/"]
+    },
+    {
+      id: "different-triggers", heading: "Gravity, temperature, and impacts all leave seismic signals",
+      paragraphs: [
+        "Deep moonquakes are linked to Earth's tidal pull, which deforms the lunar interior as orbital geometry changes. Near the surface, the long transition between cold night and hot daylight makes rock expand or contract. Meteoroids add another source by striking the ground.",
+        "Apollo's network supplied real measurements, not just predictions from photographs. Yet its coverage was limited in geography and duration. The record does not give us a complete, continuously updated quake map of the entire Moon, and an absence of detections at one location is not proof of permanent quiet."
+      ], sourceUrls: ["https://science.nasa.gov/moon/moonquakes/","https://science.nasa.gov/solar-system/moon/nasas-apollo-samples-lro-help-scientists-forecast-moonquakes/"]
+    },
+    {
+      id: "shrinking-crust", heading: "A cooling interior can break a brittle crust",
+      paragraphs: [
+        "As the Moon gradually loses internal heat, it contracts. The outer crust cannot shrink smoothly like soft rubber; it can break and slide along thrust faults. Lunar Reconnaissance Orbiter images reveal small cliff-like scarps that record this deformation, including terrain near the south pole.",
+        "Researchers compare those mapped faults with Apollo seismic data and mechanical models to evaluate possible quake sources. A young-looking fault is valuable evidence, but it is not a timetable. Scientists cannot read an exact date for the next local moonquake from an orbital image."
+      ], sourceUrls: ["https://www.nasa.gov/solar-system/moon/shrinking-moon-causing-moonquakes-and-faults-near-lunar-south-pole/"]
+    },
+    {
+      id: "lunar-bases", heading: "The engineering question is how the ground behaves locally",
+      paragraphs: [
+        "For a lunar base, shaking duration, ground stability, and distance from a fault matter alongside magnitude. NASA notes that lunar vibrations can persist far longer than familiar terrestrial shaking. Equipment and long-lived structures need an environment assessment, not simply the reassurance that lunar gravity is weaker.",
+        "This does not mean every landing site is dangerous or that the Moon is about to split apart. It means an inhabited surface deserves better seismic coverage. New measurements can turn a sparse historical record into more useful guidance for foundations, slopes, instruments, and surface operations."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/moon/nasas-apollo-samples-lro-help-scientists-forecast-moonquakes/"]
+    }
+  ],
+  "why-is-the-moon-rusting": [
+    {
+      id: "short-answer", heading: "Lunar spectra reveal an iron oxide where it seems unlikely",
+      paragraphs: [
+        "The Moon has signs of hematite, an oxidized iron mineral commonly associated with rust on Earth. Researchers identified its spectral signature near the lunar poles using Chandrayaan-1 data. The surprising part is how it formed in an environment with almost no air and little accessible water.",
+        "This is not a report that the whole Moon is turning orange. The finding concerns particular mineral signatures in mapped terrain. Hematite is a specific iron oxide; using the everyday word rust helps introduce it, but does not make lunar chemistry identical to a wet bicycle left outdoors."
+      ], sourceUrls: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC7467685/"]
+    },
+    {
+      id: "earth-connection", heading: "Earth's escaping oxygen offers one possible ingredient",
+      paragraphs: [
+        "The research team proposed that oxygen from Earth's upper atmosphere reaches the Moon through our planet's extended magnetic tail. More hematite was identified on the Earth-facing side, a pattern consistent with an Earth-linked contribution. That geographical association helps motivate the explanation; it is not the entire proof.",
+        "The proposal connects two worlds without requiring an Earthlike lunar atmosphere. A tiny supply delivered over very long periods could matter chemically even when it would be irrelevant to breathing. Sparse atoms reaching surface grains are quite different from a stable blanket of oxygen gas."
+      ], sourceUrls: ["https://manoa.hawaii.edu/news/article.php?aId=10866"]
+    },
+    {
+      id: "chemical-obstacles", heading: "New experiments test a pathway without liquid water",
+      paragraphs: [
+        "NASA JPL's 2020 account discussed a possible role for surface water and tiny impacts. A 2025 laboratory study tested a different detail: energetic oxygen ions could form hematite in selected iron-bearing materials without water. Hydrogen's effect depended on its energy, rather than every hydrogen impact erasing the mineral.",
+        "The experiments strengthen an Earth-wind mechanism without settling the reaction history of every lunar site. Some hematite also occurs on the far side, leaving additional questions about distribution. A successful explanation must account for which minerals react, the particle energies involved, and the resulting patterns across the Moon."
+      ], sourceUrls: ["https://www.jpl.nasa.gov/news/the-moon-is-rusting-and-researchers-want-to-know-why/","https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025GL116170"]
+    },
+    {
+      id: "evidence-versus-explanation", heading: "The mineral identification and its origin are separate claims",
+      paragraphs: [
+        "The original study compared reflected-light spectra with mineral behavior and mapped where the signature appeared. That is the observational foundation. Establishing the precise oxygen source, reaction pathway, and timing is a further task, requiring chemical testing and additional measurements rather than a more colorful headline.",
+        "Read lunar-rust stories with those two questions separated: what material does the evidence support, and how might it have formed? The interesting lesson is not that the Moon secretly has Earth weather. It is that slow surface chemistry can preserve connections between planetary environments."
+      ], sourceUrls: ["https://pmc.ncbi.nlm.nih.gov/articles/PMC7467685/","https://manoa.hawaii.edu/news/article.php?aId=10866"]
+    }
+  ],
+  "why-does-mercury-have-a-tail": [
+    {
+      id: "short-answer", heading: "Sunlight pushes escaped sodium into a faint tail",
+      paragraphs: [
+        "Mercury has a long, extremely faint tail of sodium atoms escaping its surroundings. Sunlight pushes these atoms away from the Sun, producing a comet-like feature. The tail is real, but Mercury remains a rocky planet; having a tail is not what defines a comet.",
+        "NASA's MESSENGER observations tracked the sodium distribution and its changes. The familiar view of Mercury as an almost airless, cratered globe is therefore incomplete: even a very thin population of atoms can form a large structure when sensitive instruments look for the right light."
+      ], sourceUrls: ["https://science.nasa.gov/photojournal/mercurys-sodium-tail/"]
+    },
+    {
+      id: "atom-supply", heading: "An exosphere is not a miniature Earth atmosphere",
+      paragraphs: [
+        "Mercury's exosphere contains atoms released from its surface. Solar-wind particles and meteoroid impacts help supply material, while sunlight also affects its release and motion. Sodium is one constituent alongside oxygen, hydrogen, helium, potassium, and others. The tail is not the whole exosphere poured into one narrow tube.",
+        "In such a sparse environment, collisions between gas particles are infrequent compared with those in Earth's lower atmosphere. Individual atoms can travel along trajectories shaped by gravity and solar effects. That makes a conventional picture of wind blowing through a thick blanket of air misleading."
+      ], sourceUrls: ["https://science.nasa.gov/mercury/facts/"]
+    },
+    {
+      id: "seeing-sodium", heading: "A special filter reveals something your eye usually misses",
+      paragraphs: [
+        "Sodium interacts strongly with a narrow band of yellow light. Observers can isolate that emission with a suitable filter and long exposures, making the tail stand out against the background. NASA's featured ground-based image demonstrates this technique; it is not an ordinary naked-eye view of Mercury.",
+        "A processed image can make a tenuous tail appear bold and solid. Its visible extent depends on observing conditions, sensitivity, and display choices. Do not interpret a bright photographic streak as a dense plume you could see from a spacecraft window with the same contrast."
+      ], sourceUrls: ["https://science.nasa.gov/image-article/apod-2020-july-8-mercurys-sodium-tail/"]
+    },
+    {
+      id: "not-a-comet", heading: "Similar shapes can come from different sources",
+      paragraphs: [
+        "A comet's activity typically begins with volatile material escaping an icy nucleus as it warms. Mercury's sodium supply comes from a rocky surface and its exosphere. Solar effects can organize both into tails, but a similar outline does not imply the same composition or geological process.",
+        "The tail is also variable, not a fixed appendage painted onto the planet. MESSENGER measurements show changes associated with Mercury's orbit. When comparing pictures, check the date, wavelength, and image scale before deciding that a longer-looking feature means the planet suddenly lost a large amount of rock."
+      ], sourceUrls: ["https://science.nasa.gov/photojournal/mercurys-sodium-tail/","https://science.nasa.gov/image-article/apod-2020-july-8-mercurys-sodium-tail/"]
+    }
+  ],
+  "why-does-saturn-have-a-hexagon": [
+    {
+      id: "short-answer", heading: "The six sides trace a jet stream, not a solid object",
+      paragraphs: [
+        "Saturn's north-polar hexagon is a six-sided pattern in a fast atmospheric jet stream. It is neither a structure on solid ground nor an artificial boundary. Voyager and Cassini observed clouds moving through a remarkably persistent shape, making it a natural laboratory for planetary fluid dynamics.",
+        "Cassini measured a feature roughly 30,000 kilometers across. A separate spinning vortex occupies the pole inside it. The hexagonal boundary and the central hurricane-like storm are related parts of the polar circulation, but treating them as one six-sided hurricane misses an important distinction."
+      ], sourceUrls: ["https://science.nasa.gov/mission/cassini/science/saturn/hexagon-in-motion/"]
+    },
+    {
+      id: "wave-pattern", heading: "A moving fluid can sustain an organized wave",
+      paragraphs: [
+        "A jet stream need not trace a perfect circle. Waves and instabilities can make it meander; under suitable conditions a repeating pattern can persist around the pole. The clouds reveal the flow, much as markers in a current reveal a shape without forming a rigid wall.",
+        "Numerical research has reproduced hexagon-like behavior using a meandering atmospheric jet. This supports a fluid explanation, but does not mean every detail of Saturn's circulation is settled. The jet's vertical structure, neighboring flows, and stability constrain which models can plausibly describe the real planet."
+      ], sourceUrls: ["https://doi.org/10.1088/2041-8205/806/1/l18"]
+    },
+    {
+      id: "seasonal-views", heading: "Cassini watched the pattern emerge from winter darkness",
+      paragraphs: [
+        "Saturn's seasons last years, so its northern pole spent a long time poorly illuminated during Cassini's mission. Infrared instruments could follow the region before visible sunlight returned. Changing illumination helped reveal different aspects of the same weather system, rather than a hexagon suddenly appearing from nothing.",
+        "The mission's sequences are more informative than a single dramatic frame: cloud motion makes the jet clear. Visible and infrared views also probe different conditions. When comparing their colors, remember that instrument wavelength and image processing can change the presentation without changing the underlying geometry."
+      ], sourceUrls: ["https://science.nasa.gov/resource/spring-reveals-saturns-hexagon-jet-stream/"]
+    },
+    {
+      id: "what-remains-open", heading: "A geometric shape is not evidence of engineering",
+      paragraphs: [
+        "Saturn supplies a rapidly rotating atmosphere, strong winds, and different heating conditions from Earth's. Orderly geometry can emerge from those natural ingredients. The scientific question is which flow conditions produce six persistent bends, not why someone would have constructed six walls in the clouds.",
+        "For the clearest view, use Cassini's polar movies rather than expecting the hexagon through a small telescope. The important remaining work is to match observations across time and atmospheric depth. A successful simulation must explain the persistence and motion as well as resemble the outline."
+      ], sourceUrls: ["https://science.nasa.gov/mission/cassini/science/saturn/hexagon-in-motion/","https://doi.org/10.1088/2041-8205/806/1/l18"]
+    }
+  ],
   "what-does-space-smell-like": [
     {
       id: "short-answer", heading: "The smell is reported inside the airlock, not in a vacuum",
@@ -4179,6 +5979,342 @@ export const guideSections: Record<string, Guide["sections"]> = {
         "The region near the day-night boundary is often imagined as the only comfortable place, but its suitability depends on the entire climate. In some modeled worlds, a wider region can be temperate; in others, there may be no viable surface habitat at all.",
         "Check whether an announcement reports a measured atmosphere, a thermal measurement, or merely an assumed climate simulation. Water availability, atmospheric escape under stellar radiation, and geological history remain important. A planet can be worth investigating without being confirmed habitable, and habitability is not a detection of life."
       ], sourceUrls: ["https://arxiv.org/abs/1902.02103","https://arxiv.org/abs/1307.0515","https://science.nasa.gov/astrobiology/learning-resources/alp/if-a-planet-can-have-life/"]
+    }
+  ],
+  "how-old-is-the-universe": [
+    {
+      id: "short-answer", heading: "The short answer: about 13.8 billion years",
+      paragraphs: [
+        "The universe is about 13.8 billion years old. That figure is the time since the hot, dense early phase that cosmologists describe as the Big Bang, measured with the standard model of cosmology. NASA's overview of cosmic history places cosmic inflation at around 13.8 billion years ago.",
+        "Within that model the statistical uncertainty is small, roughly tens of millions of years. The larger open question is whether the model itself needs revision, which is why astronomers compare independent ways of estimating the same age."
+      ], sourceUrls: ["https://science.nasa.gov/universe/overview/"]
+    },
+    {
+      id: "cosmic-microwave-background", heading: "The main clock: light left over from the early universe",
+      paragraphs: [
+        "The most precise estimate comes from the cosmic microwave background, the faint glow released when the young universe cooled enough for light to travel freely. Its tiny temperature ripples encode how much ordinary matter, dark matter, and dark energy the universe contains.",
+        "ESA's Planck satellite mapped those ripples across the whole sky. Fitting the map with the standard cosmological model gives an age of 13.8 billion years. The Planck team's 2018 parameter paper quotes about 13.79 billion years with an uncertainty near 0.02 billion years for its combined data."
+      ], sourceUrls: ["https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe", "https://arxiv.org/abs/1807.06209"]
+    },
+    {
+      id: "expansion-rate", heading: "A cross-check: running cosmic expansion backwards",
+      paragraphs: [
+        "Galaxies recede from one another as space expands. If you know how fast the universe expands today, and how that rate changed over time, you can estimate how long ago everything was packed together. A faster expansion rate implies a younger universe; a slower one implies an older universe.",
+        "Here the numbers do not fully agree. NASA notes that measurements of nearby Cepheid variable stars and supernovae give an expansion rate of about 70 to 76 kilometres per second per megaparsec, while the cosmic microwave background implies about 67 to 68. This mismatch, called the Hubble tension, is unresolved. It could point to new physics, so the 13.8-billion-year figure is best read as the age within today's standard model."
+      ], sourceUrls: ["https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/"]
+    },
+    {
+      id: "what-it-means", heading: "What the age does and does not tell you",
+      paragraphs: [
+        "The age measures time since the early hot phase. It does not say what came before inflation, or whether before is even a meaningful word there; NASA's overview notes that scientists are not sure what preceded it.",
+        "It also does not mean the observable universe is 13.8 billion light-years across. Space kept expanding while ancient light travelled toward us, so the most distant regions we can see are now much farther away than the light-travel time suggests."
+      ], sourceUrls: ["https://science.nasa.gov/universe/overview/"]
+    }
+  ],
+  "how-big-is-the-observable-universe": [
+    {
+      id: "short-answer", heading: "The short answer: about 93 billion light-years across",
+      paragraphs: [
+        "The observable universe is the region from which light has had time to reach us since the early universe. Its radius today is about 46 billion light-years, so its diameter is about 93 billion light-years. Earth sits at the centre of its own observable universe, just as every other location sits at the centre of its own.",
+        "That boundary is a horizon set by time and light, not a wall, an edge, or the limit of everything that exists."
+      ], sourceUrls: ["https://arxiv.org/abs/astro-ph/0310808"]
+    },
+    {
+      id: "why-not-13-8", heading: "Why the answer is not 13.8 billion light-years",
+      paragraphs: [
+        "The universe is about 13.8 billion years old, so it is tempting to conclude that we can see 13.8 billion light-years in every direction. That would be true in a static universe. Ours expanded throughout the journey of the oldest light.",
+        "Cosmologists Tamara Davis and Charles Lineweaver explain that the matter which emitted the earliest light we receive is now about 46 billion light-years away. The light-travel time tells you how long a photon was in flight; the present distance tells you where its source is now. The two differ because space between them kept stretching."
+      ], sourceUrls: ["https://arxiv.org/abs/astro-ph/0310808", "https://science.nasa.gov/universe/overview/"]
+    },
+    {
+      id: "faster-than-light", heading: "Can galaxies recede faster than light?",
+      paragraphs: [
+        "Yes, in the sense that the distance between us and very remote galaxies grows faster than light speed. This does not break relativity, which limits motion through space, not the expansion of space itself. Davis and Lineweaver show that we routinely observe galaxies whose recession speeds exceed light speed, both when the light was emitted and today.",
+        "The expansion rate also matters. Measurements of that rate still disagree slightly, which is why precise horizon sizes carry model assumptions."
+      ], sourceUrls: ["https://arxiv.org/abs/astro-ph/0310808", "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/"]
+    },
+    {
+      id: "whole-universe", heading: "Observable universe versus the whole universe",
+      paragraphs: [
+        "Nobody knows how large the entire universe is. Observations are consistent with a universe that is much larger than the part we can see, and possibly infinite. What lies beyond our horizon is not a different kind of space; it is space whose light has not reached us yet.",
+        "Keep three numbers apart when reading headlines: the age of the universe, the light-travel distance to an object, and the object's present distance. Mixing them up produces most of the confusing claims about how far we can see."
+      ], sourceUrls: ["https://science.nasa.gov/universe/overview/"]
+    }
+  ],
+  "how-hot-is-the-sun": [
+    {
+      id: "short-answer", heading: "The short answer depends on which layer you mean",
+      paragraphs: [
+        "The Sun does not have a single temperature. Its core is about 15 million °C (27 million °F). The visible surface, called the photosphere, is about 5,500 °C (10,000 °F). Its thin outer atmosphere, the corona, reaches up to about 2 million °C (3.5 million °F).",
+        "Those three numbers answer different questions: where energy is made, where most sunlight leaves, and what happens in the gas far above the surface."
+      ], sourceUrls: ["https://science.nasa.gov/sun/facts/"],
+      table: { caption: "Approximate temperatures of the Sun's main layers", columns: ["Layer", "Temperature", "What happens there"], rows: [
+        ["Core", "About 15 million °C", "Nuclear fusion turns hydrogen into helium"],
+        ["Photosphere", "About 5,500 °C", "Most visible sunlight escapes into space"],
+        ["Corona", "Up to about 2 million °C", "Very thin, hot gas forms the outer atmosphere"]
+      ] }
+    },
+    {
+      id: "core", heading: "Why the core is millions of degrees",
+      paragraphs: [
+        "The core is crushed by the weight of the layers above it. At those temperatures and pressures, hydrogen nuclei collide hard enough to fuse into helium, releasing energy. That outward push of energy balances gravity and keeps the Sun from collapsing.",
+        "NASA's Space Place describes the energy moving outward through the Sun before it is emitted from the photosphere as light and heat. The journey is slow: energy made in the core takes a very long time to work its way to the surface."
+      ], sourceUrls: ["https://science.nasa.gov/sun/facts/", "https://spaceplace.nasa.gov/sun-heat/en/"]
+    },
+    {
+      id: "surface", heading: "How astronomers define the surface temperature",
+      paragraphs: [
+        "The Sun is gas all the way down, so the surface is the layer where the gas becomes transparent enough for light to escape. That is why the photosphere is sometimes described as the first layer of the solar atmosphere.",
+        "For a precise reference value, the International Astronomical Union adopted a nominal effective temperature of 5,772 kelvin, about 5,500 °C. Effective temperature is the temperature of an ideal glowing body that would emit the same total power per area, which makes it useful for comparing stars."
+      ], sourceUrls: ["https://arxiv.org/abs/1605.09001"]
+    },
+    {
+      id: "corona", heading: "Why the corona is hotter than the surface",
+      paragraphs: [
+        "Moving outward from a heat source should usually mean cooler temperatures, yet the corona is hundreds of times hotter than the photosphere. NASA calls this one of the Sun's biggest mysteries. Leading ideas involve magnetic energy carried upward and released in waves or many small reconnection events.",
+        "A hot corona does not feel like a hot oven. Its gas is extremely thin, so temperature describes how fast particles move, not how much heat a probe would absorb."
+      ], sourceUrls: ["https://science.nasa.gov/sun/facts/"]
+    }
+  ],
+  "how-long-does-it-take-to-get-to-mars": [
+    {
+      id: "short-answer", heading: "The short answer: about seven to ten months",
+      paragraphs: [
+        "A spacecraft launched toward Mars on a practical, fuel-efficient path usually takes about seven to ten months to arrive. NASA's Perseverance rover, for example, launched on 30 July 2020 and landed on 18 February 2021, a trip of 203 days, or almost seven months.",
+        "The exact time depends on the launch date, the rocket, the spacecraft's mass, and whether it needs to slow down into orbit or land directly."
+      ], sourceUrls: ["https://www.nasa.gov/directorates/smd/how-long-does-it-take-to-get-to-the-moon-mars-jupiter-we-asked-a-nasa-expert-episode-51/", "https://science.nasa.gov/mission/mars-2020-perseverance/"]
+    },
+    {
+      id: "not-a-straight-line", heading: "Why spacecraft do not fly straight at Mars",
+      paragraphs: [
+        "Earth and Mars both orbit the Sun, and a spacecraft leaving Earth already shares Earth's orbital speed. Rather than pointing at Mars and burning fuel all the way, mission designers add just enough speed to stretch the spacecraft's orbit outward so that it meets Mars months later.",
+        "That curved transfer path covers a large arc around the Sun. It is longer than the distance between the planets on launch day, but it needs far less fuel than a direct, high-speed trip. Spending fuel buys time only up to a point, because every extra kilometre per second also has to be removed on arrival."
+      ], sourceUrls: ["https://www.nasa.gov/directorates/smd/how-long-does-it-take-to-get-to-the-moon-mars-jupiter-we-asked-a-nasa-expert-episode-51/"]
+    },
+    {
+      id: "launch-windows", heading: "Why Mars missions launch about every 26 months",
+      paragraphs: [
+        "Earth moves faster around the Sun than Mars does and laps it roughly every 26 months. A spacecraft can use the efficient transfer only when the planets are positioned so that Mars will be at the meeting point on arrival day. That alignment opens a launch window lasting a few weeks.",
+        "Miss the window and the next comparable opportunity is about two years later. For a crewed mission the same rule applies on the way home, so astronauts would need to wait at Mars for the planets to line up again. A complete round trip is therefore measured in years, not months."
+      ], sourceUrls: ["https://www.nasa.gov/podcasts/houston-we-have-a-podcast/mars-is-hard-heres-why-2/"]
+    },
+    {
+      id: "what-changes-the-time", heading: "What makes one trip faster than another",
+      paragraphs: ["Comparing Mars missions is easiest when you know which of these factors changed between them."],
+      list: { items: [
+        "Launch date within the window: an early or late launch can change the trip by weeks.",
+        "Rocket performance and spacecraft mass: more energy at departure can shorten the cruise.",
+        "Arrival plan: entering orbit and landing directly need different arrival speeds.",
+        "The planets' positions that cycle: because Mars has an elliptical orbit, some windows are easier than others."
+      ] },
+      sourceUrls: ["https://www.nasa.gov/directorates/smd/how-long-does-it-take-to-get-to-the-moon-mars-jupiter-we-asked-a-nasa-expert-episode-51/", "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/mars-is-hard-heres-why-2/"]
+    }
+  ],
+  "how-far-away-is-the-moon": [
+    {
+      id: "short-answer", heading: "The short answer: about 384,400 kilometres",
+      paragraphs: [
+        "The Moon is an average of 384,400 kilometres (238,855 miles) from Earth. NASA notes that about 30 Earth-sized planets could fit in the gap. Light covers that distance in about 1.3 seconds, which is why radio conversations with Apollo crews had a noticeable pause.",
+        "The word average matters, because the Moon's orbit is an ellipse rather than a circle."
+      ], sourceUrls: ["https://science.nasa.gov/moon/facts/"]
+    },
+    {
+      id: "perigee-apogee", heading: "Closest and farthest: perigee and apogee",
+      paragraphs: [
+        "During every orbit the Moon reaches a closest point, perigee, and a farthest point, apogee. NASA gives typical values of about 363,300 kilometres and 405,500 kilometres. A full Moon near perigee is popularly called a supermoon and looks slightly larger and brighter than one near apogee."
+      ], sourceUrls: ["https://science.nasa.gov/moon/supermoons/"],
+      table: { caption: "Typical Earth-Moon distances", columns: ["Position", "Kilometres", "Miles"], rows: [
+        ["Perigee (closest)", "About 363,300", "About 226,000"],
+        ["Average", "384,400", "238,855"],
+        ["Apogee (farthest)", "About 405,500", "About 251,000"]
+      ] }
+    },
+    {
+      id: "travel-time", heading: "How long does it take to get to the Moon?",
+      paragraphs: [
+        "Crewed Apollo missions took about three days to reach lunar orbit. Apollo 11 launched on 16 July 1969, entered orbit around the Moon three days later, and landed on 20 July, about four days after leaving Florida.",
+        "There is no single travel time, because the route depends on the mission. A fast flyby that does not stop can pass the Moon's distance in hours, while low-thrust or fuel-saving trajectories can take weeks or months to settle into lunar orbit. Entering orbit and landing both require slowing down, which shapes the plan as much as raw speed."
+      ], sourceUrls: ["https://www.nasa.gov/mission/apollo-11/"]
+    },
+    {
+      id: "changing-distance", heading: "The distance is changing very slowly",
+      paragraphs: [
+        "Tides transfer energy from Earth's rotation to the Moon's orbit, so the Moon is drifting away by about 3.8 centimetres (1.5 inches) each year. That is far too slow to notice in a lifetime but measurable with lasers bounced off reflectors that Apollo astronauts left on the lunar surface.",
+        "For today's real distance rather than an average, Astroboat's lunar observatory shows a modelled Earth-Moon distance alongside the current phase."
+      ], sourceUrls: ["https://www.nasa.gov/missions/apollo/apollo-11/the-apollo-experiment-that-keeps-on-giving/"]
+    }
+  ],
+  "how-many-stars-in-the-milky-way": [
+    {
+      id: "short-answer", heading: "The short answer: roughly 100 to 400 billion",
+      paragraphs: [
+        "Astronomers estimate that the Milky Way contains on the order of 100 billion to 400 billion stars. NASA's Imagine the Universe gives a best estimate of about 100 billion, while other NASA scientists cite 400 billion as the upper end of common estimates.",
+        "The wide range is not carelessness. Nobody has counted every star, and the answer depends on how many faint, low-mass stars the galaxy contains."
+      ], sourceUrls: ["https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html", "https://asd.gsfc.nasa.gov/blueshift/?p=7791"]
+    },
+    {
+      id: "why-not-counted", heading: "Why we cannot simply count them",
+      paragraphs: [
+        "We live inside the galaxy's disk, about 25,000 light-years from its centre. Clouds of dust block visible light across much of the plane, hiding stars on the far side. The disk itself is about 100,000 light-years across, so even bright stars at that distance appear faint.",
+        "Small, dim red dwarfs are numerous but hard to detect beyond our neighbourhood. Missing a large share of them changes the total far more than missing a few bright giants."
+      ], sourceUrls: ["https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html"]
+    },
+    {
+      id: "how-estimated", heading: "How the estimate is made",
+      paragraphs: [
+        "Astronomers measure how fast stars and gas orbit the galactic centre, which reveals how much mass the galaxy holds. They then estimate how much of that mass is in stars rather than gas and dark matter, and divide by the mass of a typical star.",
+        "Each step carries uncertainty. If the average star is less massive than assumed, the same stellar mass is divided among more stars and the count rises. That is a main reason estimates span a factor of four."
+      ], sourceUrls: ["https://asd.gsfc.nasa.gov/blueshift/?p=7791"]
+    },
+    {
+      id: "gaia", heading: "What Gaia has actually measured",
+      paragraphs: [
+        "ESA's Gaia mission is the closest thing to a real census. Its third data release lists brightness measurements for about 1.8 billion sources, mostly stars in the Milky Way, with positions and motions for most of them.",
+        "Even that enormous catalogue covers only a small percentage of the galaxy's stars. Gaia's strength is accuracy, not completeness: its precise distances and motions help astronomers map the galaxy's structure, which in turn improves the estimate of the whole."
+      ], sourceUrls: ["https://www.cosmos.esa.int/web/gaia/dr3"]
+    }
+  ],
+  "how-many-stars-can-you-see-at-night": [
+    {
+      id: "short-answer", heading: "The short answer: a few thousand at best",
+      paragraphs: [
+        "Under a truly dark sky, a person with good eyesight can see a few thousand stars at one time. In a bright city, the number can fall to a few dozen. Light pollution, not eyesight, is usually the biggest difference.",
+        "These are estimates, because the faintest star you can see depends on your eyes, the air, and how dark the sky is around you."
+      ], sourceUrls: ["https://cdsarc.cds.unistra.fr/viz-bin/cat/V/50", "https://noirlab.edu/public/news/noirlab2302/"]
+    },
+    {
+      id: "whole-sky", heading: "Where the few-thousand figure comes from",
+      paragraphs: [
+        "The Yale Bright Star Catalogue lists stars brighter than magnitude 6.5, roughly the traditional limit for unaided eyes. It contains 9,110 objects, of which 9,096 are stars, across the entire sky.",
+        "You never see the entire sky at once. Half of it is below the horizon, and stars low in the sky are dimmed by the thicker layer of air their light crosses. Many catalogue stars are also near the visibility limit, so they disappear with only a little haze or skyglow. That is how a whole-sky count of about 9,000 becomes a few thousand on the best nights."
+      ], sourceUrls: ["https://cdsarc.cds.unistra.fr/viz-bin/cat/V/50"]
+    },
+    {
+      id: "light-pollution", heading: "Light pollution is erasing stars quickly",
+      paragraphs: [
+        "A 2023 study led by Christopher Kyba used more than 50,000 naked-eye reports from the Globe at Night citizen-science project. The loss of visible stars implied that sky brightness rose about 9.6% per year from 2011 to 2022, much faster than satellites detect.",
+        "NOIRLab quotes Kyba's illustration: at that rate, a child born where 250 stars are visible could see only about 100 by their 18th birthday."
+      ], sourceUrls: ["https://noirlab.edu/public/news/noirlab2302/"]
+    },
+    {
+      id: "see-more", heading: "How to see more stars tonight",
+      paragraphs: ["You cannot change the sky's brightness overnight, but these habits make a real difference."],
+      list: { items: [
+        "Give your eyes at least 20 minutes in darkness and avoid looking at a bright phone screen.",
+        "Block nearby lights with a building or wall, and face away from the brightest town glow.",
+        "Observe when the Moon is below the horizon or a thin crescent.",
+        "Look high overhead, where the starlight crosses less air.",
+        "Count stars inside one constellation, as Globe at Night volunteers do, to compare nights fairly."
+      ] },
+      sourceUrls: ["https://noirlab.edu/public/news/noirlab2302/"]
+    }
+  ],
+  "closest-star-to-earth": [
+    {
+      id: "short-answer", heading: "The short answer: the Sun, then Proxima Centauri",
+      paragraphs: [
+        "The closest star to Earth is the Sun, about 150 million kilometres away. The closest star beyond the Sun is Proxima Centauri, a small red dwarf about 4.25 light-years away, according to NASA's Imagine the Universe.",
+        "One light-year is about 9.46 trillion kilometres, so Proxima is roughly 40 trillion kilometres away. Its light left the star more than four years before it reaches a telescope today."
+      ], sourceUrls: ["https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html"]
+    },
+    {
+      id: "alpha-centauri", heading: "Proxima belongs to the Alpha Centauri system",
+      paragraphs: [
+        "Proxima is part of a triple system. Its two companions, Alpha Centauri A and B, orbit each other about 4.35 light-years away. Together, A and B shine as one of the brightest points in the night sky, while Proxima is too faint to see with the unaided eye.",
+        "The system lies in the southern constellation Centaurus. It is a familiar sight from the Southern Hemisphere and the tropics but never rises for observers at mid-northern latitudes."
+      ], sourceUrls: ["https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html", "https://www.eso.org/public/news/eso1629/"],
+      table: { caption: "The nearest stars to the Sun", columns: ["Star", "Distance", "Visible without a telescope?"], rows: [
+        ["Proxima Centauri", "About 4.25 light-years", "No"],
+        ["Alpha Centauri A and B", "About 4.35 light-years", "Yes, from southern skies"]
+      ] }
+    },
+    {
+      id: "planet", heading: "The nearest star has a planet",
+      paragraphs: [
+        "In 2016 the European Southern Observatory announced Proxima b, a planet roughly Earth's mass orbiting within the star's habitable zone. It was found through tiny, regular shifts in the star's light caused by the planet's pull, not by taking a picture of the planet.",
+        "Habitable zone means liquid water could be possible on a suitable surface. It does not confirm water, an atmosphere, or life, and red dwarf flares make conditions there uncertain."
+      ], sourceUrls: ["https://www.eso.org/public/news/eso1629/", "https://science.nasa.gov/exoplanet-catalog/proxima-centauri-b/"]
+    },
+    {
+      id: "how-long-to-get-there", heading: "How long would it take to get there?",
+      paragraphs: [
+        "Voyager 1 travels at about 17.3 kilometres per second, one of the fastest speeds of any spacecraft leaving the solar system. At that speed it would need more than 73,000 years to cover the distance to Proxima Centauri.",
+        "The title of nearest star is temporary on long timescales. NASA notes that Barnard's Star is approaching, and around the year 11,700 it should come within about 3.8 light-years, briefly becoming our closest stellar neighbour."
+      ], sourceUrls: ["https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html"]
+    }
+  ],
+  "how-long-is-a-day-on-each-planet": [
+    {
+      id: "short-answer", heading: "The short answer: from about 10 hours to 176 Earth days",
+      paragraphs: [
+        "A day on Jupiter lasts under 10 hours, while a day on Mercury, from one sunrise to the next, lasts about 176 Earth days. Mars is the closest match to Earth, with a solar day of about 24 hours and 40 minutes.",
+        "The table uses NASA's planetary fact sheet, rounded, plus newer measurements for Saturn and Uranus."
+      ], sourceUrls: ["https://nssdc.gsfc.nasa.gov/planetary/factsheet/"],
+      table: { caption: "Rotation period and solar day for each planet", columns: ["Planet", "One rotation", "Sunrise to sunrise"], rows: [
+        ["Mercury", "58.6 Earth days", "About 176 Earth days"],
+        ["Venus", "243 Earth days, backwards", "About 117 Earth days"],
+        ["Earth", "23.9 hours", "24 hours"],
+        ["Mars", "24.6 hours", "24.7 hours"],
+        ["Jupiter", "9.9 hours", "9.9 hours"],
+        ["Saturn", "10 hours 34 minutes", "10 hours 34 minutes"],
+        ["Uranus", "17.2 hours, backwards", "17.2 hours"],
+        ["Neptune", "16.1 hours", "16.1 hours"]
+      ] }
+    },
+    {
+      id: "two-kinds-of-day", heading: "Rotation period versus solar day",
+      paragraphs: [
+        "A rotation period, or sidereal day, is how long a planet takes to spin once relative to the distant stars. A solar day is the time from noon to noon, which is what a person standing on the surface would experience.",
+        "The two differ because the planet moves along its orbit while it spins, so it has to turn a little extra to bring the Sun back to the same place. On Earth the difference is about four minutes. On fast-spinning giant planets it is tiny."
+      ], sourceUrls: ["https://nssdc.gsfc.nasa.gov/planetary/factsheet/"]
+    },
+    {
+      id: "mercury-venus", heading: "Mercury and Venus have the strangest days",
+      paragraphs: [
+        "Mercury spins slowly while orbiting the Sun in 88 days. The combination makes one sunrise-to-sunrise day last about two Mercury years.",
+        "Venus rotates backwards, once every 243 Earth days, which is longer than its 225-day year. Because its spin runs opposite to its orbit, its solar day is shorter than its rotation, at about 117 Earth days."
+      ], sourceUrls: ["https://nssdc.gsfc.nasa.gov/planetary/factsheet/"]
+    },
+    {
+      id: "giant-planets", heading: "Timing a planet with no surface",
+      paragraphs: [
+        "Gas and ice giants have no fixed landmarks, so their days are measured indirectly. For Saturn, researchers used waves in its rings, set off by vibrations inside the planet and recorded by Cassini, to find a day of 10 hours, 33 minutes, and 38 seconds.",
+        "For Uranus, a team tracked its auroras in Hubble images taken from 2011 to 2022. They measured a rotation of 17 hours, 14 minutes, and 52 seconds, 28 seconds longer than the Voyager 2 estimate from 1986."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/planets/saturn/scientists-finally-know-what-time-it-is-on-saturn/", "https://science.nasa.gov/missions/hubble/hubble-helps-determine-uranus-rotation-rate-with-unprecedented-precision/"]
+    }
+  ],
+  "december-solstice-2026": [
+    {
+      id: "date-and-time", heading: "When is the December solstice in 2026?",
+      paragraphs: [
+        "The December solstice occurs on 21 December 2026 at 20:50 UTC. In India that is 02:20 IST on 22 December; in New York it is 15:50 EST on 21 December; in Sydney it is 07:50 AEDT on 22 December. Royal Museums Greenwich lists Monday 21 December as the winter solstice for the UK.",
+        "The solstice is a single instant, not a whole day. It is the moment when the Sun reaches its farthest point south in the sky, directly above the Tropic of Capricorn. Astroboat calculated the time with the same astronomy library used across the site."
+      ], sourceUrls: ["https://www.rmg.co.uk/wintersolstice"]
+    },
+    {
+      id: "why-it-happens", heading: "Why the solstice happens",
+      paragraphs: [
+        "Earth's axis is tilted about 23.4 degrees relative to its orbit. In December the Southern Hemisphere is tilted toward the Sun and the Northern Hemisphere away from it. Northern locations get a low noon Sun and short days, while southern locations get their longest days of the year.",
+        "Seasons come from that tilt, not from Earth's distance to the Sun. Earth is actually closest to the Sun in early January, during northern winter."
+      ], sourceUrls: ["https://spaceplace.nasa.gov/seasons/en/"]
+    },
+    {
+      id: "daylight", heading: "How much daylight to expect on 21 December",
+      paragraphs: ["Astroboat computed sunrise and sunset for four cities. Dates for the earliest or latest times are approximate, because sunrise and sunset change by only seconds per day near those extremes."],
+      table: { caption: "Daylight and sunrise or sunset extremes, December 2026 solstice season", columns: ["City", "Daylight on 21 December", "Earliest sunset or sunrise", "Latest sunrise or sunset"], rows: [
+        ["New Delhi", "10 hours 19 minutes", "Sunset around 1 December", "Sunrise around 11 January"],
+        ["London", "7 hours 50 minutes", "Sunset around 12 December", "Sunrise around 30 December"],
+        ["New York", "9 hours 15 minutes", "Sunset around 7 December", "Sunrise around 4 January"],
+        ["Sydney", "14 hours 25 minutes", "Sunrise around 6 December", "Sunset around 7 January"]
+      ] },
+      sourceUrls: ["https://www.timeanddate.com/astronomy/earliest-sunset.html"]
+    },
+    {
+      id: "earliest-sunset", heading: "Why the earliest sunset is not on the solstice",
+      paragraphs: [
+        "The solstice has the fewest hours of daylight, but the earliest sunset comes days or weeks before it and the latest sunrise comes after. Solar noon, when the Sun is highest, drifts later by about half a minute per day in December, because Earth moves fastest in its elliptical orbit near early January and its tilt also shifts the Sun's apparent motion.",
+        "That drift slides the whole short day later on the clock. Closer to the equator, day length changes more slowly near the solstice, so the drift wins sooner. That is why New Delhi's earliest sunset comes about 11 days before London's."
+      ], sourceUrls: ["https://www.timeanddate.com/astronomy/earliest-sunset.html"]
     }
   ],
 };

@@ -44,7 +44,7 @@ export default async function MoonPage() {
       </ol> : <EmptyState title="Lunar milestones unavailable" description="USNO's phase calendar could not be loaded. No estimated or sample dates are substituted." />}
     </section>
     <aside className={styles.context}>
-      <p>Rise and set times apply only to the location and USNO date above, not the simulation timeline. A missing time means the source returned no event for that civil day. Read about <Link href="/guides/why-moon-visible-during-day">the daytime Moon</Link> or <Link href="/guides/what-is-a-blue-moon">the meaning of a blue Moon</Link>.</p>
+      <p>Rise and set times apply only to the location and USNO date above, not the simulation timeline. A missing time means the source returned no event for that civil day. Read about <Link href="/guides/why-moon-visible-during-day">the daytime Moon</Link>, <Link href="/guides/what-is-a-blue-moon">the meaning of a blue Moon</Link>, or <Link href="/guides/how-far-away-is-the-moon">how far away the Moon is</Link>.</p>
       <p>Surface imagery and relief: <a href="https://svs.gsfc.nasa.gov/4720/">NASA&apos;s Scientific Visualization Studio</a>, LRO / LROC / LOLA. Simulations: <a href="https://github.com/cosinekitty/astronomy">Astronomy Engine</a>.</p>
     </aside>
   </PageShell>;

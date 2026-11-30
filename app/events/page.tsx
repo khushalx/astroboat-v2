@@ -33,6 +33,7 @@ export default async function EventsPage() {
       <aside className="page-note"><p>Launch plans and event times can change. Check each event&apos;s original source before making viewing plans; dates are shown in UTC where available. <Link href="/data-sources" className="text-astro-blue underline">Review the event sources</Link>.</p>
       <p className="mt-2">
         Viewing guides: <Link href="/guides/how-to-watch-a-meteor-shower" className="text-astro-blue underline">meteor showers</Link>
+        {", "}<Link href="/guides/december-solstice-2026" className="text-astro-blue underline">the December 2026 solstice</Link>
         {" and "}<Link href="/guides/august-2027-solar-eclipse" className="text-astro-blue underline">the August 2027 solar eclipse</Link>.
       </p></aside>
     </PageShell>

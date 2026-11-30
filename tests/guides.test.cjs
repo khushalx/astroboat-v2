@@ -155,6 +155,88 @@ const fiveQuestionSlugs = new Set([
   'why-do-astronauts-grow-taller-in-space'
 ]);
 
+const searchLedSlugs = new Set([
+  'december-solstice-2026',
+  'how-old-is-the-universe',
+  'how-big-is-the-observable-universe',
+  'how-hot-is-the-sun',
+  'how-long-does-it-take-to-get-to-mars',
+  'how-far-away-is-the-moon',
+  'how-many-stars-in-the-milky-way',
+  'how-many-stars-can-you-see-at-night',
+  'closest-star-to-earth',
+  'how-long-is-a-day-on-each-planet'
+]);
+
+const november26Slugs = new Set([
+  'why-no-stars-in-space-photos',
+  'does-the-moon-have-moonquakes',
+  'why-is-the-moon-rusting',
+  'why-does-mercury-have-a-tail',
+  'why-does-saturn-have-a-hexagon',
+  'why-does-jupiter-have-stripes',
+  'does-it-rain-diamonds-on-neptune',
+  'how-did-mars-lose-its-atmosphere',
+  'can-a-planet-orbit-two-stars',
+  'what-is-a-brown-dwarf',
+  'what-is-a-white-hole',
+  'can-light-orbit-a-black-hole',
+  'what-happens-when-black-holes-collide',
+  'what-is-the-oort-cloud',
+  'why-do-galaxies-have-spiral-arms',
+  'what-is-a-white-dwarf',
+  'how-can-ice-volcanoes-exist',
+  'does-it-rain-on-titan',
+  'what-is-a-magnetar',
+  'why-do-planets-move-backwards'
+]);
+
+const november27Slugs = new Set([
+  'why-is-moon-dust-dangerous',
+  'how-hot-and-cold-is-the-moon',
+  'how-long-do-footprints-last-on-the-moon',
+  'can-you-see-great-wall-from-space',
+  'how-do-astronauts-sleep',
+  'how-do-astronauts-drink-water',
+  'how-do-rockets-work-in-space',
+  'why-do-rockets-curve-after-launch',
+  'what-is-space-junk',
+  'how-do-spacecraft-get-power-far-from-sun',
+  'why-do-we-have-leap-years',
+  'why-are-sunspots-dark',
+  'what-is-the-solar-wind',
+  'why-is-olympus-mons-so-big',
+  'can-meteorites-come-from-mars',
+  'why-do-some-asteroids-have-moons',
+  'what-is-antimatter',
+  'where-does-gold-come-from-in-space',
+  'what-is-gravitational-lensing',
+  'how-do-we-know-what-is-inside-the-sun'
+]);
+
+const november30Slugs = new Set([
+  'can-fire-burn-in-space',
+  'can-astronauts-cry-in-space',
+  'why-are-spacesuits-white',
+  'how-do-space-toilets-work',
+  'why-do-spacecraft-have-gold-foil',
+  'why-do-spacecraft-need-heat-shields',
+  'why-do-launch-pads-use-so-much-water',
+  'why-is-earths-sky-blue',
+  'why-does-the-moon-look-upside-down',
+  'why-does-the-sun-make-a-figure-eight',
+  'what-causes-a-ring-around-the-sun-or-moon',
+  'why-does-the-sun-look-flattened-at-sunset',
+  'how-can-we-see-the-milky-way-from-inside',
+  'do-all-stars-have-planets',
+  'how-do-stars-get-their-names',
+  'what-is-a-light-echo',
+  'why-does-io-have-so-many-volcanoes',
+  'what-is-the-kuiper-belt',
+  'can-a-comet-look-like-an-asteroid',
+  'what-is-a-contact-binary'
+]);
+
 function readingText(guide) {
   return guide.sections.flatMap((section) => [section.heading, ...section.paragraphs,
     ...(section.list?.items ?? []),
@@ -162,16 +244,19 @@ function readingText(guide) {
   ]).join(' ');
 }
 
-test('five new question-led guides join the existing 129 without dropping or duplicating a guide', () => {
-  assert.equal(astronomyGuides.length, 133);
-  assert.equal(publishedGuides.length, 134);
+test('twenty curiosity guides join the existing 184 without dropping or duplicating a guide', () => {
+  assert.equal(november30Slugs.size, 20);
+  assert.equal(november27Slugs.size, 20);
+  assert.equal(november26Slugs.size, 20);
+  assert.equal(astronomyGuides.length, 203);
+  assert.equal(publishedGuides.length, 204);
   assert.equal(Object.keys(guideSections).sort().join(','), astronomyGuides.map((guide) => guide.slug).sort().join(','));
   assert.equal(new Set(publishedGuides.map((guide) => guide.slug)).size, publishedGuides.length);
   assert.equal(getPublishedGuide('what-is-a-near-earth-object').publishedAt, '2026-09-30');
   assert.equal(getPublishedGuide('not-a-published-guide'), undefined);
   assert.equal(new Set(publishedGuides.map((guide) => guide.title.toLowerCase())).size, publishedGuides.length);
   let offset = 0;
-  for (const cohort of [fiveQuestionSlugs, november22Slugs, curiositySlugs, latestSlugs, novemberSlugs]) {
+  for (const cohort of [november30Slugs, november27Slugs, november26Slugs, searchLedSlugs, fiveQuestionSlugs, november22Slugs, curiositySlugs, latestSlugs, novemberSlugs]) {
     assert.equal(publishedGuides.slice(offset, offset + cohort.size).map((guide) => guide.slug).sort().join(','), [...cohort].sort().join(','));
     offset += cohort.size;
   }
@@ -196,13 +281,17 @@ test('every published guide has exactly one searchable entry', () => {
 for (const guide of astronomyGuides) {
   test(`${guide.slug}: navigable sections, valid citations, and complete reading time`, () => {
     assert.equal(guide.status, 'published');
-    const isNew = november22Slugs.has(guide.slug) || fiveQuestionSlugs.has(guide.slug);
+    const isNovember30 = november30Slugs.has(guide.slug);
+    const isNovember27 = november27Slugs.has(guide.slug);
+    const isNovember26 = november26Slugs.has(guide.slug);
+    const isSearchLed = searchLedSlugs.has(guide.slug);
+    const isNew = isNovember30 || isNovember27 || isNovember26 || isSearchLed || november22Slugs.has(guide.slug) || fiveQuestionSlugs.has(guide.slug);
     const isCuriosity = curiositySlugs.has(guide.slug);
     const isLatest = latestSlugs.has(guide.slug);
     const isNovember = novemberSlugs.has(guide.slug);
     const isOctober = octoberSlugs.has(guide.slug);
     const isShort = shortSlugs.has(guide.slug);
-    assert.equal(guide.publishedAt, isNew ? '2026-11-22' : isCuriosity ? '2026-11-20' : isLatest ? '2026-11-17' : isNovember ? '2026-11-09' : isOctober ? '2026-10-27' : isShort ? '2026-10-24' : '2026-10-21');
+    assert.equal(guide.publishedAt, isNovember30 ? '2026-11-30' : isNovember27 ? '2026-11-27' : isNovember26 ? '2026-11-26' : isSearchLed ? '2026-11-25' : isNew ? '2026-11-22' : isCuriosity ? '2026-11-20' : isLatest ? '2026-11-17' : isNovember ? '2026-11-09' : isOctober ? '2026-10-27' : isShort ? '2026-10-24' : '2026-10-21');
     assert.equal(guide.updatedAt, isNew || isCuriosity || isLatest || isNovember || isOctober || isShort ? undefined : '2026-10-22');
     assert.ok(guide.aiAssisted);
     assert.ok(guide.sections.length >= 4);
@@ -256,6 +345,18 @@ for (const guide of astronomyGuides) {
     for (const item of guide.relatedPaths) {
       if (item.href.startsWith('/guides/')) assert.ok(getPublishedGuide(item.href.slice('/guides/'.length)), `Missing related guide ${item.href}`);
     }
+    if (isNovember30 || isNovember27 || isNovember26) {
+      const cohort = isNovember30 ? november30Slugs : isNovember27 ? november27Slugs : november26Slugs;
+      assert.ok(publishedGuides.some((other) => !cohort.has(other.slug) &&
+        other.relatedPaths.some((link) => link.href === `/guides/${guide.slug}`)), 'Link each new guide from an established relevant guide');
+      assert.equal(guide.sections.length, 4, 'Keep question-led guides focused');
+    }
+    if (isSearchLed || isNovember26 || isNovember27 || isNovember30) {
+      // Search-led guides answer the query in the title and the first section, within a readable result title.
+      assert.ok(`${guide.title} | Astroboat`.length <= 65, `Keep the search title readable: ${guide.title}`);
+      assert.ok(guide.sections[0].paragraphs[0].split(/\s+/).length <= 70, 'Lead with a short direct answer');
+      assert.ok(guide.relatedPaths.length >= (isSearchLed ? 4 : 3));
+    }
     assert.doesNotMatch(readingText(guide), /\b(?:TODO|coming soon|lorem ipsum)\b/i);
   });
 }
@@ -290,7 +391,7 @@ test('published HTML, citations, tables, RSS, and sitemap', { skip: !baseUrl }, 
     assert.equal(article?.dateModified, guide.updatedAt);
     assert.equal(article?.mainEntityOfPage, canonicalBase + route);
     assert.ok(html.includes(`rel="canonical" href="${canonicalBase + route}"`));
-    if (fiveQuestionSlugs.has(guide.slug) || november22Slugs.has(guide.slug) || curiositySlugs.has(guide.slug)) {
+    if (november30Slugs.has(guide.slug) || november27Slugs.has(guide.slug) || november26Slugs.has(guide.slug) || searchLedSlugs.has(guide.slug) || fiveQuestionSlugs.has(guide.slug) || november22Slugs.has(guide.slug) || curiositySlugs.has(guide.slug)) {
       assert.ok(html.includes(`<title>${escapeHtml(guide.title)} | Astroboat</title>`), `Missing descriptive title: ${route}`);
       assert.ok(html.includes(`<meta name="description" content="${escapeHtml(guide.description)}"`));
       assert.ok(html.includes('<meta property="og:type" content="article"'));
@@ -338,8 +439,8 @@ test('published HTML, citations, tables, RSS, and sitemap', { skip: !baseUrl }, 
 
 test('Events and Moon pages link to relevant observing guides', { skip: !baseUrl }, async () => {
   const paths = [
-    ['/events', ['how-to-watch-a-meteor-shower', 'august-2027-solar-eclipse']],
-    ['/moon', ['why-moon-visible-during-day', 'what-is-a-blue-moon']]
+    ['/events', ['how-to-watch-a-meteor-shower', 'december-solstice-2026', 'august-2027-solar-eclipse']],
+    ['/moon', ['why-moon-visible-during-day', 'what-is-a-blue-moon', 'how-far-away-is-the-moon']]
   ];
   for (const [path, slugs] of paths) {
     const response = await fetch(new URL(path, baseUrl));
