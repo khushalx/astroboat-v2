@@ -23,8 +23,8 @@ export default function PrivacyPage() {
         <section className="p-5 sm:p-6">
           <h2 className="font-display text-xl font-normal text-astro-text">Information Astroboat May Use</h2>
           <p className="mt-2">
-            Astroboat can use Google Analytics 4 when configured by the site owner to understand page visits and
-            general use. Its script is not loaded when the analytics ID is unset. Event tracking does not send search
+            Astroboat uses Google Analytics 4 to understand page visits and general use. The site owner can disable
+            its script by setting an empty analytics ID. Event tracking does not send search
             queries or assistant messages. Google may process technical information under its own policies.
           </p>
         </section>

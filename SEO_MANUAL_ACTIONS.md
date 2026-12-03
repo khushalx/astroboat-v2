@@ -18,7 +18,7 @@ Add the same domain, verify via its DNS method or use its meta-tag token in `BIN
 
 ## Analytics, editorial, and promotion
 
-- GA4 is optional. Create a web data stream and put its `G-...` Measurement ID in `NEXT_PUBLIC_GA_ID` on Vercel, then redeploy. With no ID, no GA script loads. Check privacy obligations and consent requirements for the locations you serve before enabling it. Do not put API keys in public variables.
+- The site-wide Google tag defaults to `G-TW7TT5F1PL`, using the Google-only installation snippet. Configure destinations and measurement settings in Google's tag interface. Set `NEXT_PUBLIC_GA_ID` on Vercel to override the ID, or set it to an empty string to disable the script, then redeploy. Do not install a second copy through another integration. After deployment, use Google's **Test installation** or Tag Assistant to verify the production site. Review privacy and consent requirements for the locations you serve. Do not put API keys in public variables.
 - Regularly review live-source health and fallback notices. Fix broken image credits or report links. Update guide dates only when text changes.
 - Publish a few genuinely useful source-linked guides using `lib/guides.ts`. Set `status: "published"` only after review; draft records are omitted from routes, feed, and sitemap. Link guides contextually from relevant tools.
 - Seek relevant, honest links from astronomy communities or collaborators; do not buy links or syndicate copied publisher articles.
@@ -29,6 +29,6 @@ Add the same domain, verify via its DNS method or use its meta-tag token in `BIN
 | --- | --- | --- |
 | `GOOGLE_SITE_VERIFICATION` | Optional | Google URL-prefix HTML-tag `content` token, if using meta verification |
 | `BING_SITE_VERIFICATION` | Optional | Bing Webmaster meta-tag token |
-| `NEXT_PUBLIC_GA_ID` | Optional | GA4 web Measurement ID beginning with `G-` |
+| `NEXT_PUBLIC_GA_ID` | Optional | Override the default `G-TW7TT5F1PL` tag with another `G-` ID; an empty string disables it |
 
 `GROQ_API_KEY` and `NASA_API_KEY` are existing product settings, unrelated to search verification. Keep them server-side. `NEXT_PUBLIC_SITE_URL` is no longer used for canonical URLs.

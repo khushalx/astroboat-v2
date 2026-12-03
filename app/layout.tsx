@@ -141,7 +141,7 @@ export default function RootLayout({
         </div>
         <GlobalSearch />
         <Analytics />
-        {process.env.NEXT_PUBLIC_GA_ID ? <GoogleAnalytics id={process.env.NEXT_PUBLIC_GA_ID} /> : null}
+        <GoogleAnalytics />
       </body>
     </html>
   );

@@ -274,10 +274,12 @@ GROQ_MODEL=openai/gpt-oss-120b
 # Optional: enables NASA NeoWs as the asteroid fallback
 NASA_API_KEY=your_nasa_api_key
 
-# Optional SEO verification and analytics; canonical is fixed to https://www.astroboat.in
+# Optional SEO verification; canonical is fixed to https://www.astroboat.in
 GOOGLE_SITE_VERIFICATION=
 BING_SITE_VERIFICATION=
-NEXT_PUBLIC_GA_ID=
+
+# Optional Google tag override (default: G-TW7TT5F1PL). An empty value disables it.
+# NEXT_PUBLIC_GA_ID=G-TW7TT5F1PL
 
 # Recommended in production: durable brief/gallery history (set by Vercel's Upstash for Redis integration)
 KV_REST_API_URL=
