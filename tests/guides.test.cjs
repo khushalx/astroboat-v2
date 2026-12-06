@@ -237,6 +237,29 @@ const november30Slugs = new Set([
   'what-is-a-contact-binary'
 ]);
 
+const december4Slugs = new Set([
+  'how-do-astronauts-get-oxygen',
+  'why-do-astronauts-exercise-in-space',
+  'what-if-an-astronaut-floats-away',
+  'how-do-spacecraft-steer-in-space',
+  'can-a-helicopter-fly-on-the-moon',
+  'why-do-satellites-flash-in-the-sky',
+  'why-do-stars-rise-earlier-each-night',
+  'why-is-venus-so-bright',
+  'why-is-neptune-blue',
+  'why-is-the-moons-far-side-different',
+  'is-there-water-on-the-moon',
+  'where-does-the-solar-system-end',
+  'why-does-the-night-sky-glow',
+  'why-are-galaxies-different-colors',
+  'how-do-astronomers-weigh-stars',
+  'why-do-stars-become-red-giants',
+  'what-is-a-cosmic-void',
+  'can-a-star-disappear-without-exploding',
+  'what-is-a-dark-nebula',
+  'how-do-we-study-exoplanet-atmospheres'
+]);
+
 function readingText(guide) {
   return guide.sections.flatMap((section) => [section.heading, ...section.paragraphs,
     ...(section.list?.items ?? []),
@@ -244,19 +267,20 @@ function readingText(guide) {
   ]).join(' ');
 }
 
-test('twenty curiosity guides join the existing 184 without dropping or duplicating a guide', () => {
+test('twenty December guides join the existing 204 without dropping or duplicating a guide', () => {
+  assert.equal(december4Slugs.size, 20);
   assert.equal(november30Slugs.size, 20);
   assert.equal(november27Slugs.size, 20);
   assert.equal(november26Slugs.size, 20);
-  assert.equal(astronomyGuides.length, 203);
-  assert.equal(publishedGuides.length, 204);
+  assert.equal(astronomyGuides.length, 223);
+  assert.equal(publishedGuides.length, 224);
   assert.equal(Object.keys(guideSections).sort().join(','), astronomyGuides.map((guide) => guide.slug).sort().join(','));
   assert.equal(new Set(publishedGuides.map((guide) => guide.slug)).size, publishedGuides.length);
   assert.equal(getPublishedGuide('what-is-a-near-earth-object').publishedAt, '2026-09-30');
   assert.equal(getPublishedGuide('not-a-published-guide'), undefined);
   assert.equal(new Set(publishedGuides.map((guide) => guide.title.toLowerCase())).size, publishedGuides.length);
   let offset = 0;
-  for (const cohort of [november30Slugs, november27Slugs, november26Slugs, searchLedSlugs, fiveQuestionSlugs, november22Slugs, curiositySlugs, latestSlugs, novemberSlugs]) {
+  for (const cohort of [december4Slugs, november30Slugs, november27Slugs, november26Slugs, searchLedSlugs, fiveQuestionSlugs, november22Slugs, curiositySlugs, latestSlugs, novemberSlugs]) {
     assert.equal(publishedGuides.slice(offset, offset + cohort.size).map((guide) => guide.slug).sort().join(','), [...cohort].sort().join(','));
     offset += cohort.size;
   }
@@ -281,17 +305,18 @@ test('every published guide has exactly one searchable entry', () => {
 for (const guide of astronomyGuides) {
   test(`${guide.slug}: navigable sections, valid citations, and complete reading time`, () => {
     assert.equal(guide.status, 'published');
+    const isDecember4 = december4Slugs.has(guide.slug);
     const isNovember30 = november30Slugs.has(guide.slug);
     const isNovember27 = november27Slugs.has(guide.slug);
     const isNovember26 = november26Slugs.has(guide.slug);
     const isSearchLed = searchLedSlugs.has(guide.slug);
-    const isNew = isNovember30 || isNovember27 || isNovember26 || isSearchLed || november22Slugs.has(guide.slug) || fiveQuestionSlugs.has(guide.slug);
+    const isNew = isDecember4 || isNovember30 || isNovember27 || isNovember26 || isSearchLed || november22Slugs.has(guide.slug) || fiveQuestionSlugs.has(guide.slug);
     const isCuriosity = curiositySlugs.has(guide.slug);
     const isLatest = latestSlugs.has(guide.slug);
     const isNovember = novemberSlugs.has(guide.slug);
     const isOctober = octoberSlugs.has(guide.slug);
     const isShort = shortSlugs.has(guide.slug);
-    assert.equal(guide.publishedAt, isNovember30 ? '2026-11-30' : isNovember27 ? '2026-11-27' : isNovember26 ? '2026-11-26' : isSearchLed ? '2026-11-25' : isNew ? '2026-11-22' : isCuriosity ? '2026-11-20' : isLatest ? '2026-11-17' : isNovember ? '2026-11-09' : isOctober ? '2026-10-27' : isShort ? '2026-10-24' : '2026-10-21');
+    assert.equal(guide.publishedAt, isDecember4 ? '2026-12-04' : isNovember30 ? '2026-11-30' : isNovember27 ? '2026-11-27' : isNovember26 ? '2026-11-26' : isSearchLed ? '2026-11-25' : isNew ? '2026-11-22' : isCuriosity ? '2026-11-20' : isLatest ? '2026-11-17' : isNovember ? '2026-11-09' : isOctober ? '2026-10-27' : isShort ? '2026-10-24' : '2026-10-21');
     assert.equal(guide.updatedAt, isNew || isCuriosity || isLatest || isNovember || isOctober || isShort ? undefined : '2026-10-22');
     assert.ok(guide.aiAssisted);
     assert.ok(guide.sections.length >= 4);
@@ -345,13 +370,13 @@ for (const guide of astronomyGuides) {
     for (const item of guide.relatedPaths) {
       if (item.href.startsWith('/guides/')) assert.ok(getPublishedGuide(item.href.slice('/guides/'.length)), `Missing related guide ${item.href}`);
     }
-    if (isNovember30 || isNovember27 || isNovember26) {
-      const cohort = isNovember30 ? november30Slugs : isNovember27 ? november27Slugs : november26Slugs;
+    if (isDecember4 || isNovember30 || isNovember27 || isNovember26) {
+      const cohort = isDecember4 ? december4Slugs : isNovember30 ? november30Slugs : isNovember27 ? november27Slugs : november26Slugs;
       assert.ok(publishedGuides.some((other) => !cohort.has(other.slug) &&
         other.relatedPaths.some((link) => link.href === `/guides/${guide.slug}`)), 'Link each new guide from an established relevant guide');
       assert.equal(guide.sections.length, 4, 'Keep question-led guides focused');
     }
-    if (isSearchLed || isNovember26 || isNovember27 || isNovember30) {
+    if (isDecember4 || isSearchLed || isNovember26 || isNovember27 || isNovember30) {
       // Search-led guides answer the query in the title and the first section, within a readable result title.
       assert.ok(`${guide.title} | Astroboat`.length <= 65, `Keep the search title readable: ${guide.title}`);
       assert.ok(guide.sections[0].paragraphs[0].split(/\s+/).length <= 70, 'Lead with a short direct answer');
@@ -391,7 +416,7 @@ test('published HTML, citations, tables, RSS, and sitemap', { skip: !baseUrl }, 
     assert.equal(article?.dateModified, guide.updatedAt);
     assert.equal(article?.mainEntityOfPage, canonicalBase + route);
     assert.ok(html.includes(`rel="canonical" href="${canonicalBase + route}"`));
-    if (november30Slugs.has(guide.slug) || november27Slugs.has(guide.slug) || november26Slugs.has(guide.slug) || searchLedSlugs.has(guide.slug) || fiveQuestionSlugs.has(guide.slug) || november22Slugs.has(guide.slug) || curiositySlugs.has(guide.slug)) {
+    if (december4Slugs.has(guide.slug) || november30Slugs.has(guide.slug) || november27Slugs.has(guide.slug) || november26Slugs.has(guide.slug) || searchLedSlugs.has(guide.slug) || fiveQuestionSlugs.has(guide.slug) || november22Slugs.has(guide.slug) || curiositySlugs.has(guide.slug)) {
       assert.ok(html.includes(`<title>${escapeHtml(guide.title)} | Astroboat</title>`), `Missing descriptive title: ${route}`);
       assert.ok(html.includes(`<meta name="description" content="${escapeHtml(guide.description)}"`));
       assert.ok(html.includes('<meta property="og:type" content="article"'));

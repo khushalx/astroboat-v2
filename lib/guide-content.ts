@@ -2,6 +2,606 @@ import type { Guide } from "@/lib/guides";
 
 // Editorial copy lives separately from routing, tags, and publication metadata.
 export const guideSections: Record<string, Guide["sections"]> = {
+  "why-do-stars-become-red-giants": [
+    {
+      id: "short-answer", heading: "A contracting core can drive an expanding outer envelope",
+      paragraphs: [
+        "A star like the Sun becomes a red giant after hydrogen fusion in its core can no longer continue as before. The core contracts while hydrogen fusion proceeds in a surrounding shell, and the outer layers expand. The enlarged surface becomes cooler even as the star's interior undergoes intense heating and further evolution.",
+        "The word red refers to the relatively cool outer surface, not a uniformly cool interior. A giant star can also emit more total light despite that lower surface temperature because its radiating area is much larger. Size, temperature, and luminosity need to be considered together."
+      ], sourceUrls: ["https://science.nasa.gov/exoplanets/stars/","https://esahubble.org/wordbank/red-giant/"]
+    },
+    {
+      id: "fuel-location", heading: "Using up core hydrogen does not mean all hydrogen is gone",
+      paragraphs: [
+        "During the main sequence, hydrogen fusion in the central region supplies energy that helps support the star. Over time, helium accumulates there. Once the core's available hydrogen is depleted, the star does not simply extinguish like a lamp: its internal structure changes and another region can sustain fusion.",
+        "Hydrogen remains outside the helium-rich core. A surrounding shell can become hot enough for it to fuse, while the core contracts and heats further. The changing balance between gravity, energy production, and energy transport produces a greatly expanded envelope rather than a single uniform contraction."
+      ], sourceUrls: ["https://science.nasa.gov/exoplanets/stars/"]
+    },
+    {
+      id: "later-stages", heading: "Helium fusion introduces another part of the life cycle",
+      paragraphs: [
+        "When conditions become hot and dense enough, helium fusion can begin, creating heavier nuclei such as carbon. A star's path through giant stages therefore involves changes in both its fuel and the location of fusion. The details depend on mass and on its earlier evolution.",
+        "Not every red-looking star is a red giant, and massive stars follow a different path from Sun-like stars. The term red supergiant describes a different high-luminosity evolutionary case. Surface color alone cannot tell you a star's mass, interior fuel, or exact position in its life cycle."
+      ], sourceUrls: ["https://esahubble.org/wordbank/red-giant/","https://imagine.gsfc.nasa.gov/educators/lessons/xray_spectra/background-lifecycles.html"]
+    },
+    {
+      id: "ending", heading: "A Sun-like giant does not become a black hole",
+      paragraphs: [
+        "Later in a Sun-like star's evolution, outer material is lost and a hot compact remnant becomes exposed. The remnant is a white dwarf, not a stellar-mass black hole. Glowing expelled gas can form a planetary nebula even though planets did not create the name's object.",
+        "These transformations take place on stellar timescales, not over a human evening of observing. Looking at giant stars lets astronomers compare stages that our own Sun has not reached. A red giant is therefore evidence of a changing internal engine, not merely an ordinary star that has inflated for no reason."
+      ], sourceUrls: ["https://imagine.gsfc.nasa.gov/educators/lessons/xray_spectra/background-lifecycles.html"]
+    }
+  ],
+  "what-is-a-cosmic-void": [
+    {
+      id: "short-answer", heading: "A void has relatively few galaxies, not literally nothing",
+      paragraphs: [
+        "A cosmic void is a very large region containing far fewer galaxies than the denser structures around it. Voids occupy the spaces between the cosmic web's filaments and walls. They are not holes outside the universe, and the word empty is shorthand for low density rather than the absence of everything.",
+        "A void can contain isolated galaxies. The key comparison is with its surroundings and with the larger galaxy distribution, not whether one photograph happens to show a black patch. Cosmic structure is measured across enormous volumes rather than defined by the darkness of an image."
+      ], sourceUrls: ["https://science.nasa.gov/universe/galaxies/large-scale-structures/","https://science.nasa.gov/missions/hubble/hubble-sees-stellar-glitter-in-a-cosmic-void/"]
+    },
+    {
+      id: "web", heading: "Gravity builds a pattern of dense regions and sparse interiors",
+      paragraphs: [
+        "Galaxies are not distributed uniformly on large scales. They gather in groups, clusters, filaments, and walls, with underdense regions between them. Gravity amplifies differences in matter density over cosmic history, helping produce the pattern astronomers call the cosmic web.",
+        "A visualization may show glowing strands and dark bubbles, but its appearance depends on what is being plotted. A simulated matter distribution is not an ordinary photograph of luminous threads stretched across the sky. Reading the legend is essential before interpreting the spaces between the bright structures."
+      ], sourceUrls: ["https://science.nasa.gov/universe/galaxies/large-scale-structures/"]
+    },
+    {
+      id: "projection", heading: "A flat image can hide the depth that defines a void",
+      paragraphs: [
+        "A galaxy that looks as if it lies inside a void on the sky may actually be much farther away, behind it. Angular position alone cannot establish its place in three-dimensional structure. Distance information is needed to separate nearby sparse regions from more distant populations projected along the same direction.",
+        "Hubble's view of KK 246 illustrates this issue: the isolated galaxy is associated with the Local Void, while other galaxies visible in its background do not all occupy that same volume. A rich-looking photograph and a locally sparse environment can both be accurate descriptions."
+      ], sourceUrls: ["https://science.nasa.gov/missions/hubble/hubble-sees-stellar-glitter-in-a-cosmic-void/"]
+    },
+    {
+      id: "scale", heading: "A cosmic void is not the same as a dark nebula",
+      paragraphs: [
+        "A dust cloud within our galaxy can block background starlight and make an apparent hole. A cosmic void instead describes the distribution of galaxies across a much larger region. One concerns obscured light along a line of sight; the other concerns where structures actually reside.",
+        "Neither case implies a tear in space or a special route beyond the universe. For a reported void, ask how its boundaries were defined, which galaxy sample was used, and whether the claim concerns the observed distribution or a model. Different definitions can yield different sizes without making every map contradictory."
+      ], sourceUrls: ["https://science.nasa.gov/universe/galaxies/large-scale-structures/","https://science.nasa.gov/missions/hubble/hubble-sees-stellar-glitter-in-a-cosmic-void/"]
+    }
+  ],
+  "can-a-star-disappear-without-exploding": [
+    {
+      id: "short-answer", heading: "Some massive stars may collapse without a bright supernova",
+      paragraphs: [
+        "A massive star can apparently end its visible stellar life without producing the brilliant explosion normally associated with a supernova. In a failed-supernova scenario, much of the material falls inward and a black hole forms. Finding a star missing from visible images is an important clue, but not sufficient proof by itself.",
+        "Here, failure describes an explosion that does not successfully eject the star in the familiar bright way. It does not mean gravity failed or that all energy vanished. Some material can still be expelled, and a transient or infrared emission may accompany the collapse."
+      ], sourceUrls: ["https://science.nasa.gov/blogs/science-news/2026/02/12/archival-data-from-nasas-neowise-tracks-star-turning-into-black-hole/","https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2017/05/STScI-01EVSR1EBQM9RZAP1NZ23VNCK7.pdf"]
+    },
+    {
+      id: "mechanism", heading: "Core collapse and a successful explosion are separate outcomes",
+      paragraphs: [
+        "When a massive star's core loses the support it needs, it collapses. Whether the resulting processes drive a strong outward explosion depends on difficult stellar physics. A weak outgoing shock may fail to unbind most of the surrounding material, allowing much of it to fall inward instead.",
+        "The result can therefore be much quieter in visible light than a standard supernova, while not being perfectly silent at every wavelength. Gas, dust, and material around the new compact object can still emit radiation. Looking only for a brilliant optical explosion would miss some possible endings."
+      ], sourceUrls: ["https://science.nasa.gov/blogs/science-news/2026/02/12/archival-data-from-nasas-neowise-tracks-star-turning-into-black-hole/"]
+    },
+    {
+      id: "evidence", heading: "Astronomers compare old images with years of follow-up",
+      paragraphs: [
+        "NASA reported a 2026 analysis of archival observations of M31-2014-DS1 in Andromeda. The star brightened in infrared light in 2014 and later became dramatically fainter in visible light. The researchers interpreted the combined record as a failed supernova that formed a black hole.",
+        "An earlier candidate, N6946-BH1, was investigated using visible and infrared observations after an outburst. Such studies show why the before-and-after comparison must be accompanied by measurements at other wavelengths. They test whether a luminous star truly disappeared or whether light was merely hidden or redistributed."
+      ], sourceUrls: ["https://science.nasa.gov/blogs/science-news/2026/02/12/archival-data-from-nasas-neowise-tracks-star-turning-into-black-hole/","https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2017/05/STScI-01EVSR1EBQM9RZAP1NZ23VNCK7.pdf"]
+    },
+    {
+      id: "alternatives", heading: "Dust and stellar variability make disappearance a demanding claim",
+      paragraphs: [
+        "An obscuring dust cloud, a surviving star behind new material, or another transient can complicate interpretation. Infrared follow-up is particularly useful because dust can reradiate energy absorbed from a surviving source. Researchers compare possible explanations with the full spectral and time-dependent evidence.",
+        "A black hole is not directly photographed simply because a former star is absent. The inference comes from the physical model that best explains the observations. Good reporting separates the measured fading, the proposed collapse, and the remaining alternatives rather than treating every missing star as a confirmed new black hole."
+      ], sourceUrls: ["https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2017/05/STScI-01EVSR1EBQM9RZAP1NZ23VNCK7.pdf"]
+    }
+  ],
+  "what-is-a-dark-nebula": [
+    {
+      id: "short-answer", heading: "It is a cloud in front of background light",
+      paragraphs: [
+        "A dark nebula is a cloud of interstellar material whose dust blocks enough visible background light to create a dark shape. It is not an empty hole in the universe. The silhouette becomes conspicuous when it lies in front of a dense star field or a brighter glowing region.",
+        "An apparently blank patch can therefore contain more obscuring material than the bright-looking sky around it. Darkness in an astronomical picture does not always mean less matter. It can instead mean that the light you would otherwise see cannot pass easily through the intervening cloud."
+      ], sourceUrls: ["https://www.eso.org/public/images/potw1518a/"]
+    },
+    {
+      id: "dust", heading: "Small grains can affect light across a huge cloud",
+      paragraphs: [
+        "Interstellar clouds contain gas as well as dust. The small solid grains absorb and scatter light along its path, making background stars fainter or concealing them altogether. A cloud need not have a hard surface to create a visible silhouette; many interactions over a long path can make it opaque.",
+        "Nearby examples are often studied as molecular clouds, a physical description rather than simply an appearance label. Calling a nebula dark tells you how it looks at certain wavelengths and against a background. It does not completely specify its composition, temperature, or internal structure."
+      ], sourceUrls: ["https://www.eso.org/public/images/potw1518a/"]
+    },
+    {
+      id: "infrared", heading: "A different wavelength can reveal a different view",
+      paragraphs: [
+        "Dust blocks visible light more effectively than some infrared wavelengths, so infrared observations can reveal stars hidden in an optical image. ESO comparisons of clouds such as Barnard 68 demonstrate how a familiar black patch can become a field of detectable background stars.",
+        "This is not because the cloud disappeared between observations. The instruments are recording different parts of the spectrum. NASA's multiwavelength views of the galactic center show the same broad lesson: a line of sight obstructed in visible light can reveal additional structure at longer wavelengths."
+      ], sourceUrls: ["https://www.eso.org/public/images/potw1518a/","https://science.nasa.gov/asset/webb/infrared-universe-galactic-center/"]
+    },
+    {
+      id: "interpretation", heading: "No single image can show everything inside a cloud",
+      paragraphs: [
+        "Infrared is not a magic setting that makes all dust transparent. The result depends on wavelength, the amount of material, the temperature of emitting sources, and instrument sensitivity. Some bands emphasize transmitted starlight, while others reveal radiation from the material itself.",
+        "Before interpreting a nebula's shape, check whether the picture records visible light or an assigned-color combination of infrared bands. A dark outline, an infrared glow, and an apparent gap can describe the same region under different observations. None alone establishes an empty cavity or a hidden black hole."
+      ], sourceUrls: ["https://science.nasa.gov/asset/webb/infrared-universe-galactic-center/"]
+    }
+  ],
+  "how-do-we-study-exoplanet-atmospheres": [
+    {
+      id: "short-answer", heading: "Starlight can carry the chemical signature of a planet's air",
+      paragraphs: [
+        "Astronomers study some exoplanet atmospheres by measuring how the planet and its gases change light at different wavelengths. During a transit, a small amount of starlight passes through the atmosphere. Molecules absorb characteristic wavelengths, leaving patterns that can be compared with laboratory measurements and atmospheric models.",
+        "The planet does not have to appear as a resolved disk for this to work. A spectrum is a measurement of light divided by wavelength, not necessarily a close-up picture. Detecting an atmospheric signal and directly photographing clouds are very different accomplishments."
+      ], sourceUrls: ["https://science.nasa.gov/asset/webb/reading-an-earth-like-exoplanets-transmission-spectrum/"]
+    },
+    {
+      id: "transmission", heading: "The atmosphere can make a planet look larger at certain wavelengths",
+      paragraphs: [
+        "In transmission spectroscopy, researchers compare the star's light during and outside the transit. Where atmospheric gas absorbs more strongly, the planet blocks a slightly larger fraction of the starlight. A graph of transit depth can therefore show an absorption feature as a peak rather than a downward dip.",
+        "That plotting choice matters when reading a spectrum. A graph of transmitted light may display the same physical process differently. Read the axes before deciding what a bump means, and remember that the signal comes from the thin atmospheric region sampled along the passing starlight's route."
+      ], sourceUrls: ["https://science.nasa.gov/asset/webb/reading-an-earth-like-exoplanets-transmission-spectrum/","https://science.nasa.gov/asset/webb/exoplanet-wasp-39-b-nirspec-transmission-spectrum/"]
+    },
+    {
+      id: "models", heading: "Clouds and measurement uncertainty complicate the interpretation",
+      paragraphs: [
+        "Webb's spectrum of the gas giant WASP-39 b provided clear evidence for atmospheric carbon dioxide. The published graph compares data points and their uncertainties with a model. Model assumptions about clouds, gas abundances, and the planet and star help explain the measured pattern.",
+        "A weak or flat spectrum does not automatically prove that a planet has no atmosphere. Clouds or haze can mask features, and data may be insufficient to distinguish explanations. Conversely, fitting one preferred model is not a direct inventory of every gas at every altitude."
+      ], sourceUrls: ["https://science.nasa.gov/asset/webb/exoplanet-wasp-39-b-nirspec-transmission-spectrum/"]
+    },
+    {
+      id: "life", heading: "Detecting a molecule is not the same as detecting biology",
+      paragraphs: [
+        "Water, carbon dioxide, and other atmospheric gases are valuable scientific clues, but their presence does not by itself establish life. Researchers must consider temperature, atmospheric chemistry, stellar radiation, and nonbiological ways of producing a proposed signal. Habitability and inhabited are separate claims.",
+        "Some commonly shared spectra are simulations showing what an atmosphere might look like, not observations of a confirmed Earth twin. Check the caption and the strength of the actual detection. The impressive achievement is extracting constrained physical information from faint light, not removing every uncertainty with one colorful graph."
+      ], sourceUrls: ["https://science.nasa.gov/asset/webb/reading-an-earth-like-exoplanets-transmission-spectrum/","https://www.esa.int/articles/about-us/directorates/science/exoplanets/life-on-exoplanets"]
+    }
+  ],
+  "is-there-water-on-the-moon": [
+    {
+      id: "short-answer", heading: "Yes, but not as familiar lakes and rivers",
+      paragraphs: [
+        "Water exists on the Moon as ice in some cold, shadowed regions and as molecules associated with surface material. This is very different from finding a lake. Multiple missions and laboratory studies provide evidence, but the amount, distribution, accessibility, and history of lunar water still require investigation.",
+        "The Moon's dark plains are not water-filled seas despite their historical name, maria. They are volcanic terrain. Separating that old visual interpretation from actual measurements helps explain why modern lunar-water discoveries were significant even though people had been mapping dark lunar regions for centuries."
+      ], sourceUrls: ["https://science.nasa.gov/moon/moon-water-and-ices/"]
+    },
+    {
+      id: "cold-traps", heading: "Some polar terrain stays cold enough to retain ice",
+      paragraphs: [
+        "The Moon's small axial tilt allows parts of craters near its poles to remain permanently shadowed. These cold traps can preserve volatile material that would be less stable on warmer, sunlit ground. The relevant condition is the local thermal environment, not simply whether a region is on the far side.",
+        "Evidence for polar ice comes from several approaches, including orbital measurements and observations of material excavated by the LCROSS impact. Chandrayaan-1 carried NASA's Moon Mineralogy Mapper, whose data also contributed to confirming water ice in permanently shadowed regions. No single colorful map alone describes every deposit."
+      ], sourceUrls: ["https://science.nasa.gov/moon/moon-water-and-ices/","https://science.nasa.gov/solar-system/moon/theres-water-on-the-moon/"]
+    },
+    {
+      id: "sunlit-water", heading: "Molecular water can be present without a visible icy surface",
+      paragraphs: [
+        "In 2020, SOFIA observations confirmed water molecules in a sunlit part of the lunar surface. Earlier detections of hydration sometimes could not cleanly distinguish water from hydroxyl. The newer measurements therefore answered a chemical identification question, not simply whether the surface looked wet.",
+        "The detected concentrations were small, and the measurements did not reveal a sheet of liquid water. Molecules may be associated with grains or trapped within material. Explaining how water persists under those conditions remains part of the scientific problem, rather than something a normal photograph could establish."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/moon/theres-water-on-the-moon/"]
+    },
+    {
+      id: "resources", heading: "A detection is not yet an accessible drinking-water supply",
+      paragraphs: [
+        "Water could be valuable to future exploration, but extracting and processing it would require knowing where it is, how concentrated it is, and how it is held. A promising remote signal does not automatically establish a practical deposit that equipment can reach and use.",
+        "Read lunar-water headlines by asking what was measured: ice, a molecular absorption feature, or water in a returned sample. Then ask what area and conditions the result applies to. Those distinctions keep a real and important discovery from becoming an unsupported picture of a broadly wet Moon."
+      ], sourceUrls: ["https://science.nasa.gov/moon/moon-water-and-ices/","https://science.nasa.gov/solar-system/moon/theres-water-on-the-moon/"]
+    }
+  ],
+  "where-does-the-solar-system-end": [
+    {
+      id: "short-answer", heading: "There is more than one scientifically useful boundary",
+      paragraphs: [
+        "The solar system does not end at one universally useful sharp edge. The heliopause marks a boundary of the Sun's solar-wind bubble, while distant objects can remain gravitationally associated with the Sun far beyond it. Neptune's orbit and the Kuiper Belt are not the outer limit of everything belonging to our system.",
+        "The answer therefore depends on what you mean by end: the major planets, the solar-wind environment, or the farthest reservoirs of orbiting objects. These describe different physical relationships. Using the same word for all of them is the main source of confusion."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/solar-system-facts/","https://science.nasa.gov/mission/voyager/frequently-asked-questions/"]
+    },
+    {
+      id: "heliopause", heading: "The solar wind creates a bubble in the surrounding interstellar medium",
+      paragraphs: [
+        "The Sun releases a stream of charged particles called the solar wind. Its interaction with the surrounding interstellar material creates the heliosphere. At the heliopause, the solar-wind plasma gives way to the surrounding interstellar plasma environment. It is a physical boundary, but not a solid shell.",
+        "The termination shock is another feature farther inside, where the outward solar wind slows sharply. Crossing that shock is not the same event as crossing the heliopause. News reports about a spacecraft leaving the solar bubble should specify which boundary its instruments detected."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/solar-system-facts/","https://science.nasa.gov/mission/voyager/frequently-asked-questions/"]
+    },
+    {
+      id: "voyager", heading: "Interstellar space does not mean the Sun's gravity has switched off",
+      paragraphs: [
+        "Voyager 1 crossed the heliopause in 2012 and Voyager 2 in 2018. In that environmental sense, both reached interstellar space. Those crossings did not place them beyond the enormous distances associated with the proposed Oort Cloud or make the Sun's gravitational pull disappear.",
+        "Gravity does not stop at a wall. The relative influence of the Sun, passing stars, and the wider galaxy changes with distance and circumstances. A statement that a probe has left the solar system can therefore be accurate under one definition while misleading under another."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/solar-system-facts/","https://science.nasa.gov/mission/voyager/frequently-asked-questions/"]
+    },
+    {
+      id: "outer-reservoir", heading: "The Oort Cloud extends the discussion far beyond the planets",
+      paragraphs: [
+        "The Oort Cloud is an inferred distant population of icy bodies, supported largely by the orbits of comets that enter the inner system. It has not been directly photographed as an enclosing shell. Its extent is uncertain and far greater than the distances to the major planets.",
+        "A good solar-system map should label its scale and the type of boundary being shown. A planetary diagram, a heliosphere illustration, and an Oort Cloud sketch cannot all fit the same detail at one convenient scale. None supplies a simple fence beyond which sunlight or gravity suddenly ceases."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/solar-system-facts/"]
+    }
+  ],
+  "why-does-the-night-sky-glow": [
+    {
+      id: "short-answer", heading: "The atmosphere can produce light after the Sun has set",
+      paragraphs: [
+        "Even far from city lights, Earth's night sky is not perfectly black. One contributor is airglow: faint light emitted by gases high in the atmosphere. Energy supplied by sunlight can lead to later chemical reactions and emission, so darkness at the ground does not mean the air above has become optically silent.",
+        "Airglow is much fainter than the dramatic auroras in familiar photographs. It can be easier to record with a sensitive camera than to recognize by eye. A subtle band or colored wash in a long exposure therefore need not be artificial light pollution."
+      ], sourceUrls: ["https://www.nasa.gov/solar-system/why-nasa-watches-airglow-the-colors-of-the-upper-atmospheric-wind/"]
+    },
+    {
+      id: "night-chemistry", heading: "Sunlight can set up reactions that continue after dark",
+      paragraphs: [
+        "During the day, solar radiation changes atoms and molecules in the upper atmosphere. At night, some of these particles recombine or undergo other reactions that release energy as light. This nighttime component is called nightglow. Different gases and processes contribute at different heights and wavelengths.",
+        "The glow is not the atmosphere merely reflecting the Moon or storing sunlight like a luminous sticker. Its chemistry and emission mechanisms matter. Airglow also exists during daylight, but the far brighter sunlit sky makes that weak contribution much harder to notice in ordinary viewing."
+      ], sourceUrls: ["https://science.nasa.gov/earth/earth-observatory/earth-awash-in-lights-of-the-night-92912/","https://www.aeronomy.be/en/encyclopedia/airglow-day-and-night-mechanisms-explained"]
+    },
+    {
+      id: "not-aurora", heading: "Similar colors do not establish the same cause",
+      paragraphs: [
+        "Auroras and airglow can both involve light from atmospheric gases, yet their driving processes differ. Auroras are associated with energetic particles exciting the atmosphere, often organized by Earth's magnetic environment. Airglow is a more widespread background linked to ordinary solar energy input and atmospheric chemistry.",
+        "Do not classify a green photograph as an aurora from color alone. Structure, timing, location, and other observations matter. Airglow can show bands and waves because conditions in the upper atmosphere change, but those patterns are not automatically an auroral forecast or a sign of a major geomagnetic storm."
+      ], sourceUrls: ["https://www.nasa.gov/solar-system/why-nasa-watches-airglow-the-colors-of-the-upper-atmospheric-wind/","https://science.nasa.gov/earth/earth-observatory/earth-awash-in-lights-of-the-night-92912/"]
+    },
+    {
+      id: "dark-sky", heading: "Natural sky brightness and artificial brightening are separate issues",
+      paragraphs: [
+        "Natural sky brightness also includes starlight and light scattered by interplanetary dust. Artificial lighting adds another contribution, sometimes washing out the much fainter natural features. Moving to a darker site removes some human-made interference but cannot remove every source of background light from the universe and atmosphere.",
+        "For a careful observing log, record the Moon, twilight, clouds, local lighting, and camera settings. Image processing can strongly amplify faint colors, so a photograph may not match the visual impression. Airglow is both a beautiful natural phenomenon and a measurable source of information about the upper atmosphere."
+      ], sourceUrls: ["https://www.nasa.gov/solar-system/why-nasa-watches-airglow-the-colors-of-the-upper-atmospheric-wind/","https://science.nasa.gov/earth/earth-observatory/earth-awash-in-lights-of-the-night-92912/"]
+    }
+  ],
+  "why-are-galaxies-different-colors": [
+    {
+      id: "short-answer", heading: "A galaxy's color mixes many light sources",
+      paragraphs: [
+        "Galaxies have different colors because their combined starlight, dust, gas emission, and recorded wavelengths differ. In ordinary visible-light comparisons, active star formation often makes a galaxy bluer, while an older stellar population often looks redder. Dust and image processing can change that appearance, so color alone is not a complete age measurement.",
+        "A galaxy is not a single star with one surface temperature. Its image combines light from many populations and environments. Bright young stars can dominate part of the visible light even when they do not contain most of the galaxy's stellar mass."
+      ], sourceUrls: ["https://science.nasa.gov/wp-content/uploads/2023/07/hubble-litho-diverse-galaxies.pdf","https://mast.stsci.edu/m83/resources/science.html"]
+    },
+    {
+      id: "stellar-mix", heading: "Short-lived blue stars reveal recent star formation",
+      paragraphs: [
+        "Massive young stars are hot and emit strongly at blue and ultraviolet wavelengths. Their short lives mean that a population containing many luminous blue stars indicates relatively recent star formation. Older populations lack those same short-lived stars and can appear more yellow or red overall.",
+        "This population-level pattern does not mean every red star is old. Low-mass red stars can be young too; they are simply much fainter than luminous hot stars. Likewise, different regions of one spiral galaxy can have different colors, such as a central population and star-forming arms."
+      ], sourceUrls: ["https://science.nasa.gov/wp-content/uploads/2023/07/hubble-litho-diverse-galaxies.pdf","https://mast.stsci.edu/m83/resources/science.html"]
+    },
+    {
+      id: "dust", heading: "A red appearance can hide young stars rather than exclude them",
+      paragraphs: [
+        "Interstellar dust scatters and absorbs light, preferentially reducing shorter visible wavelengths. A young stellar population behind dust can therefore look redder than the same population without it. Distinguishing age from reddening requires observations in several filters and an understanding of the intervening material.",
+        "Infrared observations can reveal a very different scene. In Spitzer's view of Andromeda, for example, colors assigned to infrared bands make dust structures prominent. Red in that image does not simply mean old red stars; it represents particular wavelengths of emission that our eyes do not normally see."
+      ], sourceUrls: ["https://mast.stsci.edu/m83/resources/science.html","https://science.nasa.gov/photojournal/fade-to-red/"]
+    },
+    {
+      id: "read-the-key", heading: "Check the wavelength labels before interpreting a colorful picture",
+      paragraphs: [
+        "Astronomical images often map nonvisible wavelengths into display colors. A blue-looking region in one image may not have the same physical meaning as blue in another. Captions and filter lists provide the key, while the colors alone can encourage an incorrect temperature or age interpretation.",
+        "For distant galaxies, redshift also changes where emitted light falls within the observer's filters. Reliable analysis compares appropriate wavelengths and uses spectra or multiple bands. The useful question is not simply why this galaxy is red, but which physical components and observing choices produced the displayed color."
+      ], sourceUrls: ["https://mast.stsci.edu/m83/resources/science.html","https://science.nasa.gov/photojournal/fade-to-red/"]
+    }
+  ],
+  "how-do-astronomers-weigh-stars": [
+    {
+      id: "short-answer", heading: "Gravity reveals mass through the motion it produces",
+      paragraphs: [
+        "Astronomers measure or infer a star's mass from its gravitational effects, especially the orbit of a companion. The size and timing of a binary orbit constrain the system's mass. Additional measurements can separate the stars' individual contributions. This is a measurement of mass, not weight on a giant cosmic scale.",
+        "A star's apparent brightness or visible diameter is not enough by itself. Distance, temperature, evolutionary stage, and companions all complicate the picture. Dynamical measurements are particularly valuable because they provide a way to test models rather than relying entirely on how bright a star ought to be."
+      ], sourceUrls: ["https://asd.gsfc.nasa.gov/spice/documents/WP_8_Schaefer_BinaryStars_SSE.pdf"]
+    },
+    {
+      id: "binary-orbit", heading: "The orbital period must be paired with a physical scale",
+      paragraphs: [
+        "Two stars in a binary system orbit their common center of mass. Newton's version of Kepler's law connects the relative orbit's size and period to their combined mass. Measuring a short period alone is insufficient: a small orbit and a massive system can produce different combinations of the observable quantities.",
+        "An angular separation on an image also needs a distance to become a physical length. The orbit's inclination matters because a tilted orbit looks distorted in projection. Repeated observations and a suitable orbital solution turn a moving pair of dots into a useful mass measurement."
+      ], sourceUrls: ["https://asd.gsfc.nasa.gov/spice/documents/WP_8_Schaefer_BinaryStars_SSE.pdf"]
+    },
+    {
+      id: "spectra", heading: "Doppler shifts supply motion along the line of sight",
+      paragraphs: [
+        "As a star approaches or recedes, its spectral lines shift. Tracking these changes can reveal a binary even when the two stars cannot be resolved separately in an image. Gaia combines several kinds of evidence, including changes in sky position, spectra, and brightness.",
+        "Not every detected binary supplies complete individual masses. The available data may show only one component's motion or the motion of the combined light. The orbit's orientation and the relative contributions of the stars affect what can be inferred. A companion detection is not automatically a full dynamical solution."
+      ], sourceUrls: ["https://www.esa.int/media/how-gaia-detects-binary-stars"]
+    },
+    {
+      id: "other-methods", heading: "Independent measurements provide important cross-checks",
+      paragraphs: [
+        "Stellar masses can also be constrained through other gravitational effects and models. Hubble observations of the white dwarf Sirius B measured the gravitational redshift of its light, helping determine its mass with information about the star's size. That is a different method from simply timing a binary orbit.",
+        "Different methods have different assumptions and uncertainties, so agreement between them matters. When an article gives a star's mass, ask whether it came from orbital dynamics, gravitational redshift, or an evolutionary model. The word weighed is convenient shorthand, but the measurement behind it is the interesting part."
+      ], sourceUrls: ["https://esahubble.org/news/heic0516/"]
+    }
+  ],
+  "why-do-satellites-flash-in-the-sky": [
+    {
+      id: "short-answer", heading: "A moving reflective surface can briefly send sunlight toward you",
+      paragraphs: [
+        "Satellites can flash when sunlight reflects from a panel or another surface into your line of sight. As the geometry changes, the reflection can brighten and fade quickly. Some flashes come from rotating or tumbling objects, while a controlled spacecraft can also produce a brief glint.",
+        "The visible light usually comes from the Sun, not from an onboard lamp aimed at the ground. This is why a satellite can be conspicuous above a dark landscape: the observer is in nighttime conditions while the object remains high enough to receive sunlight."
+      ], sourceUrls: ["https://conference.sdo.esoc.esa.int/proceedings/sdc8/paper/112/SDC8-paper112.pdf","https://indico.esa.int/event/511/attachments/6068/10331/Dark_and_quiet_skies_techdoc102.pdf"]
+    },
+    {
+      id: "geometry", heading: "Brightness depends on more than the satellite's distance",
+      paragraphs: [
+        "Size, surface materials, orientation, illumination, and viewing direction all affect apparent brightness. A broad reflective surface can direct a concentrated reflection toward one observer without producing the same bright appearance for everyone nearby. A sudden flare therefore does not imply that the satellite abruptly moved much closer.",
+        "Distance still matters, but it is only one part of the explanation. Comparing brightness between two passes without considering orientation can be misleading. The same spacecraft may look quite different on successive evenings because the Sun, observer, and vehicle occupy a different relative arrangement."
+      ], sourceUrls: ["https://conference.sdo.esoc.esa.int/proceedings/sdc8/paper/112/SDC8-paper112.pdf","https://indico.esa.int/event/511/attachments/6068/10331/Dark_and_quiet_skies_techdoc102.pdf"]
+    },
+    {
+      id: "rotation", heading: "Repeated flashes can contain information about an object's motion",
+      paragraphs: [
+        "A rotating object can repeatedly turn reflective surfaces toward and away from the observer. The resulting brightness pattern is a light curve. Astronomers and debris specialists can use such measurements alongside other observations to investigate rotation and attitude, rather than treating every flash as a separate object.",
+        "Defunct satellites and rocket bodies often tumble, and ESA has studied their motion using optical, radar, and laser-ranging observations. However, a regular flashing pattern alone does not identify a particular satellite. Several surfaces and complex rotation can make the relationship between flashes and spin less straightforward."
+      ], sourceUrls: ["https://www.esa.int/ESA_Multimedia/Images/2023/11/A_satellite_s_death_spiral"]
+    },
+    {
+      id: "observe", heading: "Record a pass before deciding what produced it",
+      paragraphs: [
+        "Note the time, location, direction of travel, approximate track, and whether the brightness changes repeat. Those details help compare the sighting with satellite predictions. A streak in one photograph or an isolated flash without timing is much harder to identify reliably.",
+        "A satellite can also fade as it enters Earth's shadow. That is different from a brief specular reflection, although both alter brightness. Aircraft lights and meteors are additional possibilities; neither a single flash nor a vivid photograph is enough to rule them out without the rest of the sighting."
+      ], sourceUrls: ["https://conference.sdo.esoc.esa.int/proceedings/sdc8/paper/112/SDC8-paper112.pdf","https://indico.esa.int/event/511/attachments/6068/10331/Dark_and_quiet_skies_techdoc102.pdf"]
+    }
+  ],
+  "why-do-stars-rise-earlier-each-night": [
+    {
+      id: "short-answer", heading: "Your clock follows the Sun, while stars follow another cycle",
+      paragraphs: [
+        "Most stars that rise and set return to the same sky position about four minutes earlier each night because Earth's rotation relative to distant stars is shorter than its average solar day. Earth also moves around the Sun, so it must rotate a little farther to bring the Sun back to the same direction.",
+        "This is not the stars suddenly speeding up around Earth. It is the difference between using the distant sky as a reference and using the Sun as a reference. Both clocks describe Earth's motion, but they count slightly different cycles."
+      ], sourceUrls: ["https://science.nasa.gov/learn/basics-of-space-flight/chapter2-1/","https://gssc.esa.int/navipedia/index.php/Solar_and_Sidereal_Times_relationship"]
+    },
+    {
+      id: "two-days", heading: "A sidereal day is about 23 hours and 56 minutes",
+      paragraphs: [
+        "A sidereal day is approximately 23 hours, 56 minutes, and 4 seconds of ordinary clock time. The mean solar day is about 24 hours. During the shorter interval, Earth's turning brings the distant stellar background back around, but Earth's orbital movement has shifted the apparent direction of the Sun.",
+        "Earth therefore turns a little more before completing the solar cycle. The diagram is easier to picture if you imagine a distant wall beyond the Sun: facing the same point on the wall again does not quite mean facing the Sun again after moving along your orbit."
+      ], sourceUrls: ["https://gssc.esa.int/navipedia/index.php/Solar_and_Sidereal_Times_relationship","https://www.eso.org/public/archives/education/pdf/edu_0072.pdf"]
+    },
+    {
+      id: "seasons", heading: "Small daily shifts build into a different evening sky",
+      paragraphs: [
+        "Roughly four minutes per day adds up to about two hours over a month. A constellation that is low in the east at a certain evening clock time can appear much higher at that same time several weeks later. Seasonal star patterns follow from this accumulated shift.",
+        "Compare observations from one location at the same clock time to notice the change. An observing log or star chart makes the pattern easier to recognize. Remember that a daylight-saving clock change is a civil-time adjustment; it does not mean the stars changed their physical motion overnight."
+      ], sourceUrls: ["https://science.nasa.gov/learn/basics-of-space-flight/chapter2-1/","https://www.eso.org/public/archives/education/pdf/edu_0072.pdf"]
+    },
+    {
+      id: "exceptions", heading: "The rule describes a pattern, not every object's exact rising time",
+      paragraphs: [
+        "Not all stars rise and set from every latitude. Circumpolar stars can remain above the horizon, while other stars never appear there. The rule is most usefully applied to recurring stellar positions or to stars that actually cross your local horizon.",
+        "The Sun, Moon, and planets move against the stellar background and do not follow the same simple nightly timetable. Local horizon obstructions and atmospheric effects can also change when you first notice an object. Use a location-aware chart for an actual observing plan rather than adding four minutes indefinitely."
+      ], sourceUrls: ["https://science.nasa.gov/learn/basics-of-space-flight/chapter2-1/","https://gssc.esa.int/navipedia/index.php/Solar_and_Sidereal_Times_relationship"]
+    }
+  ],
+  "why-is-venus-so-bright": [
+    {
+      id: "short-answer", heading: "Reflective clouds and a favorable distance make a powerful combination",
+      paragraphs: [
+        "Venus is bright because it reflects a large amount of sunlight from its cloud cover and can come relatively close to Earth. Its apparent size and illuminated fraction change along its orbit. Together, these factors make it the brightest planet in our sky, even though it produces no starlike visible glow of its own.",
+        "Brightness here means how much light reaches the observer, not how hot the surface is or how much energy the planet generates. A distant object can be physically luminous yet look faint, while a nearby reflector can appear dazzling. Venus is an excellent example of that distinction."
+      ], sourceUrls: ["https://science.nasa.gov/venus/venus-facts/"]
+    },
+    {
+      id: "clouds", heading: "We mostly see the cloud tops, not the surface",
+      paragraphs: [
+        "Venus is wrapped in thick clouds that reflect incoming sunlight. Its opaque atmosphere prevents an ordinary visible-light view of the ground. The brilliant point in the evening or morning sky is therefore not a glimpse of a glowing rocky surface or sunlight reflected from an exposed ocean.",
+        "Scientists describe reflectivity using albedo, but a planet's apparent brightness requires geometry as well. A highly reflective world does not deliver the same amount of light at every distance and phase. Its appearance changes as its position relative to Earth and the Sun changes."
+      ], sourceUrls: ["https://science.nasa.gov/venus/venus-facts/","https://aeronomy.be/en/encyclopedia/venus-phases-not-line-geocentric-model"]
+    },
+    {
+      id: "crescent", heading: "The brightest view is not the fullest phase",
+      paragraphs: [
+        "When Venus is on the far side of the Sun, we can see a larger fraction of its daylight hemisphere, but the planet is farther away. As it approaches our side of the solar system, its apparent disk grows while the visible illuminated fraction shrinks.",
+        "Those competing changes mean Venus can reach greatest brightness while it is a crescent rather than a full disk. A nearly full Venus is not automatically the brightest Venus, and the thinnest crescent is not automatically the brightest either. The total light depends on both area and illumination."
+      ], sourceUrls: ["https://aeronomy.be/en/encyclopedia/venus-phases-not-line-geocentric-model","https://science.nasa.gov/image-article/apod-2001-march-8-bright-venus/"]
+    },
+    {
+      id: "recognition", heading: "A brilliant point is still only a starting clue",
+      paragraphs: [
+        "Venus stays relatively near the Sun in our sky because its orbit lies inside Earth's. It therefore appears as a morning or evening object rather than crossing the midnight sky at opposition. The familiar morning star and evening star names refer to this same planet, not two different stars.",
+        "Use a current, location-aware chart to confirm a sighting; do not assume every bright point is Venus. Keep observing equipment well away from the Sun, especially when identifying inner planets. This guide explains its brightness, not a promise that Venus is visible from your location tonight."
+      ], sourceUrls: ["https://science.nasa.gov/venus/venus-facts/","https://science.nasa.gov/image-article/apod-2001-march-8-bright-venus/"]
+    }
+  ],
+  "why-is-neptune-blue": [
+    {
+      id: "short-answer", heading: "Its atmosphere filters reflected sunlight",
+      paragraphs: [
+        "Neptune looks blue-green because its atmosphere changes the sunlight that escapes toward us. Methane absorbs strongly in red parts of the spectrum, while atmospheric scattering and haze also shape the result. Its actual visible color is less intensely blue than many familiar processed images suggest.",
+        "This is not the blue of an exposed ocean seen from space. We observe the upper atmosphere of an ice giant, not a solid or liquid surface through a clear window. The name ice giant describes its broad planetary classification rather than the material making a blue surface."
+      ], sourceUrls: ["https://science.nasa.gov/neptune/neptune-facts/"]
+    },
+    {
+      id: "methane", heading: "Selective absorption matters more than the gas's everyday appearance",
+      paragraphs: [
+        "Methane does not have to look like blue paint to influence a planet's color. What matters is how it absorbs different wavelengths along the light's route through the atmosphere. Red light is removed more strongly, changing the balance of visible light returned to the observer.",
+        "Hydrogen, helium, aerosols, and cloud structures also contribute to the light's path and scattering. A one-word explanation such as methane is a useful beginning, but it does not fully describe how a layered atmosphere produces its spectrum or how that appearance changes across wavelengths."
+      ], sourceUrls: ["https://science.nasa.gov/neptune/neptune-facts/","https://science.nasa.gov/solar-system/why-uranus-and-neptune-are-different-colors/"]
+    },
+    {
+      id: "uranus", heading: "Haze helps explain the difference from Uranus",
+      paragraphs: [
+        "Uranus has methane too, yet its appearance is not identical to Neptune's. Atmospheric modeling links part of the difference to a thicker haze layer on Uranus, which makes it look paler. Models combine observations at multiple wavelengths rather than assigning a color from methane abundance alone.",
+        "Later work reconstructing the planets' visible colors found them to be more similar shades of greenish blue than the familiar image comparison implies. Neptune can retain a somewhat bluer appearance without requiring the dramatic deep-blue-versus-pale-cyan contrast often reproduced in older illustrations."
+      ], sourceUrls: ["https://www.ox.ac.uk/news/2024-01-05-new-images-reveal-what-neptune-and-uranus-really-look-0","https://science.nasa.gov/solar-system/why-uranus-and-neptune-are-different-colors/"]
+    },
+    {
+      id: "images", heading: "A processed image can be useful without showing naked-eye color",
+      paragraphs: [
+        "Voyager image processing sometimes enhanced Neptune's contrast and color to reveal atmospheric features. Those versions are scientifically useful when their purpose is understood. Trouble arises when an enhanced view is repeatedly presented as an exact match for the color a human observer would see.",
+        "Check the caption, filters, and processing notes before comparing planetary colors. A false-color infrared picture, an enhanced visible image, and a calibrated approximate true-color reconstruction answer different questions. The most dramatic image is not automatically the most faithful guide to the planet's ordinary visible appearance."
+      ], sourceUrls: ["https://www.ox.ac.uk/news/2024-01-05-new-images-reveal-what-neptune-and-uranus-really-look-0"]
+    }
+  ],
+  "why-is-the-moons-far-side-different": [
+    {
+      id: "short-answer", heading: "The two hemispheres have different geological histories",
+      paragraphs: [
+        "The Moon's far side has far fewer dark lava plains than the near side and a thicker crust on average. Differences inside the Moon helped its hemispheres evolve differently. Researchers have evidence for uneven crustal structure and thermal behavior, but the complete origin of the asymmetry remains under investigation.",
+        "This question is separate from why one side faces Earth. Tidal locking explains the Moon's recurring orientation; it does not by itself explain the distribution of volcanic plains. Also, far side does not mean permanently dark: both hemispheres receive sunlight over a lunar cycle."
+      ], sourceUrls: ["https://science.nasa.gov/moon/composition/"]
+    },
+    {
+      id: "surface", heading: "Dark maria are ancient volcanic plains, not oceans",
+      paragraphs: [
+        "The near side's large dark markings are maria: plains formed by ancient lava that flooded parts of the surface. The far side is dominated more strongly by bright, cratered highlands. Comparing the amount and distribution of these terrains reveals a geological contrast rather than a difference in illumination.",
+        "A region can be heavily cratered because it has preserved an older surface, while lava flooding can cover earlier features. Simply counting visible craters without considering resurfacing would therefore miss part of the history. Dark and bright terrain are clues to materials and processes, not merely aesthetic patterns."
+      ], sourceUrls: ["https://science.nasa.gov/moon/composition/","https://science.nasa.gov/wp-content/uploads/2024/01/exploring-the-moon-teachers-guide.pdf"]
+    },
+    {
+      id: "interior", heading: "Gravity measurements add evidence that photographs cannot supply",
+      paragraphs: [
+        "NASA's GRAIL mission mapped the Moon's gravity field using two orbiting spacecraft. Later analysis of how the Moon deforms under tidal forcing found different responses between the near and far sides. This lets researchers test interior differences without directly drilling through the lunar mantle.",
+        "NASA reported a warmer near-side mantle as the most likely explanation for the measured asymmetry, consistent with heat-producing radioactive elements and its volcanic history. That is an interpretation supported by data, not a direct temperature reading from a probe placed deep inside the Moon."
+      ], sourceUrls: ["https://www.nasa.gov/solar-system/asteroids/vesta/nasa-studies-reveal-hidden-secrets-about-interiors-of-moon-vesta/"]
+    },
+    {
+      id: "open-questions", heading: "A thicker crust is a clue, not the whole explanation",
+      paragraphs: [
+        "Thicker far-side crust can influence how easily magma reaches the surface, but it does not settle why the original hemispheric differences developed. Researchers must account for crust formation, internal heating, impacts, and volcanic evolution together. One neat diagram should not be mistaken for a fully resolved origin story.",
+        "When reading a new claim, ask which observation it explains: the crust's thickness, the distribution of maria, the tidal response, or all three. Linking these constraints makes the science stronger. The two faces of the Moon are well observed; the causal history connecting their differences is still being refined."
+      ], sourceUrls: ["https://science.nasa.gov/moon/composition/","https://www.nasa.gov/solar-system/asteroids/vesta/nasa-studies-reveal-hidden-secrets-about-interiors-of-moon-vesta/","https://science.nasa.gov/wp-content/uploads/2024/01/exploring-the-moon-teachers-guide.pdf"]
+    }
+  ],
+  "how-do-astronauts-get-oxygen": [
+    {
+      id: "short-answer", heading: "Water supplies oxygen, but a machine has to split it",
+      paragraphs: [
+        "Astronauts on the International Space Station get much of their oxygen from equipment that splits water into oxygen and hydrogen using electricity. Stored supplies provide additional options. The station is not collecting breathable air from space, and oxygen production is only one part of keeping its cabin habitable.",
+        "The electrical process is called electrolysis. Oxygen enters the cabin's controlled atmosphere, while engineers handle the hydrogen separately. Connecting oxygen generation to water recovery reduces the amount of material that must be delivered from Earth, although neither water nor electricity becomes unlimited."
+      ], sourceUrls: ["https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/"]
+    },
+    {
+      id: "not-just-oxygen", heading: "Breathable cabin air requires several separate jobs",
+      paragraphs: [
+        "People consume oxygen and exhale carbon dioxide. Adding fresh oxygen does not remove the exhaled gas, so separate equipment must capture carbon dioxide. Other systems manage humidity, pressure, air circulation, and trace contaminants. A cabin can have oxygen available and still require attention to another aspect of air quality.",
+        "The station also uses nitrogen to help maintain its atmosphere. Fans matter because warm air and exhaled gases do not circulate by ordinary gravity-driven convection in the same way they do on Earth. Monitoring the mixture is as important as producing a single ingredient."
+      ], sourceUrls: ["https://wsn.spaceflight.esa.int/docs/Factsheets/30%20ECLSS%20LR.pdf"]
+    },
+    {
+      id: "recycling-loop", heading: "Some exhaled material can return to the water supply",
+      paragraphs: [
+        "A Sabatier system can combine captured carbon dioxide with hydrogen from oxygen generation to produce water and methane. The recovered water can be processed for reuse. This links several machines into a resource-recovery loop rather than treating each stream of waste as entirely disposable.",
+        "It is not a perfect closed ecosystem. Methane can be vented, equipment needs maintenance, and supplies still arrive from Earth. The useful question is which materials a particular system recovers, not whether astronauts have found a way to make oxygen from nothing."
+      ], sourceUrls: ["https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/","https://wsn.spaceflight.esa.int/docs/Factsheets/30%20ECLSS%20LR.pdf"]
+    },
+    {
+      id: "backups", heading: "Life support is designed with more than one supply route",
+      paragraphs: [
+        "Stored gases and other oxygen-supply equipment provide alternatives to normal generation. Their presence does not make the primary machines optional: crews and ground teams must manage capacity, maintenance, and reserves throughout a mission. A spare supply is part of the architecture, not evidence that recycling has failed.",
+        "Do not assume every spacecraft uses the station's arrangement. A short flight and a long-duration habitat have different space, power, and resupply constraints. When reading about breathing in space, distinguish the particular vehicle, the oxygen source, and the systems that keep its air safe to breathe."
+      ], sourceUrls: ["https://www.nasa.gov/reference/environmental-control-and-life-support-systems-eclss/","https://wsn.spaceflight.esa.int/docs/Factsheets/30%20ECLSS%20LR.pdf"]
+    }
+  ],
+  "why-do-astronauts-exercise-in-space": [
+    {
+      id: "short-answer", heading: "Floating removes much of the loading the body expects",
+      paragraphs: [
+        "Astronauts exercise because long periods in microgravity reduce the everyday mechanical loading that helps maintain muscles, bones, and cardiovascular fitness. Moving around the cabin does not replace standing, walking, and lifting against gravity. Exercise provides deliberate resistance and aerobic work so crews remain capable during flight and after landing.",
+        "This is an adaptation to a different environment, not evidence that muscles suddenly stop working in space. A task that requires effort on Earth may become easy while floating. The body responds to those changed demands, which is why an exercise program must supply some missing challenges."
+      ], sourceUrls: ["https://www.nasa.gov/humans-in-space/counteracting-bone-and-muscle-loss-in-microgravity/"]
+    },
+    {
+      id: "resistance", heading: "A heavy-looking object is not automatically a useful weight",
+      paragraphs: [
+        "A mass still resists acceleration in orbit, but an ordinary dumbbell does not pull downward as it does on Earth. Simply holding it therefore does not create the familiar loading. Station resistance equipment supplies controlled forces that astronauts can work against during movements such as squats and pulls.",
+        "The Advanced Resistive Exercise Device is one example of hardware designed for this problem. Restraints and carefully chosen body positions allow the exercise to load the intended muscles and skeleton. Equipment design is therefore part of the exercise prescription, not just a way of attaching a gym to a wall."
+      ], sourceUrls: ["https://www.nasa.gov/humans-in-space/counteracting-bone-and-muscle-loss-in-microgravity/","https://www.nasa.gov/ochmo-tb-031-exercise-overview-2/"]
+    },
+    {
+      id: "aerobic-work", heading: "Running and cycling have to be adapted too",
+      paragraphs: [
+        "A treadmill needs a harness to keep the runner in contact with its belt. Cycle equipment can provide cardiovascular work without requiring the rider to balance a normal bicycle against the floor. These adaptations make familiar exercise types practical in a place where an unrestrained person would drift.",
+        "Exercise choices also depend on the mission and the individual. Space, available equipment, scheduling, and measured performance all matter. A single quoted daily duration should not be treated as the permanent requirement for every astronaut on every spacecraft or for every phase of a flight."
+      ], sourceUrls: ["https://www.nasa.gov/reference/risk-of-reduced-cardiorespiratory-and-musculoskeletal-fitness/","https://www.nasa.gov/ochmo-tb-031-exercise-overview-2/"]
+    },
+    {
+      id: "not-a-cure-all", heading: "Training reduces risk without making space identical to Earth",
+      paragraphs: [
+        "Countermeasures aim to maintain useful strength, endurance, and bone health, but exercise does not eliminate every physiological effect of spaceflight. Researchers continue to study which combinations of equipment and training are effective. Monitoring before, during, and after flight helps distinguish intended benefits from actual outcomes.",
+        "Returning to gravity creates demands that floating did not: supporting body weight, standing steadily, and moving safely. That is why postflight rehabilitation can still be needed even after a disciplined in-flight routine. Astronaut exercise is preparation for an entire mission, including the return home."
+      ], sourceUrls: ["https://www.nasa.gov/reference/risk-of-reduced-cardiorespiratory-and-musculoskeletal-fitness/"]
+    }
+  ],
+  "what-if-an-astronaut-floats-away": [
+    {
+      id: "short-answer", heading: "Preventing separation is the first line of defense",
+      paragraphs: [
+        "Spacewalkers use safety tethers and restraints to keep from drifting away from their spacecraft. On applicable NASA spacewalks, a small rescue unit called SAFER provides an additional self-rescue capability. An accidental separation would be an emergency, not a harmless opportunity to float freely or a situation with a guaranteed rescue.",
+        "SAFER stands for Simplified Aid for EVA Rescue. It is a backup to the normal attachment system, not the main way astronauts travel around the station. Spacewalk planning, training, and equipment checks are intended to keep that backup from being needed in the first place."
+      ], sourceUrls: ["https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-spacewalk/","https://www.nasa.gov/reference/jsc-eva-systems/"]
+    },
+    {
+      id: "motion", heading: "Letting go does not instantly send someone toward deep space",
+      paragraphs: [
+        "An astronaut outside an orbiting spacecraft already shares roughly its orbital motion. Losing a handhold does not erase that motion or switch gravity off. What matters immediately is the astronaut's movement relative to the vehicle, which can change the separation while both continue moving around Earth.",
+        "Small relative motions are still serious because there is no ordinary floor to stop the drift. A nearby-looking vehicle is not automatically reachable by swimming motions. In a vacuum, arms and legs cannot push against surrounding air the way a swimmer pushes against water."
+      ], sourceUrls: ["https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-spacewalk/","https://www.nasa.gov/history/30-years-ago-sts-64-astronauts-test-a-spacewalk-rescue-aid/"]
+    },
+    {
+      id: "rescue-unit", heading: "SAFER changes motion by expelling gas",
+      paragraphs: [
+        "The SAFER unit uses small nitrogen jets and a hand controller to let a spacewalker maneuver if separated. This is propulsion: gas goes one way and the astronaut's motion changes in response. It does not need air outside the suit to produce thrust.",
+        "NASA tested the system during the STS-64 mission in 1994. That history establishes a demonstrated capability, not an unlimited-range jetpack. Its purpose and finite resources are very different from the broad freedom of movement often shown in films. Successful use depends on the actual emergency circumstances."
+      ], sourceUrls: ["https://www.nasa.gov/history/30-years-ago-sts-64-astronauts-test-a-spacewalk-rescue-aid/"]
+    },
+    {
+      id: "limits", heading: "The suit and the rescue system solve different problems",
+      paragraphs: [
+        "A spacesuit supplies a pressurized working environment and life support. It does not by itself keep a spacewalker attached to the station. Conversely, a tether does not replace the suit's oxygen, cooling, or protection. These systems address different failure possibilities and have to work together.",
+        "The practical lesson is the layered design: prevent separation, retain controlled movement, and train for contingencies. Public descriptions cannot turn a fictional drifting scenario into a reliable step-by-step rescue forecast. Distance, relative motion, equipment condition, and remaining life-support resources would all affect what happens next."
+      ], sourceUrls: ["https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-spacewalk/","https://www.nasa.gov/reference/jsc-eva-systems/"]
+    }
+  ],
+  "how-do-spacecraft-steer-in-space": [
+    {
+      id: "short-answer", heading: "A spacecraft turns by exchanging momentum",
+      paragraphs: [
+        "Spacecraft steer using devices such as thrusters and reaction wheels rather than relying on air flowing over a rudder. Thrusters expel material; reaction wheels change their spin and make the spacecraft rotate in response. Pointing the vehicle and changing the path it follows are related but different tasks.",
+        "Engineers call the vehicle's orientation its attitude. A telescope may need to turn toward a target without making a meaningful change to its orbit. A propulsion maneuver, by contrast, deliberately changes velocity. Treating both actions as steering can hide an important distinction."
+      ], sourceUrls: ["https://www.esa.int/articles/about-us/directorates/science/anatomy-of-a-spacecraft","https://www.esa.int/articles/control-systems"]
+    },
+    {
+      id: "reaction-wheels", heading: "Internal wheels can rotate the spacecraft without expelling fuel",
+      paragraphs: [
+        "When a motor speeds up or slows down a reaction wheel, the spacecraft experiences an opposing torque. This follows conservation of angular momentum. The wheel is not pushing against empty space; it is exchanging angular momentum with the rest of the vehicle.",
+        "Reaction wheels allow precise pointing, but they cannot store unlimited angular momentum. Environmental disturbances can gradually drive them toward operating limits. A spacecraft may then use thrusters or, where appropriate, magnetic torquers to unload accumulated momentum. The available method depends on the mission and its surroundings."
+      ], sourceUrls: ["https://www.nasa.gov/smallsat-institute/sst-soa/guidance-navigation-and-control/"]
+    },
+    {
+      id: "thrusters", heading: "A force away from the center can produce a turn",
+      paragraphs: [
+        "A thruster's placement and direction determine whether its firing mainly changes the spacecraft's motion, rotates it, or does both. Pairs or groups of thrusters can be arranged to control different rotational directions. An off-center force can provide the torque needed to turn the vehicle.",
+        "Unlike reaction wheels, conventional thrusters consume propellant. That makes the choice of actuator an engineering trade-off involving precision, disturbance, hardware reliability, and available resources. Deep-space probes, Earth-orbiting satellites, and crewed vehicles do not all need or use an identical arrangement."
+      ], sourceUrls: ["https://www.esa.int/articles/about-us/directorates/science/anatomy-of-a-spacecraft","https://www.nasa.gov/smallsat-institute/sst-soa/guidance-navigation-and-control/"]
+    },
+    {
+      id: "feedback", heading: "Sensors tell the control system whether the turn worked",
+      paragraphs: [
+        "A commanded orientation is not enough on its own. Gyroscopes, star trackers, Sun sensors, and other instruments help estimate the actual attitude. Control software compares the measured state with the desired one and commands corrections through the available actuators.",
+        "Pointing also matters after a maneuver is complete. Antennas may need Earth in view, instruments may require a stable target, and power systems may need suitable sunlight. A spacecraft can therefore keep making small attitude corrections while coasting along an orbit with its main engine off."
+      ], sourceUrls: ["https://www.esa.int/articles/control-systems"]
+    }
+  ],
+  "can-a-helicopter-fly-on-the-moon": [
+    {
+      id: "short-answer", heading: "Spinning blades cannot make ordinary lift in a near-vacuum",
+      paragraphs: [
+        "A conventional helicopter could not fly on the Moon because there is essentially no atmosphere for its rotor blades to accelerate. The Moon's lower gravity helps reduce weight, but it does not supply the missing air. A vehicle could hop using rocket thrust, but that would not be helicopter flight.",
+        "The Moon does have an extremely tenuous exosphere, so saying absolutely no gas exists is imprecise. Its gas is far too sparse to function like the atmosphere an aerodynamic rotor needs. The useful distinction is between detecting particles and having a medium that can support practical flight."
+      ], sourceUrls: ["https://science.nasa.gov/moon/facts/"]
+    },
+    {
+      id: "lift", heading: "A rotor needs something outside the vehicle to push",
+      paragraphs: [
+        "Helicopter blades are rotating airfoils. They interact with surrounding gas and accelerate it, producing forces that can support the aircraft. Rotating the same blades in a vacuum still uses energy, but it does not create the normal aerodynamic force available in a substantial atmosphere.",
+        "NASA's Ingenuity team faced a less extreme version of this problem on Mars. Very thin air meant that ordinary Earth-style proportions and rotor operation would not be enough. Designing for an atmosphere's density is fundamental, not a minor adjustment after the vehicle has been built."
+      ], sourceUrls: ["https://science.nasa.gov/resource/nasas-ingenuity-mars-helicopter-the-first-aircraft-on-mars/"]
+    },
+    {
+      id: "mars-comparison", heading: "Mars has little air, but little is different from effectively none",
+      paragraphs: [
+        "Ingenuity demonstrated powered, controlled flight on Mars in 2021. Its low mass and large, rapidly turning rotors were engineered for an atmosphere less than one percent as dense as Earth's near the surface. Mars also has lower gravity, reducing the force needed to support the vehicle.",
+        "That success does not establish that rotors work on every world. The Moon lacks the usable atmospheric medium that made the Mars flights possible. Comparing only gravity, or only how fast the blades spin, leaves out the interaction that actually generates lift."
+      ], sourceUrls: ["https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/"]
+    },
+    {
+      id: "different-vehicles", heading: "A lunar flying vehicle would need another propulsion principle",
+      paragraphs: [
+        "Rockets carry propellant and expel material, so they can operate without drawing on surrounding air. A lunar lander or hopping vehicle can use that principle to leave the surface. Its fuel budget, exhaust interaction with the ground, and landing control are different problems from rotorcraft engineering.",
+        "When a concept image shows a hovering lunar machine, look for the stated propulsion system. Fans and rotors need an atmosphere; a rocket plume indicates a different mechanism. A familiar aircraft silhouette does not establish that familiar aerodynamics would work at the destination."
+      ], sourceUrls: ["https://science.nasa.gov/moon/facts/","https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/","https://science.nasa.gov/resource/nasas-ingenuity-mars-helicopter-the-first-aircraft-on-mars/"]
+    }
+  ],
   "what-is-a-light-echo": [
     {
       id: "short-answer", heading: "An old flash can reach us later by a longer route",
