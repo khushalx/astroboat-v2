@@ -2,6 +2,306 @@ import type { Guide } from "@/lib/guides";
 
 // Editorial copy lives separately from routing, tags, and publication metadata.
 export const guideSections: Record<string, Guide["sections"]> = {
+  "how-did-the-moon-form": [
+    {
+      id: "short-answer", heading: "A giant impact is the leading explanation",
+      paragraphs: [
+        "The leading explanation for the Moon's origin is a giant impact: early in solar system history, a Mars-sized body often called Theia collided with the young Earth. Debris from that collision is thought to have gathered in orbit and coalesced into the Moon.",
+        "Ideas that Earth simply captured a passing body or that the Moon formed separately alongside Earth fell out of favor as lunar samples arrived. The Moon is not a stray world caught by gravity; its history is closely tied to Earth's."
+      ], sourceUrls: ["https://science.nasa.gov/moon/formation/","https://science.nasa.gov/moon/facts/"]
+    },
+    {
+      id: "apollo-evidence", heading: "Apollo rocks connected lunar origins to a violent event",
+      paragraphs: [
+        "Apollo missions returned hundreds of kilograms of lunar samples. Their ages showed the Moon formed early, and their chemistry indicated it had once been largely molten. A global magma ocean fits the aftermath of a high-energy impact rather than a gentle capture.",
+        "Moon and Earth rocks also share strikingly similar isotopic signatures. That closeness is a key clue: much of the Moon's material appears to come from Earth or from an impactor with a similar composition, complicating simple versions of the impact story."
+      ], sourceUrls: ["https://science.nasa.gov/moon/formation/","https://science.nasa.gov/moon/facts/"]
+    },
+    {
+      id: "debris-to-moon", heading: "Debris first orbited Earth, then cooled and assembled",
+      paragraphs: [
+        "Simulations suggest molten and vaporized rock was thrown into orbit. Over time, material beyond a critical distance could clump under gravity while tidal forces kept the inner region from simply falling back. The growing Moon was initially hot and likely covered by a magma ocean.",
+        "Newer simulations explore whether the Moon assembled in mere hours or more gradually over months or years. One computer model does not settle the question. Future samples from different lunar regions can test which impact conditions match the Moon's composition and orbit."
+      ], sourceUrls: ["https://www.nasa.gov/feature/ames/lunar-origins-simulations","https://science.nasa.gov/moon/formation/"]
+    },
+    {
+      id: "open-questions", heading: "The outline is strong, but important details remain under study",
+      paragraphs: [
+        "The giant impact idea explains the Moon's large size relative to Earth, its early melting, and its orbital relationship. Yet the impactor's exact size, the collision angle, and how so much Earth-like material ended up in the Moon are still researched.",
+        "That uncertainty is normal in planetary science. The Moon's formation is reconstructed from samples, orbital dynamics, and simulations rather than observed directly. The concise answer is a giant impact, followed by a careful qualification about how the details are still being worked out."
+      ], sourceUrls: ["https://www.nasa.gov/feature/ames/lunar-origins-simulations","https://science.nasa.gov/moon/facts/"]
+    }
+  ],
+  "what-is-the-asteroid-belt": [
+    {
+      id: "short-answer", heading: "A broad ring of rocky leftovers between Mars and Jupiter",
+      paragraphs: [
+        "The main asteroid belt is a doughnut-shaped region between the orbits of Mars and Jupiter where most known asteroids orbit the Sun. It is not a dense wall of rock: the total mass of all asteroids combined is less than that of Earth's Moon.",
+        "The belt contains millions of bodies, from dust and pebbles to the dwarf planet Ceres. Most are irregular, cratered, and airless. Despite the crowded look in illustrations, individual asteroids are separated by vast stretches of empty space."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/asteroids/facts/","https://science.nasa.gov/solar-system/10-things-whats-that-space-rock/"]
+    },
+    {
+      id: "formation", heading: "Jupiter's gravity kept a planet from forming there",
+      paragraphs: [
+        "Early in solar system history, the region held material similar to what built the inner planets. Models indicate that Jupiter's gravitational influence stirred the growing bodies, preventing them from assembling into a full planet and causing collisions that fragmented them.",
+        "The asteroids are therefore remnants, not debris from an exploded planet. Many have stayed relatively primitive, preserving chemical clues about the early solar system. Some were heated enough to melt and separate into metal cores and rocky crusts."
+      ], sourceUrls: ["https://science.nasa.gov/resource/fact-sheet-dawn-to-the-asteroid-belt/","https://science.nasa.gov/solar-system/asteroids/facts/"]
+    },
+    {
+      id: "not-crowded", heading: "Asteroids are far apart and mostly follow orderly orbits",
+      paragraphs: [
+        "Pioneer 10 became the first spacecraft to pass through the belt in the early 1970s, recording fewer meteoroid hits than expected. NASA's Dawn mission later orbited Vesta and Ceres. The belt is a region missions traverse, not an impenetrable boundary.",
+        "The belt also has structure. Gaps called Kirkwood gaps correspond to orbital resonances with Jupiter, and the population includes darker carbon-rich and brighter silicate-rich bodies. Collisions and planetary encounters can alter orbits and send fragments elsewhere."
+      ], sourceUrls: ["https://science.nasa.gov/missions/pioneer/pioneer-11/10-things-about-pioneer-spacecraft/","https://science.nasa.gov/resource/fact-sheet-dawn-to-the-asteroid-belt/","https://science.nasa.gov/solar-system/asteroids/facts/"]
+    },
+    {
+      id: "beyond-belt", heading: "The main belt is only one part of the small-body population",
+      paragraphs: [
+        "Other asteroids include near-Earth objects and the Trojan swarms that share Jupiter's orbit. Comets and icy bodies in the Kuiper Belt occupy different regions and contain different materials. The main belt is not a boundary or a barrier at the edge of the inner solar system.",
+        "The belt matters because it preserves evidence of planet formation and may have delivered water and organic compounds to early Earth. Its gaps and families of fragments also record collisions that reshaped the population over billions of years."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/10-things-whats-that-space-rock/","https://science.nasa.gov/solar-system/asteroids/facts/"]
+    }
+  ],
+  "what-are-jupiter-trojan-asteroids": [
+    {
+      id: "short-answer", heading: "They share Jupiter's orbit without orbiting Jupiter",
+      paragraphs: [
+        "Jupiter's Trojan asteroids are small bodies traveling around the Sun on roughly the same orbit as Jupiter. They cluster in two swarms, one leading Jupiter and one following it, around special gravitational locations called L4 and L5 Lagrange points.",
+        "They are not moons of Jupiter and are generally far from the planet. The name comes from the Trojan War because many members are named after mythological heroes. They are one of the most numerous asteroid groups, thought to be comparable in number to the main belt."
+      ], sourceUrls: ["https://science.nasa.gov/mission/lucy/mission-overview/","https://science.nasa.gov/mission/lucy/frequently-asked-questions/","https://science.nasa.gov/solar-system/asteroids/facts/"]
+    },
+    {
+      id: "lagrange", heading: "Lagrange points provide a gravitational balance",
+      paragraphs: [
+        "A Lagrange point is a position where the combined gravity of the Sun and a planet and the motion of a small body keep it in a relatively stable location with respect to both. Jupiter's L4 and L5 points sit about 60 degrees ahead of and behind Jupiter in its orbit.",
+        "The balance is not a permanent parking space with no motion. Trojan asteroids follow looping paths around those points and can be nudged by other planets. Still, many orbits remain stable over very long timescales, which is why large swarms persist."
+      ], sourceUrls: ["https://science.nasa.gov/mission/lucy/frequently-asked-questions/","https://science.nasa.gov/solar-system/asteroids/facts/"]
+    },
+    {
+      id: "origins", heading: "Their mixed compositions point to a scattered origin",
+      paragraphs: [
+        "Scientists once thought Trojans formed near Jupiter's present orbit. Surveys now show a surprising range of surface colors and compositions, suggesting the bodies originated in different parts of the outer solar system before becoming trapped.",
+        "Models propose that gravitational scattering by the giant planets, especially during an early period of instability, moved them into their current positions. If so, they preserve samples from several regions where the outer planets formed."
+      ], sourceUrls: ["https://science.nasa.gov/mission/lucy/frequently-asked-questions/","https://science.nasa.gov/mission/lucy/science/"]
+    },
+    {
+      id: "lucy", heading: "NASA's Lucy mission is their first dedicated explorer",
+      paragraphs: [
+        "Lucy launched in October 2021 on a 12-year journey to fly past main-belt asteroids and eight Trojan targets, including three asteroid moons. Its first Trojan encounters are planned for 2027 and 2028, followed by Patroclus and Menoetius in 2033.",
+        "The spacecraft will map shapes, crater patterns, colors, and compositions with cameras and spectrometers, and use radio tracking to estimate masses. Because these bodies are thought to be primitive leftovers, they can test ideas about how the solar system's outer planets formed."
+      ], sourceUrls: ["https://science.nasa.gov/mission/lucy/mission-overview/","https://science.nasa.gov/mission/lucy/frequently-asked-questions/"]
+    }
+  ],
+  "what-is-a-quasar": [
+    {
+      id: "short-answer", heading: "A galaxy's extremely bright active core",
+      paragraphs: [
+        "A quasar is an extremely luminous active galactic nucleus: the central region of a galaxy where a supermassive black hole is pulling in gas and dust. The glowing accretion disk and sometimes powerful jets can outshine all the stars in the host galaxy combined.",
+        "The name comes from quasi-stellar radio source, because early surveys found starlike points of light. Later observations showed they sit in galaxies billions of light-years away. A quasar looks small not because it is a single star, but because its power source occupies a tiny region."
+      ], sourceUrls: ["https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-quasars","https://science.nasa.gov/universe/galaxies/types"]
+    },
+    {
+      id: "power-source", heading: "Gravity and friction heat infalling material",
+      paragraphs: [
+        "Matter falling toward a black hole usually has angular momentum, so it settles into a rotating disk rather than dropping straight in. Compression and friction heat the disk to millions of degrees, making it glow across infrared, visible, ultraviolet, and X-ray wavelengths.",
+        "The black hole itself emits no light, so the brilliance comes from its surroundings. Magnetic processes also launch jets of particles at near light speed in some systems. Quasars are not stars powered by fusion; their energy comes from gravity and accretion."
+      ], sourceUrls: ["https://science.nasa.gov/universe/galaxies/types","https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-quasars"]
+    },
+    {
+      id: "how-found", heading: "Distant, variable, and sometimes surprisingly early",
+      paragraphs: [
+        "Quasars were recognized in the 1960s when objects resembling stars showed large redshifts and unusual spectra. More than a million have since been identified. The nearest, Markarian 231, lies hundreds of millions of light-years away; many are far more distant.",
+        "Because light takes time to travel, distant quasars are seen as they were in the early universe. Surveys have found bright examples from within about a billion years of the Big Bang, raising questions about how their black holes grew so fast."
+      ], sourceUrls: ["https://science.nasa.gov/universe/galaxies/types","https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-quasars"]
+    },
+    {
+      id: "galaxy", heading: "Quasars shape their host galaxies and eventually quiet down",
+      paragraphs: [
+        "Powerful quasar winds and jets can push gas out of a galaxy, limiting the raw material available for new stars. That feedback helps explain why giant galaxies stop growing quickly and why quasar activity appears episodic.",
+        "A quasar phase is thought to last perhaps millions of years, brief compared with a galaxy's lifetime. When the fuel supply drops, the bright core fades and the galaxy becomes quiet. The Milky Way is not currently active, though its central black hole remains."
+      ], sourceUrls: ["https://science.nasa.gov/mission/webb/science-overview/science-explainers/what-are-active-galactic-nuclei","https://science.nasa.gov/universe/galaxies/types"]
+    }
+  ],
+  "why-is-jupiters-great-red-spot-shrinking": [
+    {
+      id: "short-answer", heading: "The storm has been shrinking for well over a century",
+      paragraphs: [
+        "Jupiter's Great Red Spot is a giant anticyclonic storm in the planet's southern hemisphere. Long-term observations show its size has been decreasing: a storm once large enough to swallow several Earths is now only somewhat wider than Earth.",
+        "The shrinking is measured mainly along its long axis. Historical records and spacecraft images track a clear contraction, but the storm is not simply fading away. It remains one of the most powerful storms in the solar system and can still change shape from year to year."
+      ], sourceUrls: ["https://science.nasa.gov/missions/hubble/nasas-hubble-shows-jupiters-great-red-spot-is-smaller-than-ever-measured","https://science.nasa.gov/missions/hubble/nasas-hubble-watches-jupiters-great-red-spot-behave-like-a-stress-ball/"]
+    },
+    {
+      id: "history", heading: "Measurements track a long, uneven decline",
+      paragraphs: [
+        "Historical observations from the late 1800s measured the spot as large as 25,500 miles across, and Voyager flybys in 1979 measured about 14,500 miles. Hubble observations in 1995 and 2009 found smaller dimensions, and by 2014 its width had dropped to roughly 10,250 miles.",
+        "The decline has not been perfectly steady, and the spot's shape has shifted. In 2018 researchers reported that it had grown taller as it shrank, like a spinning skater becoming a taller column. The historical record also hints at earlier periods of growth."
+      ], sourceUrls: ["https://science.nasa.gov/missions/hubble/nasas-hubble-shows-jupiters-great-red-spot-is-smaller-than-ever-measured","https://science.nasa.gov/missions/hubble-space-telescope/jupiters-great-red-spot-getting-taller-as-it-shrinks-nasa-team-finds"]
+    },
+    {
+      id: "dynamics", heading: "Small eddies and surrounding winds shape the storm",
+      paragraphs: [
+        "The Great Red Spot sits between powerful jet streams that keep it at roughly the same latitude. Hubble images show small eddies feeding into its edge, and researchers have suggested those eddies may alter its internal energy and momentum, though the cause of the contraction is not settled.",
+        "Juno measurements revealed that the storm's roots extend deep into Jupiter's atmosphere, more than 120 miles below the cloud tops. A storm that looks like a flat spot in ordinary images is actually a three-dimensional circulation, which matters when estimating how its size can change."
+      ], sourceUrls: ["https://science.nasa.gov/missions/hubble/nasas-hubble-shows-jupiters-great-red-spot-is-smaller-than-ever-measured","https://science.nasa.gov/photojournal/a-storm-of-change"]
+    },
+    {
+      id: "future", heading: "Hubble sees a wobble, but the long-term fate is uncertain",
+      paragraphs: [
+        "A 2024 Hubble sequence spanning about 90 days showed the Great Red Spot oscillating like a stress ball, changing shape over a roughly 90-day cycle. The cause of that wobble is unknown, and the observation covers only one cycle.",
+        "Researchers expect the storm may eventually stabilize at a smaller, rounder size rather than shrink forever, but they cannot yet be certain. Whether Earth's most famous Jovian storm will persist for decades or disappear altogether remains an open question."
+      ], sourceUrls: ["https://science.nasa.gov/missions/hubble/nasas-hubble-watches-jupiters-great-red-spot-behave-like-a-stress-ball/","https://science.nasa.gov/missions/hubble-space-telescope/jupiters-great-red-spot-getting-taller-as-it-shrinks-nasa-team-finds"]
+    }
+  ],
+  "how-do-astronauts-eat-in-space": [
+    {
+      id: "short-answer", heading: "Food is prepared on Earth and packaged for microgravity",
+      paragraphs: [
+        "Astronauts eat familiar foods prepared and stabilized on Earth, packaged so they can be stored without normal refrigeration and handled in microgravity. Rehydratable items receive water from a dispenser, thermostabilized meals are heated, and some foods are eaten in natural form.",
+        "There is no ordinary cooking: preparation mostly means adding water, warming a pouch, or opening a ready-to-eat item. Crews choose from a menu of more than 200 items on the International Space Station, including international dishes, and can add some personal favorites."
+      ], sourceUrls: ["https://www.nasa.gov/history/space-station-20th-food-on-iss/","https://www.nasa.gov/ochmo/food-in-space/","https://www.nasa.gov/wp-content/uploads/2024/10/2024-space-nutrition-2nd-edition-2024.pdf"]
+    },
+    {
+      id: "packaging", heading: "Packaging keeps food from floating and crumbs from escaping",
+      paragraphs: [
+        "In microgravity a loose sandwich or a cloud of crumbs does not fall onto a plate. Packaging is designed to keep food contained, and foods that shed crumbs are avoided because floating particles can irritate eyes, foul equipment, or clog ventilation systems.",
+        "Many packages have fasteners so they can be attached to a tray, wall, or galley surface. The tray acts like a dinner plate and holds several pouches at once. Foods are eaten from their packages with ordinary utensils, and empty wrappers are compressed to save limited trash space."
+      ], sourceUrls: ["https://www.nasa.gov/wp-content/uploads/2024/10/2024-space-nutrition-2nd-edition-2024.pdf","https://www.nasa.gov/directorates/esdmd/hhp/space-food-systems/"]
+    },
+    {
+      id: "water-heat", heading: "Water and heat come from dedicated galley equipment",
+      paragraphs: [
+        "Rehydration happens by injecting measured water into a pouch through a valve, and the food waits briefly to absorb it. A compact food warmer heats pouches, while a small chiller can cool drinks. The galley hardware and packaging are matched so meals can be prepared without free-floating liquid.",
+        "Water is a precious resource, so even the water used to rehydrate food is managed carefully. The potable water dispenser and warming equipment on the space station also serve the same role on Orion for shorter Artemis missions, adapted to the spacecraft's layout."
+      ], sourceUrls: ["https://www.nasa.gov/ochmo/food-in-space/","https://www.nasa.gov/wp-content/uploads/2024/10/2024-space-nutrition-2nd-edition-2024.pdf"]
+    },
+    {
+      id: "fresh-food", heading: "Fresh produce is rare and meals are also social",
+      paragraphs: [
+        "Most station food must remain shelf-stable for months at ambient temperature. Fresh fruit and vegetables arrive with visiting cargo vehicles and are eaten quickly, making them a welcome treat. Limited cold storage exists, but it is small compared with a home refrigerator.",
+        "Meals are not only fuel. NASA notes that food plays a social and psychological role during a crew's stay, and crews may eat together or share personal favorites. Menus are also designed to provide the vitamins and calories astronauts need for health and performance."
+      ], sourceUrls: ["https://www.nasa.gov/history/space-station-20th-food-on-iss/","https://www.nasa.gov/directorates/esdmd/hhp/space-food-systems/","https://www.nasa.gov/wp-content/uploads/2024/10/2024-space-nutrition-2nd-edition-2024.pdf"]
+    }
+  ],
+  "why-does-earth-have-a-magnetic-field": [
+    {
+      id: "short-answer", heading: "A dynamo in the liquid outer core generates it",
+      paragraphs: [
+        "Earth's magnetic field is generated mainly by the geodynamo: the motion of molten, electrically conducting iron in the planet's liquid outer core. Heat escaping from the deep interior drives convection, and Earth's rotation helps organize the flow into circulating currents.",
+        "Those currents produce a magnetic field that reaches far into space, forming the magnetosphere. A bar magnet is a useful analogy for its shape, but Earth does not contain one giant permanent magnet. The high temperatures in the core would erase ordinary magnetization."
+      ], sourceUrls: ["https://science.nasa.gov/earth/earths-magnetosphere-protecting-our-planet-from-harmful-space-energy","https://www.nasa.gov/magnetosphere"]
+    },
+    {
+      id: "field-shape", heading: "The solar wind bends the field into a comet-like bubble",
+      paragraphs: [
+        "Without the solar wind, Earth's magnetic field would be more nearly symmetrical. Instead the stream of charged particles from the Sun compresses the sunward side to roughly 6 to 10 Earth radii and stretches the nightside into a long magnetotail.",
+        "That cavity is called the magnetosphere. It is not a solid shield: charged particles can be trapped in the Van Allen belts, and magnetic reconnection can open temporary pathways. The shape and strength change with solar conditions, which is the basis of space weather."
+      ], sourceUrls: ["https://www.nasa.gov/magnetosphere","https://science.nasa.gov/earth/earths-magnetosphere-protecting-our-planet-from-harmful-space-energy"]
+    },
+    {
+      id: "shield", heading: "The magnetosphere helps protect the atmosphere and surface",
+      paragraphs: [
+        "The magnetic field deflects much of the solar wind and cosmic particle radiation and reduces atmospheric erosion over geological time. This protection is one reason Earth remains habitable while Mars, which lost its global magnetic field long ago, has a much thinner atmosphere.",
+        "The shield is not perfect. Some solar particles reach the upper atmosphere, and geomagnetic storms can disrupt satellites, navigation signals, and power grids. The same disturbances produce auroras as particles excite gases near the magnetic poles."
+      ], sourceUrls: ["https://science.nasa.gov/science-research/planetary-science/earths-magnetosphere","https://science.nasa.gov/earth/earths-magnetosphere-protecting-our-planet-from-harmful-space-energy"]
+    },
+    {
+      id: "changes", heading: "The field shifts and has reversed many times",
+      paragraphs: [
+        "The geodynamo is restless, so the field varies in strength and direction. The magnetic poles wander and Earth's magnetic polarity has flipped many times in its history, on average roughly every few hundred thousand years. The field has never simply switched off during those reversals.",
+        "Compasses follow the field, but magnetic north is not the same as geographic north. Scientists monitor the field with satellites and ground observatories to improve navigation and space weather forecasts and to understand the deep processes that power it."
+      ], sourceUrls: ["https://science.nasa.gov/earth/earths-magnetosphere-protecting-our-planet-from-harmful-space-energy","https://www.nasa.gov/magnetosphere"]
+    }
+  ],
+  "does-earth-have-a-second-moon": [
+    {
+      id: "short-answer", heading: "No, Earth has one natural moon, but it has temporary companions",
+      paragraphs: [
+        "Earth has one large natural satellite, the Moon. Small near-Earth asteroids sometimes travel on orbits close to Earth's and appear to loop around us from our viewpoint, earning nicknames like mini-moon or quasi-moon. They do not become a permanent second Moon.",
+        "These objects are much smaller than the Moon, often only meters to tens of meters across. Their gravity is far too weak to capture them into a long-lived orbit around Earth. Instead, they remain in orbit around the Sun, with paths that nearly match Earth's."
+      ], sourceUrls: ["https://science.nasa.gov/moon/facts/","https://www.nasa.gov/wp-content/uploads/2019/03/2016_ho3-a-quasi-moon-for-earth.pdf","https://science.nasa.gov/photojournal/asteroid-2024-pt5s-orbit-around-the-sun-animation"]
+    },
+    {
+      id: "quasi-moon", heading: "A quasi-moon is a viewpoint effect, not an Earth satellite",
+      paragraphs: [
+        "Kamo'oalewa, also cataloged 2016 HO3, is a well-known quasi-satellite. From Earth it appears to circle us, but it actually orbits the Sun on a path very close to Earth's. Its distance from Earth varies widely, from about 14 million to 40 million kilometers.",
+        "The looping motion is what you get when two objects orbit the Sun at similar periods. Earth's gravity does not hold Kamo'oalewa in a closed orbit, and the asteroid never comes close enough to become an ordinary moon. It is better described as a co-orbital companion."
+      ], sourceUrls: ["https://www.nasa.gov/wp-content/uploads/2019/03/2016_ho3-a-quasi-moon-for-earth.pdf"]
+    },
+    {
+      id: "2024-pt5", heading: "2024 PT5 lingered nearby but was never captured",
+      paragraphs: [
+        "In 2024, asteroid 2024 PT5 drew attention when calculations showed it would remain near Earth for months. NASA described it as a small visitor on a similar solar orbit, not an object captured by Earth's gravity. Its path did not complete a revolution around Earth.",
+        "The object is roughly 10 meters wide and was later found to have a spectrum resembling lunar material. Researchers think it may be a piece of the Moon ejected by a large impact thousands of years ago, though it is not a new moon orbiting Earth today."
+      ], sourceUrls: ["https://science.nasa.gov/photojournal/asteroid-2024-pt5s-orbit-around-the-sun-animation","https://www.nasa.gov/science-research/planetary-science/study-finds-earths-small-asteroid-visitor-likely-chunk-of-moon-rock"]
+    },
+    {
+      id: "why-it-matters", heading: "Small visitors are useful targets for science",
+      paragraphs: [
+        "Temporary companions are hard to detect because they are faint and small. Discoveries like Kamo'oalewa and 2024 PT5 help astronomers understand near-Earth object populations, including where some of that material comes from.",
+        "The Moon remains Earth's only substantial natural satellite. Small asteroids passing on similar orbits are fascinating nearby neighbors, but they do not replace it or give us a second moon to see in the sky."
+      ], sourceUrls: ["https://www.nasa.gov/science-research/planetary-science/study-finds-earths-small-asteroid-visitor-likely-chunk-of-moon-rock","https://science.nasa.gov/moon/facts/"]
+    }
+  ],
+  "how-many-galaxies-are-there": [
+    {
+      id: "short-answer", heading: "At least hundreds of billions, and likely far more",
+      paragraphs: [
+        "There is no exact count, but the observable universe is estimated to contain at least hundreds of billions of galaxies, and some analyses suggest over a trillion. Only a tiny fraction are bright enough and close enough for telescopes to see individually.",
+        "The number is not like counting apples in a basket. Astronomers observe selected patches of sky, count galaxies at different distances, and use models to extrapolate to the whole observable universe. Different methods and assumptions give different totals."
+      ], sourceUrls: ["https://science.nasa.gov/exoplanets/what-is-the-universe","https://science.nasa.gov/missions/hubble/hubble-reveals-observable-universe-contains-10-times-more-galaxies-than-previously-thought"]
+    },
+    {
+      id: "deep-fields", heading: "Deep-field images reveal galaxies in a tiny patch of sky",
+      paragraphs: [
+        "The Hubble Legacy Field combines nearly 7,500 exposures collected over 16 years and contains roughly 265,000 galaxies. Its view covers almost the width of the full Moon and reaches back to within about 500 million years of the Big Bang.",
+        "Each deep field is a narrow keyhole. Because the universe looks broadly similar in all directions on large scales, astronomers use those counts to estimate how many galaxies exist across the full sky, after correcting for the small area covered."
+      ], sourceUrls: ["https://science.nasa.gov/asset/hubble/hubble-legacy-field","https://science.nasa.gov/missions/hubble/hubble-reveals-observable-universe-contains-10-times-more-galaxies-than-previously-thought"]
+    },
+    {
+      id: "hidden", heading: "Most galaxies are small and faint",
+      paragraphs: [
+        "A 2016 Hubble-led analysis concluded that the observable universe holds at least ten times more galaxies than an earlier estimate of about 200 billion. It inferred many additional faint galaxies that telescopes could not detect individually, especially in the early universe.",
+        "Those early galaxies were smaller and more numerous than modern galaxies. Over cosmic time, gravity pulled them together in mergers, reducing the total count while building larger galaxies. Counting galaxies in different eras therefore measures both growth and evolution."
+      ], sourceUrls: ["https://science.nasa.gov/missions/hubble/hubble-reveals-observable-universe-contains-10-times-more-galaxies-than-previously-thought"]
+    },
+    {
+      id: "limits", heading: "What counts as a galaxy, and what lies beyond?",
+      paragraphs: [
+        "Estimates depend on the smallest, faintest objects included and on what is called the observable universe. That boundary is set by how far light has traveled since the early universe, not by the edge of everything that exists. There may be far more galaxies beyond what we can see.",
+        "Future telescopes, including Webb and new wide-field surveys, will refine the census by finding fainter galaxies and measuring their distances. The honest answer is not one fixed number: it is a scientific estimate that improves as instruments and models improve."
+      ], sourceUrls: ["https://science.nasa.gov/exoplanets/what-is-the-universe","https://science.nasa.gov/asset/hubble/hubble-legacy-field"]
+    }
+  ],
+  "how-to-find-the-big-dipper": [
+    {
+      id: "short-answer", heading: "Look north for seven bright stars in a ladle shape",
+      paragraphs: [
+        "The Big Dipper is an asterism made of seven bright stars in the constellation Ursa Major, the Great Bear. Its four stars form the bowl and three form the handle. In the Northern Hemisphere it circles the North Star and is familiar for much of the year.",
+        "It is not a separate official constellation. Depending on your latitude and the date, it may ride high overhead, hang low near the northern horizon, or dip below it. From far southern latitudes it can be hidden entirely, so the dipper is mainly a northern-sky landmark."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/skywatching/what-are-asterisms","https://science.nasa.gov/image-article/apod-2013-april-21-the-big-dipper"]
+    },
+    {
+      id: "find-it", heading: "Face north and use a chart if the pattern is unfamiliar",
+      paragraphs: [
+        "The seven stars are bright enough to survive moderate light pollution, though a dark site reveals more nearby stars. As Earth rotates, the dipper appears to wheel around the northern sky, so its bowl may stand upright, lie sideways, or hang upside down at different hours.",
+        "Its orientation also changes through the year as Earth orbits the Sun. If you cannot identify it at first, a star chart or app set to your date and latitude will show where the dipper sits above your horizon and which way the handle points."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/skywatching/what-is-the-north-star-and-how-do-you-find-it","https://science.nasa.gov/solar-system/skywatching/what-are-asterisms"]
+    },
+    {
+      id: "pointers", heading: "Use the pointer stars to find Polaris",
+      paragraphs: [
+        "The two stars at the outer edge of the bowl, Merak and Dubhe, point toward Polaris. Draw an imaginary line from Merak through Dubhe and extend it about five times their separation to reach the North Star, which is the tip of the Little Dipper's handle.",
+        "Polaris marks true north closely, not exactly, and its height above the horizon approximates your latitude in the Northern Hemisphere. The rest of the northern sky appears to turn around it, so the Big Dipper's orientation changes while Polaris stays nearly fixed."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/skywatching/what-is-the-north-star-and-how-do-you-find-it","https://science.nasa.gov/solar-system/skywatching/what-are-asterisms"]
+    },
+    {
+      id: "mizar", heading: "Look closely at the handle for a double star",
+      paragraphs: [
+        "The middle star of the handle is Mizar, with the fainter star Alcor close beside it. Many people can see the pair without optical aid; binoculars separate them easily. Mizar is itself a multiple-star system, making this modest-looking point a richer target than it appears.",
+        "The dipper also serves as a signpost to other sky objects, from bright stars to distant galaxies. Its pattern will not last forever: the stars move slowly, and over tens of thousands of years the familiar shape will gradually distort."
+      ], sourceUrls: ["https://science.nasa.gov/resource/whats-up-april-2022","https://science.nasa.gov/image-article/apod-2013-april-21-the-big-dipper"]
+    }
+  ],
   "why-do-stars-become-red-giants": [
     {
       id: "short-answer", heading: "A contracting core can drive an expanding outer envelope",

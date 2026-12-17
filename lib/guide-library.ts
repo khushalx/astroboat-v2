@@ -5,6 +5,182 @@ type GuideEntry = Pick<Guide, "slug" | "title" | "description" | "publishedAt" |
 
 const entries: GuideEntry[] = [
   {
+    slug: "how-did-the-moon-form", publishedAt: "2026-12-17",
+    title: "How Did the Moon Form?",
+    description: "Apollo samples point to a giant impact between early Earth and a Mars-sized body. Learn how the debris became the Moon and why key details remain debated.",
+    category: "Moon", tags: ["Moon formation","Giant impact","Theia","Apollo samples"],
+    sources: [
+      { label: "NASA: Moon formation", url: "https://science.nasa.gov/moon/formation/" },
+      { label: "NASA: A fast collision simulation for lunar origins", url: "https://www.nasa.gov/feature/ames/lunar-origins-simulations" },
+      { label: "NASA: Moon facts", url: "https://science.nasa.gov/moon/facts/" }
+    ],
+    relatedPaths: [
+      { label: "Why Does the Moon's Far Side Look Different?", href: "/guides/why-is-the-moons-far-side-different" },
+      { label: "Read the Moon's Dark Plains and Bright Highlands", href: "/guides/lunar-maria-and-highlands" },
+      { label: "Why Is the Moon Moving Away From Earth?", href: "/guides/why-is-the-moon-moving-away" },
+      { label: "Is There Water on the Moon?", href: "/guides/is-there-water-on-the-moon" }
+    ]
+  },
+  {
+    slug: "what-is-the-asteroid-belt", publishedAt: "2026-12-17",
+    title: "What Is the Asteroid Belt?",
+    description: "The main asteroid belt lies between Mars and Jupiter, but it is mostly empty space. Learn what the belt contains, how it formed, and why it is not a dense barrier.",
+    category: "Asteroids", tags: ["Asteroid belt","Main belt","Ceres","Solar system formation"],
+    sources: [
+      { label: "NASA: Asteroid facts and classifications", url: "https://science.nasa.gov/solar-system/asteroids/facts/" },
+      { label: "NASA: What's That Space Rock?", url: "https://science.nasa.gov/solar-system/10-things-whats-that-space-rock/" },
+      { label: "NASA: Fact sheet on the Dawn mission to the asteroid belt", url: "https://science.nasa.gov/resource/fact-sheet-dawn-to-the-asteroid-belt/" },
+      { label: "NASA: Pioneer 10 and the first crossing of the asteroid belt", url: "https://science.nasa.gov/missions/pioneer/pioneer-11/10-things-about-pioneer-spacecraft/" }
+    ],
+    relatedPaths: [
+      { label: "What Are Jupiter's Trojan Asteroids?", href: "/guides/what-are-jupiter-trojan-asteroids" },
+      { label: "Asteroid, Comet, Meteor, or Meteorite?", href: "/guides/asteroids-comets-and-meteorites" },
+      { label: "Why Do Some Asteroids Have Moons?", href: "/guides/why-do-some-asteroids-have-moons" },
+      { label: "What Is the Kuiper Belt Beyond Neptune?", href: "/guides/what-is-the-kuiper-belt" }
+    ]
+  },
+  {
+    slug: "what-are-jupiter-trojan-asteroids", publishedAt: "2026-12-17",
+    title: "What Are Jupiter's Trojan Asteroids?",
+    description: "Jupiter's Trojan asteroids share the giant planet's orbit in two swarms around Lagrange points. Learn how they stay trapped and what NASA's Lucy will reveal.",
+    category: "Asteroids", tags: ["Trojan asteroids","Jupiter","Lagrange points","Lucy mission"],
+    sources: [
+      { label: "NASA: Lucy mission overview", url: "https://science.nasa.gov/mission/lucy/mission-overview/" },
+      { label: "NASA: Lucy mission frequently asked questions", url: "https://science.nasa.gov/mission/lucy/frequently-asked-questions/" },
+      { label: "NASA: Lucy science goals", url: "https://science.nasa.gov/mission/lucy/science/" },
+      { label: "NASA: Asteroid facts and classifications", url: "https://science.nasa.gov/solar-system/asteroids/facts/" }
+    ],
+    relatedPaths: [
+      { label: "What Is the Asteroid Belt?", href: "/guides/what-is-the-asteroid-belt" },
+      { label: "Asteroid, Comet, Meteor, or Meteorite?", href: "/guides/asteroids-comets-and-meteorites" },
+      { label: "Why Do Some Asteroids Have Moons?", href: "/guides/why-do-some-asteroids-have-moons" },
+      { label: "What Is a Contact Binary in the Solar System?", href: "/guides/what-is-a-contact-binary" }
+    ]
+  },
+  {
+    slug: "what-is-a-quasar", publishedAt: "2026-12-17",
+    title: "What Is a Quasar?",
+    description: "A quasar is the brilliant core of a galaxy powered by a supermassive black hole feeding on gas. Learn how accretion disks, jets, and surveys reveal them.",
+    category: "Deep Space", tags: ["Quasars","Active galactic nuclei","Supermassive black holes","Accretion"],
+    sources: [
+      { label: "NASA Hubble: Quasars", url: "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-quasars" },
+      { label: "NASA: Types of galaxies and quasars", url: "https://science.nasa.gov/universe/galaxies/types" },
+      { label: "NASA Webb: What are active galactic nuclei?", url: "https://science.nasa.gov/mission/webb/science-overview/science-explainers/what-are-active-galactic-nuclei" }
+    ],
+    relatedPaths: [
+      { label: "Black Holes: What They Are and How We Find Them", href: "/guides/black-holes-explained" },
+      { label: "How Many Galaxies Are There?", href: "/guides/how-many-galaxies-are-there" },
+      { label: "Galaxies and the Milky Way: Finding Our Place", href: "/guides/galaxies-and-our-milky-way" },
+      { label: "Why Are Some Galaxies Red and Others Blue?", href: "/guides/why-are-galaxies-different-colors" }
+    ]
+  },
+  {
+    slug: "why-is-jupiters-great-red-spot-shrinking", publishedAt: "2026-12-17",
+    title: "Why Is Jupiter's Great Red Spot Shrinking?",
+    description: "Jupiter's Great Red Spot has been contracting for decades even as it wobbles and grows taller. Explore what Hubble and Juno reveal and what may come next.",
+    category: "Solar System", tags: ["Great Red Spot","Jupiter","Hubble","Juno"],
+    sources: [
+      { label: "NASA Hubble: Jupiter's Great Red Spot behaves like a stress ball", url: "https://science.nasa.gov/missions/hubble/nasas-hubble-watches-jupiters-great-red-spot-behave-like-a-stress-ball/" },
+      { label: "NASA Hubble: Jupiter's Great Red Spot is smaller than ever measured", url: "https://science.nasa.gov/missions/hubble/nasas-hubble-shows-jupiters-great-red-spot-is-smaller-than-ever-measured" },
+      { label: "NASA Hubble: Jupiter's Great Red Spot is getting taller as it shrinks", url: "https://science.nasa.gov/missions/hubble-space-telescope/jupiters-great-red-spot-getting-taller-as-it-shrinks-nasa-team-finds" },
+      { label: "NASA: A Storm of Change", url: "https://science.nasa.gov/photojournal/a-storm-of-change" }
+    ],
+    relatedPaths: [
+      { label: "Why Does Jupiter Have Stripes?", href: "/guides/why-does-jupiter-have-stripes" },
+      { label: "Jupiter and Its Moons: Your First Observation", href: "/guides/observing-jupiter-and-its-moons" },
+      { label: "Can You Land on Jupiter? Does It Have a Surface?", href: "/guides/can-you-land-on-jupiter" },
+      { label: "Why Is Saturn's North Pole a Hexagon?", href: "/guides/why-does-saturn-have-a-hexagon" }
+    ]
+  },
+  {
+    slug: "how-do-astronauts-eat-in-space", publishedAt: "2026-12-17",
+    title: "How Do Astronauts Eat in Space?",
+    description: "Space food is packaged to stay put, rehydrate, and avoid floating crumbs. Learn how crews prepare meals, use trays, and get fresh food on the station.",
+    category: "Missions", tags: ["Space food","Eating in space","Food packaging","Astronaut life"],
+    sources: [
+      { label: "NASA: Food in space", url: "https://www.nasa.gov/ochmo/food-in-space/" },
+      { label: "NASA: Space Food Systems", url: "https://www.nasa.gov/directorates/esdmd/hhp/space-food-systems/" },
+      { label: "NASA history: Food on the International Space Station", url: "https://www.nasa.gov/history/space-station-20th-food-on-iss/" },
+      { label: "NASA: Space nutrition and space food", url: "https://www.nasa.gov/wp-content/uploads/2024/10/2024-space-nutrition-2nd-edition-2024.pdf" }
+    ],
+    relatedPaths: [
+      { label: "How Do Astronauts Drink Water in Space?", href: "/guides/how-do-astronauts-drink-water" },
+      { label: "How Do Astronauts Get Oxygen in Space?", href: "/guides/how-do-astronauts-get-oxygen" },
+      { label: "How Do Space Toilets Work Without Gravity?", href: "/guides/how-do-space-toilets-work" },
+      { label: "Can Astronauts Cry in Space?", href: "/guides/can-astronauts-cry-in-space" }
+    ]
+  },
+  {
+    slug: "why-does-earth-have-a-magnetic-field", publishedAt: "2026-12-17",
+    title: "Why Does Earth Have a Magnetic Field?",
+    description: "Earth's magnetic field comes from churning molten iron in its outer core. Learn how the geodynamo works and how the magnetosphere shields the planet.",
+    category: "Space Science", tags: ["Earth's magnetic field","Geodynamo","Magnetosphere","Outer core"],
+    sources: [
+      { label: "NASA: Earth's magnetosphere protects the planet", url: "https://science.nasa.gov/earth/earths-magnetosphere-protecting-our-planet-from-harmful-space-energy" },
+      { label: "NASA: Magnetospheres", url: "https://www.nasa.gov/magnetosphere" },
+      { label: "NASA: Earth's magnetosphere", url: "https://science.nasa.gov/science-research/planetary-science/earths-magnetosphere" }
+    ],
+    relatedPaths: [
+      { label: "Auroras and Space Weather: Why the Sky Glows", href: "/guides/auroras-and-space-weather" },
+      { label: "What Is the Solar Wind?", href: "/guides/what-is-the-solar-wind" },
+      { label: "How Did Mars Lose Most of Its Atmosphere?", href: "/guides/how-did-mars-lose-its-atmosphere" },
+      { label: "Solar Flares and CMEs Are Not the Same Thing", href: "/guides/solar-flares-versus-coronal-mass-ejections" }
+    ]
+  },
+  {
+    slug: "does-earth-have-a-second-moon", publishedAt: "2026-12-17",
+    title: "Does Earth Have a Second Moon?",
+    description: "Earth has one large Moon, but small asteroids sometimes linger nearby as quasi-moons or temporary visitors. Learn what those objects are and are not.",
+    category: "Moon", tags: ["Second moon","Quasi-moon","Near-Earth asteroids","Kamo'oalewa"],
+    sources: [
+      { label: "NASA: 2016 HO3, a quasi-moon for Earth", url: "https://www.nasa.gov/wp-content/uploads/2019/03/2016_ho3-a-quasi-moon-for-earth.pdf" },
+      { label: "NASA: Study finds Earth's small asteroid visitor likely chunk of Moon rock", url: "https://www.nasa.gov/science-research/planetary-science/study-finds-earths-small-asteroid-visitor-likely-chunk-of-moon-rock" },
+      { label: "NASA: Asteroid 2024 PT5's orbit around the Sun", url: "https://science.nasa.gov/photojournal/asteroid-2024-pt5s-orbit-around-the-sun-animation" },
+      { label: "NASA: Moon facts", url: "https://science.nasa.gov/moon/facts/" }
+    ],
+    relatedPaths: [
+      { label: "How Far Away Is the Moon? Distance and Travel Time", href: "/guides/how-far-away-is-the-moon" },
+      { label: "Can Moons Have Moons? Submoons Explained", href: "/guides/can-moons-have-moons" },
+      { label: "What Is a Near-Earth Object?", href: "/guides/what-is-a-near-earth-object" },
+      { label: "Why Do Some Asteroids Have Moons?", href: "/guides/why-do-some-asteroids-have-moons" }
+    ]
+  },
+  {
+    slug: "how-many-galaxies-are-there", publishedAt: "2026-12-17",
+    title: "How Many Galaxies Are There?",
+    description: "The observable universe may contain hundreds of billions or even trillions of galaxies. Learn how deep-field surveys estimate the number and why the answer keeps changing.",
+    category: "Deep Space", tags: ["Galaxies","Observable universe","Hubble deep fields","Galaxy surveys"],
+    sources: [
+      { label: "NASA Hubble: Observable universe contains 10 times more galaxies than previously thought", url: "https://science.nasa.gov/missions/hubble/hubble-reveals-observable-universe-contains-10-times-more-galaxies-than-previously-thought" },
+      { label: "NASA: What is the universe?", url: "https://science.nasa.gov/exoplanets/what-is-the-universe" },
+      { label: "NASA Hubble: Hubble Legacy Field", url: "https://science.nasa.gov/asset/hubble/hubble-legacy-field" }
+    ],
+    relatedPaths: [
+      { label: "How Big Is the Observable Universe?", href: "/guides/how-big-is-the-observable-universe" },
+      { label: "Galaxies and the Milky Way: Finding Our Place", href: "/guides/galaxies-and-our-milky-way" },
+      { label: "What Is a Quasar?", href: "/guides/what-is-a-quasar" },
+      { label: "What Is a Cosmic Void? Is It Really Empty?", href: "/guides/what-is-a-cosmic-void" }
+    ]
+  },
+  {
+    slug: "how-to-find-the-big-dipper", publishedAt: "2026-12-17",
+    title: "How to Find the Big Dipper in the Night Sky",
+    description: "The Big Dipper is a bright asterism in Ursa Major that is easy to spot. Learn how to find its seven stars, use it to locate Polaris, and see Mizar and Alcor.",
+    category: "Skywatching", tags: ["Big Dipper","Ursa Major","Polaris","Asterisms"],
+    sources: [
+      { label: "NASA: What are asterisms?", url: "https://science.nasa.gov/solar-system/skywatching/what-are-asterisms" },
+      { label: "NASA: What is the North Star and how do you find it?", url: "https://science.nasa.gov/solar-system/skywatching/what-is-the-north-star-and-how-do-you-find-it" },
+      { label: "NASA: What's Up April 2022 and the Big Dipper's double star", url: "https://science.nasa.gov/resource/whats-up-april-2022" },
+      { label: "NASA APOD: The Big Dipper", url: "https://science.nasa.gov/image-article/apod-2013-april-21-the-big-dipper" }
+    ],
+    relatedPaths: [
+      { label: "Find Polaris and Estimate Your Latitude", href: "/guides/find-polaris-and-true-north" },
+      { label: "Constellations and Star Charts for Beginners", href: "/guides/constellations-and-star-charts" },
+      { label: "Altitude and Azimuth: Find Your Way Around the Sky", href: "/guides/sky-coordinates-altitude-and-azimuth" },
+      { label: "Why Do Stars Rise Earlier Each Night?", href: "/guides/why-do-stars-rise-earlier-each-night" }
+    ]
+  },
+  {
     slug: "how-do-astronauts-get-oxygen", publishedAt: "2026-12-04",
     title: "How Do Astronauts Get Oxygen in Space?",
     description: "Space station crews make oxygen from water, but breathable air needs more than oxygen. Learn how electrolysis, carbon dioxide removal, and backups work.",
@@ -160,7 +336,8 @@ const entries: GuideEntry[] = [
     relatedPaths: [
       { label: "The Moon Rotates: Why We Still See the Same Face", href: "/guides/why-the-moon-has-a-far-side" },
       { label: "Read the Moon's Dark Plains and Bright Highlands", href: "/guides/lunar-maria-and-highlands" },
-      { label: "Does the Moon Have Earthquakes? Moonquakes Explained", href: "/guides/does-the-moon-have-moonquakes" }
+      { label: "Does the Moon Have Earthquakes? Moonquakes Explained", href: "/guides/does-the-moon-have-moonquakes" },
+      { label: "How Did the Moon Form?", href: "/guides/how-did-the-moon-form" }
     ]
   },
   {
@@ -738,7 +915,8 @@ const entries: GuideEntry[] = [
       { label: "Sleeping in space", href: "/guides/how-do-astronauts-sleep" },
       { label: "What microgravity means", href: "/guides/why-astronauts-float-in-microgravity" },
       { label: "What space smells like", href: "/guides/what-does-space-smell-like" },
-      { label: "How Do Astronauts Get Oxygen in Space?", href: "/guides/how-do-astronauts-get-oxygen" }
+      { label: "How Do Astronauts Get Oxygen in Space?", href: "/guides/how-do-astronauts-get-oxygen" },
+      { label: "How Do Astronauts Eat in Space?", href: "/guides/how-do-astronauts-eat-in-space" }
     ]
   },
   {
@@ -1060,7 +1238,8 @@ const entries: GuideEntry[] = [
     relatedPaths: [
       { label: "Observe Jupiter and its moons", href: "/guides/observing-jupiter-and-its-moons" },
       { label: "Can you land on Jupiter?", href: "/guides/can-you-land-on-jupiter" },
-      { label: "Saturn's six-sided jet stream", href: "/guides/why-does-saturn-have-a-hexagon" }
+      { label: "Saturn's six-sided jet stream", href: "/guides/why-does-saturn-have-a-hexagon" },
+      { label: "Why Is Jupiter's Great Red Spot Shrinking?", href: "/guides/why-is-jupiters-great-red-spot-shrinking" }
     ]
   },
   {
@@ -1336,7 +1515,8 @@ const entries: GuideEntry[] = [
       { label: "What is the universe expanding into?", href: "/guides/what-is-the-universe-expanding-into" },
       { label: "Does the universe have a center?", href: "/guides/does-the-universe-have-a-center" },
       { label: "Understand light-years", href: "/guides/astronomical-distances-au-and-light-years" },
-      { label: "What Is a Cosmic Void? Is It Really Empty?", href: "/guides/what-is-a-cosmic-void" }
+      { label: "What Is a Cosmic Void? Is It Really Empty?", href: "/guides/what-is-a-cosmic-void" },
+      { label: "How Many Galaxies Are There?", href: "/guides/how-many-galaxies-are-there" }
     ]
   },
   {
@@ -1522,7 +1702,8 @@ const entries: GuideEntry[] = [
     relatedPaths: [
       { label: "Why our Moon is moving away", href: "/guides/why-is-the-moon-moving-away" },
       { label: "What tidal locking means", href: "/guides/why-the-moon-has-a-far-side" },
-      { label: "Gravity assists and competing gravitational influences", href: "/guides/gravity-assists-and-spacecraft-flybys" }
+      { label: "Gravity assists and competing gravitational influences", href: "/guides/gravity-assists-and-spacecraft-flybys" },
+      { label: "Does Earth Have a Second Moon?", href: "/guides/does-earth-have-a-second-moon" }
     ]
   },
   {
@@ -2079,7 +2260,11 @@ const entries: GuideEntry[] = [
       { label: "NASA: Guide to Finding and Photographing Auroras", url: "https://science.nasa.gov/feature/nasas-guide-to-finding-and-photographing-auroras/" }
     ],
     relatedPaths: [
-      { label: "What the solar wind is", href: "/guides/what-is-the-solar-wind" },{ label: "Read space science briefs", href: "/briefs" }, { label: "Find a darker observing spot", href: "/guides/light-pollution-and-dark-skies" }]
+      { label: "What the solar wind is", href: "/guides/what-is-the-solar-wind" },
+      { label: "Why Does Earth Have a Magnetic Field?", href: "/guides/why-does-earth-have-a-magnetic-field" },
+      { label: "Read space science briefs", href: "/briefs" },
+      { label: "Find a darker observing spot", href: "/guides/light-pollution-and-dark-skies" }
+    ]
   },
   {
     slug: "asteroids-comets-and-meteorites",
@@ -2094,7 +2279,12 @@ const entries: GuideEntry[] = [
       { label: "NASA: Meteors and Meteorites", url: "https://science.nasa.gov/solar-system/meteors-meteorites/" }
     ],
     relatedPaths: [
-      { label: "Meteorites from Mars", href: "/guides/can-meteorites-come-from-mars" },{ label: "Understand near-Earth objects", href: "/guides/what-is-a-near-earth-object" }, { label: "Open Asteroid Watch", href: "/asteroids" }]
+      { label: "Meteorites from Mars", href: "/guides/can-meteorites-come-from-mars" },
+      { label: "Understand near-Earth objects", href: "/guides/what-is-a-near-earth-object" },
+      { label: "Open Asteroid Watch", href: "/asteroids" },
+      { label: "What Is the Asteroid Belt?", href: "/guides/what-is-the-asteroid-belt" },
+      { label: "What Are Jupiter's Trojan Asteroids?", href: "/guides/what-are-jupiter-trojan-asteroids" }
+    ]
   },
   {
     slug: "why-comets-have-tails",
@@ -2165,7 +2355,8 @@ const entries: GuideEntry[] = [
       { label: "Could a black hole swallow Earth?", href: "/guides/can-a-black-hole-swallow-earth" },
       { label: "Are wormholes real?", href: "/guides/are-wormholes-real" },
       { label: "Follow the life cycle of stars", href: "/guides/how-stars-are-born-and-die" },
-      { label: "Read deep-space briefs", href: "/briefs" }
+      { label: "Read deep-space briefs", href: "/briefs" },
+      { label: "What Is a Quasar?", href: "/guides/what-is-a-quasar" }
     ]
   },
   {
@@ -2614,7 +2805,11 @@ const entries: GuideEntry[] = [
       { label: "NASA: How to Find the North Star", url: "https://science.nasa.gov/solar-system/skywatching/what-is-the-north-star-and-how-do-you-find-it/" },
       { label: "NASA Goddard: Finding Latitude with the Pole Star", url: "https://pwg.gsfc.nasa.gov/stargaze/Snavigat.htm" }
     ],
-    relatedPaths: [{ label: "Read altitude and azimuth", href: "/guides/sky-coordinates-altitude-and-azimuth" }, { label: "Identify star patterns", href: "/guides/constellations-and-star-charts" }]
+    relatedPaths: [
+      { label: "Read altitude and azimuth", href: "/guides/sky-coordinates-altitude-and-azimuth" },
+      { label: "Identify star patterns", href: "/guides/constellations-and-star-charts" },
+      { label: "How to Find the Big Dipper in the Night Sky", href: "/guides/how-to-find-the-big-dipper" }
+    ]
   },
   {
     slug: "airmass-and-atmospheric-extinction", publishedAt: "2026-11-09",
