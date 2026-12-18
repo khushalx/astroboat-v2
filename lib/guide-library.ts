@@ -5,6 +5,183 @@ type GuideEntry = Pick<Guide, "slug" | "title" | "description" | "publishedAt" |
 
 const entries: GuideEntry[] = [
   {
+    slug: "how-was-the-solar-system-formed", publishedAt: "2026-12-18",
+    title: "How Was the Solar System Formed?",
+    description: "The solar system formed about 4.6 billion years ago from a collapsing cloud of gas and dust. Learn how a spinning disk built the Sun, planets, and leftovers.",
+    category: "Solar System", tags: ["Solar system formation","Solar nebula","Accretion","Planetesimals"],
+    sources: [
+      { label: "NASA: Solar system facts and formation", url: "https://science.nasa.gov/solar-system/solar-system-facts/" },
+      { label: "NASA: Planetary systems", url: "https://science.nasa.gov/universe/stars/planetary-system/" },
+      { label: "NASA Astrobiology: How did our solar system form?", url: "https://science.nasa.gov/astrobiology/learning-resources/alp/how-did-our-solar-system-form/" }
+    ],
+    relatedPaths: [
+      { label: "What Is the Asteroid Belt?", href: "/guides/what-is-the-asteroid-belt" },
+      { label: "What Is the Kuiper Belt Beyond Neptune?", href: "/guides/what-is-the-kuiper-belt" },
+      { label: "How Did the Moon Form?", href: "/guides/how-did-the-moon-form" },
+      { label: "How Old Is the Earth?", href: "/guides/how-old-is-the-earth" }
+    ]
+  },
+  {
+    slug: "how-old-is-the-earth", publishedAt: "2026-12-18",
+    title: "How Old Is the Earth?",
+    description: "Earth formed about 4.5 billion years ago. Learn how radioactive dating of meteorites and ancient crystals gives the age and what happened in Earth's early history.",
+    category: "Astronomy Basics", tags: ["Age of Earth","Radiometric dating","Meteorites","Early Earth"],
+    sources: [
+      { label: "NASA: What is the universe and how old is Earth?", url: "https://science.nasa.gov/exoplanets/what-is-the-universe" },
+      { label: "NASA: Evolving Earth", url: "https://science.nasa.gov/resource/evolving-earth" },
+      { label: "NASA Earth Observatory: Ancient crystals suggest an earlier ocean", url: "https://science.nasa.gov/earth/earth-observatory/ancient-crystals-suggest-earlier-ocean" }
+    ],
+    relatedPaths: [
+      { label: "How Was the Solar System Formed?", href: "/guides/how-was-the-solar-system-formed" },
+      { label: "How Did the Moon Form?", href: "/guides/how-did-the-moon-form" },
+      { label: "How Old Is the Universe?", href: "/guides/how-old-is-the-universe" },
+      { label: "Why Does the Moon Have So Many Craters?", href: "/guides/why-does-the-moon-have-so-many-craters" }
+    ]
+  },
+  {
+    slug: "why-does-mars-have-two-moons", publishedAt: "2026-12-18",
+    title: "Why Does Mars Have Two Moons?",
+    description: "Mars has two small, dark moons, Phobos and Deimos. Learn what they are like, why their origin is still debated, and how a sample-return mission could settle it.",
+    category: "Solar System", tags: ["Phobos","Deimos","Mars moons","MMX mission"],
+    sources: [
+      { label: "NASA: Mars moons facts", url: "https://science.nasa.gov/mars/moons/facts" },
+      { label: "NASA: Making Mars' moons, supercomputers offer a disruptive new explanation", url: "https://www.nasa.gov/solar-system/planets/mars/making-mars-moons-supercomputers-offer-disruptive-new-explanation-2" },
+      { label: "NASA: Help unlock the mysteries of Mars' moons", url: "https://science.nasa.gov/directorates/smd/planetary-science-division/nasa-to-help-unlock-mysteries-of-mars-moons-in-upcoming-mission" },
+      { label: "NASA: Phobos", url: "https://science.nasa.gov/mars/moons/phobos" }
+    ],
+    relatedPaths: [
+      { label: "Mars: Why It Is Red and When Detail Is Visible", href: "/guides/mars-red-color-and-observing" },
+      { label: "Why Do Some Asteroids Have Moons?", href: "/guides/why-do-some-asteroids-have-moons" },
+      { label: "How Did the Moon Form?", href: "/guides/how-did-the-moon-form" },
+      { label: "Asteroid, Comet, Meteor, or Meteorite?", href: "/guides/asteroids-comets-and-meteorites" }
+    ]
+  },
+  {
+    slug: "what-is-a-gamma-ray-burst", publishedAt: "2026-12-18",
+    title: "What Is a Gamma-Ray Burst?",
+    description: "Gamma-ray bursts are brief, intense flashes of the highest-energy light from dying stars or merging compact objects. Learn what causes them and why they matter.",
+    category: "Deep Space", tags: ["Gamma-ray bursts","Neutron stars","Black holes","High-energy astronomy"],
+    sources: [
+      { label: "NASA Hubble: Gamma-ray bursts", url: "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-gamma-ray-bursts/" },
+      { label: "NASA SVS: What are gamma-ray bursts?", url: "https://svs.gsfc.nasa.gov/14738" },
+      { label: "NASA Imagine the Universe: Gamma-ray bursts", url: "https://imagine.gsfc.nasa.gov/science/objects/bursts1.html" }
+    ],
+    relatedPaths: [
+      { label: "Nova vs. Supernova: What Is the Difference?", href: "/guides/nova-vs-supernova" },
+      { label: "Black Holes: What They Are and How We Find Them", href: "/guides/black-holes-explained" },
+      { label: "Gravitational Waves: Read a LIGO Chirp", href: "/guides/gravitational-waves-and-ligo" },
+      { label: "What Is a Quasar?", href: "/guides/what-is-a-quasar" }
+    ]
+  },
+  {
+    slug: "what-is-a-red-dwarf-star", publishedAt: "2026-12-18",
+    title: "What Is a Red Dwarf Star?",
+    description: "Red dwarfs are the smallest, coolest, and most common main-sequence stars. Learn how they shine for trillions of years and what their flares mean for orbiting planets.",
+    category: "Deep Space", tags: ["Red dwarfs","M dwarf stars","Proxima Centauri","Stellar lifetimes"],
+    sources: [
+      { label: "NASA: Types of stars and red dwarfs", url: "https://science.nasa.gov/universe/stars/types/" },
+      { label: "NASA: Stars in an exoplanet world", url: "https://science.nasa.gov/exoplanets/stars/" },
+      { label: "NASA Hubble: Superflares from young dwarf stars imperil planets", url: "https://science.nasa.gov/missions/hubble/superflares-from-young-dwarf-stars-imperil-planets/" },
+      { label: "NASA Hubble: Proxima Centauri", url: "https://science.nasa.gov/asset/hubble/proxima-centauri/" }
+    ],
+    relatedPaths: [
+      { label: "What Is the Closest Star to Earth?", href: "/guides/closest-star-to-earth" },
+      { label: "Could Life Exist on a Tidally Locked Planet?", href: "/guides/can-tidally-locked-planets-support-life" },
+      { label: "Why Do Stars Become Red Giants?", href: "/guides/why-do-stars-become-red-giants" },
+      { label: "The Habitable Zone Is Not a Promise of Life", href: "/guides/what-the-habitable-zone-means" }
+    ]
+  },
+  {
+    slug: "what-is-the-coldest-place-in-the-universe", publishedAt: "2026-12-18",
+    title: "What Is the Coldest Place in the Universe?",
+    description: "The coldest known natural place is the Boomerang Nebula, about one kelvin above absolute zero. Learn how a dying star makes it colder than deep space.",
+    category: "Deep Space", tags: ["Boomerang Nebula","Absolute zero","Cosmic microwave background","Planetary nebula"],
+    sources: [
+      { label: "NASA JPL: Boomerang Nebula boasts the coolest spot in the universe", url: "https://www.jpl.nasa.gov/news/boomerang-nebula-boasts-the-coolest-spot-in-the-universe" },
+      { label: "NASA JPL: Ghostly specter haunts the coldest place in the universe", url: "https://www.jpl.nasa.gov/news/ghostly-specter-haunts-the-coldest-place-in-the-universe" },
+      { label: "NASA: A guide to cosmic temperatures", url: "https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures" },
+      { label: "NASA Hubble: Boomerang Nebula", url: "https://science.nasa.gov/missions/hubble/boomerang-nebula" }
+    ],
+    relatedPaths: [
+      { label: "Why Is Space Cold If the Sun Is So Hot?", href: "/guides/why-is-space-cold" },
+      { label: "Planetary Nebulae: Beautiful Shells, Not Planets", href: "/guides/planetary-nebulae-not-planets" },
+      { label: "The Cosmic Microwave Background: Read the Oldest Light", href: "/guides/cosmic-microwave-background" },
+      { label: "What Is a Dark Nebula?", href: "/guides/what-is-a-dark-nebula" }
+    ]
+  },
+  {
+    slug: "how-fast-does-the-international-space-station-travel", publishedAt: "2026-12-18",
+    title: "How Fast Does the International Space Station Travel?",
+    description: "The International Space Station orbits Earth at about 17,500 mph, circling the planet every 90 minutes. Learn why it moves so fast and what the crew sees.",
+    category: "Missions", tags: ["International Space Station","Orbital speed","Low Earth orbit","Microgravity"],
+    sources: [
+      { label: "NASA: Spot the Station frequently asked questions", url: "https://www.nasa.gov/missions/station/spot-the-station-frequently-asked-questions" },
+      { label: "NASA: What is the International Space Station?", url: "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-the-international-space-station" },
+      { label: "NASA: Space station orbit tutorial", url: "https://eol.jsc.nasa.gov/Tools/orbitTutorial.htm" },
+      { label: "NASA: What is an orbit?", url: "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-an-orbit-grades-k-4" },
+      { label: "NASA: Spot the Station", url: "https://www.nasa.gov/spot-the-station" }
+    ],
+    relatedPaths: [
+      { label: "How to Spot the International Space Station", href: "/guides/how-to-spot-the-space-station" },
+      { label: "Earth Orbits and Lagrange Points: Where Missions Go", href: "/guides/orbits-and-lagrange-points" },
+      { label: "Why Astronauts Float When Gravity Is Still There", href: "/guides/why-astronauts-float-in-microgravity" },
+      { label: "How Do Astronauts Sleep in Space?", href: "/guides/how-do-astronauts-sleep" }
+    ]
+  },
+  {
+    slug: "can-plants-grow-in-space", publishedAt: "2026-12-18",
+    title: "Can Plants Grow in Space?",
+    description: "Astronauts have grown lettuce, peppers, tomatoes, and flowers on the space station. Learn how plant chambers replace gravity, soil, and rainfall in orbit.",
+    category: "Missions", tags: ["Plants in space","Veggie","Space crops","Microgravity"],
+    sources: [
+      { label: "NASA: Station Science 101 and plant research", url: "https://www.nasa.gov/missions/station/ways-the-international-space-station-helps-us-study-plant-growth-in-space/" },
+      { label: "NASA: Growing plants in space", url: "https://www.nasa.gov/exploration-research-and-technology/growing-plants-in-space/" },
+      { label: "NASA: The challenges of growing plants in space", url: "https://science.nasa.gov/biological-physical/the-challenges-of-growing-plants-in-space" },
+      { label: "NASA: Teams persevere through plant challenges in space", url: "https://www.nasa.gov/feature/nasa-teams-persevere-through-plant-challenges-in-space" }
+    ],
+    relatedPaths: [
+      { label: "How Do Astronauts Eat in Space?", href: "/guides/how-do-astronauts-eat-in-space" },
+      { label: "How Do Astronauts Get Oxygen in Space?", href: "/guides/how-do-astronauts-get-oxygen" },
+      { label: "How Do Astronauts Drink Water in Space?", href: "/guides/how-do-astronauts-drink-water" },
+      { label: "How Do Space Toilets Work Without Gravity?", href: "/guides/how-do-space-toilets-work" }
+    ]
+  },
+  {
+    slug: "how-to-tell-a-planet-from-a-star", publishedAt: "2026-12-18",
+    title: "How to Tell a Planet From a Star",
+    description: "Bright points of light can be stars or planets. Learn to use steady versus twinkling light, color, movement, binoculars, and sky charts to tell them apart.",
+    category: "Skywatching", tags: ["Planets vs stars","Stargazing","Twinkling","Naked-eye astronomy"],
+    sources: [
+      { label: "NASA: What's Up June 2024 skywatching tips", url: "https://science.nasa.gov/solar-system/skywatching/whats-up-june-2024-skywatching-tips-from-nasa" },
+      { label: "NASA: Skywatching tips", url: "https://www.nasa.gov/skywatching" },
+      { label: "NASA: Skywatching FAQ", url: "https://science.nasa.gov/skywatching/faq/" }
+    ],
+    relatedPaths: [
+      { label: "Why Stars Twinkle: Seeing Versus Clear Skies", href: "/guides/why-stars-twinkle-and-seeing" },
+      { label: "Planet Conjunctions and Opposition: What to Look For", href: "/guides/planets-conjunctions-and-opposition" },
+      { label: "How to See Mercury After Sunset or Before Sunrise", href: "/guides/how-to-see-mercury" },
+      { label: "Constellations and Star Charts for Beginners", href: "/guides/constellations-and-star-charts" }
+    ]
+  },
+  {
+    slug: "what-is-the-solar-cycle", publishedAt: "2026-12-18",
+    title: "What Is the Solar Cycle?",
+    description: "The Sun's magnetic activity rises and falls over an 11-year cycle, driving sunspots, flares, and coronal mass ejections. Learn how the cycle works and how it is tracked.",
+    category: "Space Science", tags: ["Solar cycle","Sunspots","Solar maximum","Space weather"],
+    sources: [
+      { label: "NASA: How does the Sun behave?", url: "https://www.nasa.gov/learning-resources/for-kids-and-students/how-does-the-sun-behave" },
+      { label: "NASA: Sunspots", url: "https://science.nasa.gov/sun/sunspots" },
+      { label: "NASA: How scientists around the world track the solar cycle", url: "https://www.nasa.gov/science-research/heliophysics/how-scientists-around-the-world-track-the-solar-cycle" },
+      { label: "NASA SVS: The Solar Cycle", url: "https://svs.gsfc.nasa.gov/10804" }
+    ],
+    relatedPaths: [
+      { label: "Why Are Sunspots Dark if the Sun Is So Hot?", href: "/guides/why-are-sunspots-dark" },
+      { label: "Solar Flares and CMEs Are Not the Same Thing", href: "/guides/solar-flares-versus-coronal-mass-ejections" },
+      { label: "Auroras and Space Weather: Why the Sky Glows", href: "/guides/auroras-and-space-weather" },
+      { label: "How Do We Know What Is Inside the Sun?", href: "/guides/how-do-we-know-what-is-inside-the-sun" }
+    ]
+  },
+  {
     slug: "how-did-the-moon-form", publishedAt: "2026-12-17",
     title: "How Did the Moon Form?",
     description: "Apollo samples point to a giant impact between early Earth and a Mars-sized body. Learn how the debris became the Moon and why key details remain debated.",
@@ -18,7 +195,8 @@ const entries: GuideEntry[] = [
       { label: "Why Does the Moon's Far Side Look Different?", href: "/guides/why-is-the-moons-far-side-different" },
       { label: "Read the Moon's Dark Plains and Bright Highlands", href: "/guides/lunar-maria-and-highlands" },
       { label: "Why Is the Moon Moving Away From Earth?", href: "/guides/why-is-the-moon-moving-away" },
-      { label: "Is There Water on the Moon?", href: "/guides/is-there-water-on-the-moon" }
+      { label: "Is There Water on the Moon?", href: "/guides/is-there-water-on-the-moon" },
+      { label: "How Was the Solar System Formed?", href: "/guides/how-was-the-solar-system-formed" }
     ]
   },
   {
@@ -107,7 +285,8 @@ const entries: GuideEntry[] = [
       { label: "How Do Astronauts Drink Water in Space?", href: "/guides/how-do-astronauts-drink-water" },
       { label: "How Do Astronauts Get Oxygen in Space?", href: "/guides/how-do-astronauts-get-oxygen" },
       { label: "How Do Space Toilets Work Without Gravity?", href: "/guides/how-do-space-toilets-work" },
-      { label: "Can Astronauts Cry in Space?", href: "/guides/can-astronauts-cry-in-space" }
+      { label: "Can Astronauts Cry in Space?", href: "/guides/can-astronauts-cry-in-space" },
+      { label: "Can Plants Grow in Space?", href: "/guides/can-plants-grow-in-space" }
     ]
   },
   {
@@ -1014,7 +1193,8 @@ const entries: GuideEntry[] = [
     relatedPaths: [
       { label: "How hot the Sun is", href: "/guides/how-hot-is-the-sun" },
       { label: "Solar flares versus mass ejections", href: "/guides/solar-flares-versus-coronal-mass-ejections" },
-      { label: "Safe eclipse viewing", href: "/guides/solar-eclipses-and-eye-safety" }
+      { label: "Safe eclipse viewing", href: "/guides/solar-eclipses-and-eye-safety" },
+      { label: "What Is the Solar Cycle?", href: "/guides/what-is-the-solar-cycle" }
     ]
   },
   {
@@ -1497,7 +1677,8 @@ const entries: GuideEntry[] = [
       { label: "How big is the observable universe?", href: "/guides/how-big-is-the-observable-universe" },
       { label: "Read the cosmic microwave background", href: "/guides/cosmic-microwave-background" },
       { label: "What came before the Big Bang?", href: "/guides/what-was-before-the-big-bang" },
-      { label: "Redshift and lookback time", href: "/guides/cosmological-redshift-and-lookback-time" }
+      { label: "Redshift and lookback time", href: "/guides/cosmological-redshift-and-lookback-time" },
+      { label: "How Old Is the Earth?", href: "/guides/how-old-is-the-earth" }
     ]
   },
   {
@@ -1619,7 +1800,8 @@ const entries: GuideEntry[] = [
       { label: "Measure star distances with parallax", href: "/guides/stellar-parallax-and-distance" },
       { label: "Understand light-years", href: "/guides/astronomical-distances-au-and-light-years" },
       { label: "How we find exoplanets", href: "/guides/how-we-find-exoplanets" },
-      { label: "Are the stars we see already dead?", href: "/guides/are-the-stars-we-see-already-dead" }
+      { label: "Are the stars we see already dead?", href: "/guides/are-the-stars-we-see-already-dead" },
+      { label: "What Is a Red Dwarf Star?", href: "/guides/what-is-a-red-dwarf-star" }
     ]
   },
   {
@@ -1855,7 +2037,8 @@ const entries: GuideEntry[] = [
       { label: "How stars evolve", href: "/guides/how-stars-are-born-and-die" },
       { label: "Why the Sun will not become a black hole", href: "/guides/will-the-sun-become-a-black-hole" },
       { label: "Neutron stars and pulsars", href: "/guides/neutron-stars-and-pulsars" },
-      { label: "Can a Star Disappear Without Exploding?", href: "/guides/can-a-star-disappear-without-exploding" }
+      { label: "Can a Star Disappear Without Exploding?", href: "/guides/can-a-star-disappear-without-exploding" },
+      { label: "What Is a Gamma-Ray Burst?", href: "/guides/what-is-a-gamma-ray-burst" }
     ]
   },
   {
@@ -2492,7 +2675,11 @@ const entries: GuideEntry[] = [
       { label: "NASA: Spot the Station", url: "https://www.nasa.gov/spot-the-station/" },
       { label: "NASA: Space Station Facts and Figures", url: "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/" }
     ],
-    relatedPaths: [{ label: "Find your bearings with a star chart", href: "/guides/constellations-and-star-charts" }, { label: "Understand Earth orbits", href: "/guides/orbits-and-lagrange-points" }]
+    relatedPaths: [
+      { label: "Find your bearings with a star chart", href: "/guides/constellations-and-star-charts" },
+      { label: "Understand Earth orbits", href: "/guides/orbits-and-lagrange-points" },
+      { label: "How Fast Does the International Space Station Travel?", href: "/guides/how-fast-does-the-international-space-station-travel" }
+    ]
   },
   {
     slug: "twilight-civil-nautical-astronomical",
@@ -2615,7 +2802,11 @@ const entries: GuideEntry[] = [
       { label: "ESO: Atmospheric Turbulence and Adaptive Optics", url: "https://www.eso.org/public/teles-instr/technology/adaptive_optics/" },
       { label: "NASA: Skywatching FAQ", url: "https://science.nasa.gov/skywatching/faq/" }
     ],
-    relatedPaths: [{ label: "Understand telescope basics", href: "/guides/telescope-basics-aperture-and-magnification" }, { label: "Compare star brightness", href: "/guides/stellar-magnitudes-and-brightness" }]
+    relatedPaths: [
+      { label: "Understand telescope basics", href: "/guides/telescope-basics-aperture-and-magnification" },
+      { label: "Compare star brightness", href: "/guides/stellar-magnitudes-and-brightness" },
+      { label: "How to Tell a Planet From a Star", href: "/guides/how-to-tell-a-planet-from-a-star" }
+    ]
   },
   {
     slug: "stellar-parallax-and-distance", publishedAt: "2026-10-27",
@@ -2692,7 +2883,8 @@ const entries: GuideEntry[] = [
       { label: "Why sunsets are blue on Mars", href: "/guides/why-are-sunsets-blue-on-mars" },
       { label: "Learn about opposition", href: "/guides/planets-conjunctions-and-opposition" },
       { label: "Read the limits of magnification", href: "/guides/telescope-basics-aperture-and-magnification" },
-      { label: "How Mars lost much of its atmosphere", href: "/guides/how-did-mars-lose-its-atmosphere" }
+      { label: "How Mars lost much of its atmosphere", href: "/guides/how-did-mars-lose-its-atmosphere" },
+      { label: "Why Does Mars Have Two Moons?", href: "/guides/why-does-mars-have-two-moons" }
     ]
   },
   {
@@ -3297,7 +3489,8 @@ const entries: GuideEntry[] = [
     relatedPaths: [
       { label: "Read why space is black", href: "/guides/why-is-space-black" },
       { label: "Understand the Sun's light", href: "/guides/what-color-is-the-sun" },
-      { label: "Why Venus is hotter than Mercury", href: "/guides/why-is-venus-hotter-than-mercury" }
+      { label: "Why Venus is hotter than Mercury", href: "/guides/why-is-venus-hotter-than-mercury" },
+      { label: "What Is the Coldest Place in the Universe?", href: "/guides/what-is-the-coldest-place-in-the-universe" }
     ]
   },
   {

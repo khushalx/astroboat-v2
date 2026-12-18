@@ -2,6 +2,306 @@ import type { Guide } from "@/lib/guides";
 
 // Editorial copy lives separately from routing, tags, and publication metadata.
 export const guideSections: Record<string, Guide["sections"]> = {
+  "how-was-the-solar-system-formed": [
+    {
+      id: "short-answer", heading: "A collapsing cloud became a spinning disk and a young Sun",
+      paragraphs: [
+        "The solar system formed about 4.6 billion years ago from a dense cloud of interstellar gas and dust. Gravity pulled the cloud inward, possibly after a nearby supernova disturbed it. As it collapsed, it flattened into a spinning disk called the solar nebula, with the young Sun forming at the center.",
+        "More than 99% of the available matter ended up in the Sun. The remaining gas and dust in the disk became the raw material for everything else: planets, moons, asteroids, comets, and smaller debris. The nebula picture helps explain why the major planets orbit in nearly the same plane and direction."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/solar-system-facts/","https://science.nasa.gov/universe/stars/planetary-system/"]
+    },
+    {
+      id: "disk-sorting", heading: "Temperature sorted material across the disk",
+      paragraphs: [
+        "The inner disk was hot and exposed to the young Sun's radiation. There, only materials with high melting points, such as rock and metal, could condense into solid grains. Farther out, beyond the frost line, water and other volatiles could freeze into ice.",
+        "This temperature gradient helped produce two broad families of planets: smaller rocky worlds near the Sun, and much larger gas and ice giants farther out where ice and gas were plentiful. The leftover material in the asteroid belt and outer solar system was also shaped by where it formed."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/solar-system-facts/","https://science.nasa.gov/astrobiology/learning-resources/alp/how-did-our-solar-system-form/"]
+    },
+    {
+      id: "accretion", heading: "Small grains built planetesimals, then planets",
+      paragraphs: [
+        "Within the disk, microscopic dust and ice grains collided and stuck together. Continued collisions built larger bodies called planetesimals, some kilometers across or bigger. Gravity then accelerated growth as the largest bodies swept up nearby material and collided with one another.",
+        "Within a million years of the proto-Sun forming, collisions had produced planetary embryos roughly as massive as Mars. After another few million years, radiation from the young Sun and nearby stars dispersed the remaining gas. Solid bodies kept colliding and merging to form the planets and small bodies we see today."
+      ], sourceUrls: ["https://science.nasa.gov/universe/stars/planetary-system/","https://science.nasa.gov/astrobiology/learning-resources/alp/how-did-our-solar-system-form/"]
+    },
+    {
+      id: "evidence", heading: "Meteorites and other planetary systems test the story",
+      paragraphs: [
+        "Meteorites preserve primitive material from the early solar nebula, giving scientists chemical and physical clues about the disk's ingredients and timing. Computer models and observations of young stars with protoplanetary disks show that planet building is a common part of star formation.",
+        "Many details remain under study, including how the giant planets moved through the disk and how quickly the planets assembled before the gas disappeared. The solar system's formation is not just a finished history; it is an active research problem tested by every new meteorite, sample, and exoplanet system."
+      ], sourceUrls: ["https://science.nasa.gov/universe/stars/planetary-system/","https://science.nasa.gov/astrobiology/learning-resources/alp/how-did-our-solar-system-form/"]
+    }
+  ],
+  "how-old-is-the-earth": [
+    {
+      id: "short-answer", heading: "About 4.5 billion years old, with a best estimate near 4.54 billion",
+      paragraphs: [
+        "Earth is about 4.5 billion years old. A widely used estimate puts the age at roughly 4.54 billion years. NASA describes Earth forming from a Sun-circling disk of gas and dust about 4.5 billion years ago, then colliding with a Mars-sized body about 50 million years later, which led to the Moon.",
+        "That number is not guesswork. Scientists study the radioactive decay of isotopes in Earth materials and meteorites to date the formation of the solar system and its planets. The ages agree closely enough to show that Earth and the solar system formed around 4.6 billion years ago, with Earth's accretion following shortly after."
+      ], sourceUrls: ["https://science.nasa.gov/exoplanets/what-is-the-universe","https://science.nasa.gov/resource/evolving-earth"]
+    },
+    {
+      id: "dating", heading: "Radioactive clocks and meteorites constrain the age",
+      paragraphs: [
+        "Some atoms decay at a steady rate, so the ratio of parent to daughter isotopes in a sample records how long it has been decaying. Meteorites that formed early in solar system history provide snapshots near the starting point, while Earth's oldest surviving minerals provide younger checks.",
+        "Earth's surface is continually reshaped by plate tectonics, weathering, and melting, so the planet has not kept a complete archive of its original rocks. The oldest known Earth fragments are tiny zircon crystals over 4.4 billion years old, only a little younger than Earth itself. That scarcity makes meteorites especially valuable for dating the solar system's birth."
+      ], sourceUrls: ["https://science.nasa.gov/exoplanets/what-is-the-universe","https://science.nasa.gov/earth/earth-observatory/ancient-crystals-suggest-earlier-ocean"]
+    },
+    {
+      id: "early-earth", heading: "The early Earth was hot, bombarded, and slowly cooling",
+      paragraphs: [
+        "Earth accreted from material orbiting the young Sun and was initially molten or largely molten. A Mars-sized impactor struck soon afterward, producing debris that coalesced into the Moon. As the planet cooled, a solid crust formed and volcanic gases helped build an atmosphere and oceans.",
+        "By about 4.3 billion years ago, models and geologic evidence suggest early oceans and a hot but solid surface. The oldest widely accepted evidence of life dates to roughly 3.7 to 3.8 billion years ago. The gap between Earth's formation and the first life is therefore large but much shorter than the planet's total history."
+      ], sourceUrls: ["https://science.nasa.gov/resource/evolving-earth","https://science.nasa.gov/exoplanets/what-is-the-universe"]
+    },
+    {
+      id: "cosmic-context", heading: "A 4.5-billion-year-old planet in a much older universe",
+      paragraphs: [
+        "Earth formed long after the universe began, which was about 13.8 billion years ago. For nearly two-thirds of cosmic history, Earth did not exist. The solar system is about 4.6 billion years old, and life on Earth has existed for perhaps 3.8 billion years.",
+        "Those numbers also put human history in perspective: our species has been around for only a few hundred thousand years. Earth's age is a foundation for understanding its climate, geology, and the deep time required for biological evolution."
+      ], sourceUrls: ["https://science.nasa.gov/exoplanets/what-is-the-universe","https://science.nasa.gov/resource/evolving-earth"]
+    }
+  ],
+  "why-does-mars-have-two-moons": [
+    {
+      id: "short-answer", heading: "Two small moons named for the mythological twins of Ares",
+      paragraphs: [
+        "Mars has two small moons, Phobos and Deimos. Phobos is the larger, measuring about 27 by 22 by 18 kilometers, and Deimos is smaller and less irregular. Both are lumpy, heavily cratered, covered in dust and loose rock, and among the darker objects in the solar system.",
+        "They were discovered in 1877 by Asaph Hall and named after the mythological sons of Ares, the Greek counterpart of Mars: Phobos means fear and Deimos means dread. Both moons always keep the same face toward Mars, just as Earth's Moon does."
+      ], sourceUrls: ["https://science.nasa.gov/mars/moons/facts","https://science.nasa.gov/mars/moons/phobos"]
+    },
+    {
+      id: "orbits", heading: "Phobos orbits dangerously close and is spiraling inward",
+      paragraphs: [
+        "Phobos orbits only about 6,000 kilometers above the Martian surface, closer than any other known moon orbits its planet. It circles Mars three times a day, while more distant Deimos takes about 30 hours for one orbit. Tidal forces are gradually pulling Phobos inward by about 1.8 meters each century.",
+        "Within about 50 million years, Phobos will either crash into Mars or break apart and form a ring around the planet. That inward drift and the moons' nearly circular, equator-hugging orbits are important clues about how the Martian moon system formed."
+      ], sourceUrls: ["https://science.nasa.gov/mars/moons/facts","https://science.nasa.gov/mars/moons/phobos"]
+    },
+    {
+      id: "origins", heading: "Capture, giant impact, or a disrupted asteroid?",
+      paragraphs: [
+        "Their dark, carbon-rich appearance resembles certain asteroids, which supports the idea that Mars captured passing asteroids. But capture scenarios struggle to explain why the moons orbit in near-circular paths aligned with Mars's equator.",
+        "A giant impact on Mars could have thrown debris into a disk that later formed the moons, similar to Earth's Moon, but Deimos orbits surprisingly far out. A 2024 NASA supercomputer study proposed a third route: a passing asteroid was ripped apart by Mars's gravity, and fragments collided and settled into a disk that could have formed the moons."
+      ], sourceUrls: ["https://science.nasa.gov/mars/moons/facts","https://www.nasa.gov/solar-system/planets/mars/making-mars-moons-supercomputers-offer-disruptive-new-explanation-2","https://science.nasa.gov/mars/moons/phobos"]
+    },
+    {
+      id: "mmx", heading: "A mission to Phobos could reveal their origin",
+      paragraphs: [
+        "JAXA's MMX mission is designed to survey both Martian moons and collect a sample from Phobos for return to Earth, with NASA contributing the MEGANE instrument. MEGANE will measure neutrons and gamma rays from Phobos's surface to determine its elemental composition.",
+        "If Phobos matches primitive asteroid material, capture becomes more likely; if it contains a mixture of Mars and impactor material, an impact origin gains support. Samples returned to Earth would provide the strongest test, helping scientists connect Mars's moons to the early history of the inner solar system."
+      ], sourceUrls: ["https://science.nasa.gov/directorates/smd/planetary-science-division/nasa-to-help-unlock-mysteries-of-mars-moons-in-upcoming-mission","https://www.nasa.gov/solar-system/planets/mars/making-mars-moons-supercomputers-offer-disruptive-new-explanation-2"]
+    }
+  ],
+  "what-is-a-gamma-ray-burst": [
+    {
+      id: "short-answer", heading: "The most powerful explosions in the universe",
+      paragraphs: [
+        "Gamma-ray bursts are brief, intense outbursts of gamma rays, the highest-energy form of light. They last from a few milliseconds to several minutes and can briefly outshine other gamma-ray sources across the observable universe. They are the most powerful explosions known.",
+        "They were discovered in the late 1960s by U.S. military satellites watching for nuclear tests. Instead of explosions on Earth, the detectors found flashes coming from beyond the solar system. Modern observatories detect bursts from somewhere in the sky on most days, mostly from distant galaxies."
+      ], sourceUrls: ["https://svs.gsfc.nasa.gov/14738","https://imagine.gsfc.nasa.gov/science/objects/bursts1.html"]
+    },
+    {
+      id: "two-classes", heading: "Long and short bursts trace two different origins",
+      paragraphs: [
+        "Astronomers divide bursts by duration. Long gamma-ray bursts last two seconds or more and are linked to the collapse deaths of very massive stars. Short bursts last less than two seconds and are associated with mergers of compact objects, a pair of neutron stars or a neutron star and a black hole.",
+        "Both paths produce a newborn black hole and a short-lived, extremely energetic explosion. Not every massive star that explodes as a supernova makes a gamma-ray burst; the burst requires a special configuration that launches jets. Short bursts can also produce kilonovae, which spread heavy elements such as gold and platinum into space."
+      ], sourceUrls: ["https://svs.gsfc.nasa.gov/14738","https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-gamma-ray-bursts/","https://imagine.gsfc.nasa.gov/science/objects/bursts1.html"]
+    },
+    {
+      id: "jets", heading: "Jets and afterglows reveal what happened",
+      paragraphs: [
+        "When a massive star's core collapses or two compact objects merge, the newborn black hole can fire narrow jets of particles in opposite directions. Those jets blast through the star or debris and accelerate particles nearly to the speed of light. When the jets interact with surrounding gas, they emit gamma rays.",
+        "As the jets expand and slow, they produce an afterglow that fades across X-rays, visible light, infrared, and radio waves over days to years. NASA's Swift and Fermi telescopes detect and locate bursts quickly, while Hubble and other observatories study afterglows and host galaxies to pin down distances and origins."
+      ], sourceUrls: ["https://svs.gsfc.nasa.gov/14738","https://imagine.gsfc.nasa.gov/science/objects/bursts1.html","https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-gamma-ray-bursts/"]
+    },
+    {
+      id: "why-matter", heading: "Why gamma-ray bursts matter",
+      paragraphs: [
+        "In a few seconds, a burst can release more energy than the Sun will emit over its entire lifetime, making these events natural laboratories for extreme physics. Their afterglows help astronomers measure distances across the universe and identify the types of galaxies where bursts occur.",
+        "Gamma-ray bursts also connect to the origins of heavy elements and the formation of black holes. Many questions remain, including how the jets are launched and shaped and how often different progenitor systems produce bursts. Future observations will refine those connections."
+      ], sourceUrls: ["https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-gamma-ray-bursts/","https://svs.gsfc.nasa.gov/14738","https://imagine.gsfc.nasa.gov/science/objects/bursts1.html"]
+    }
+  ],
+  "what-is-a-red-dwarf-star": [
+    {
+      id: "short-answer", heading: "Small, cool, and the most common stars in the galaxy",
+      paragraphs: [
+        "Red dwarfs are the smallest and coolest main-sequence stars, with masses and sizes only a fraction of the Sun's. They are also called M dwarfs and look more orange than red. Because they are born in great numbers and live so long, they make up about 75% of the Milky Way's stars.",
+        "The closest star to the Sun, Proxima Centauri, is a red dwarf just over 4 light-years away. Despite being our nearest stellar neighbor, it is far too faint to see with the unaided eye. It is part of the Alpha Centauri triple system."
+      ], sourceUrls: ["https://science.nasa.gov/universe/stars/types/","https://science.nasa.gov/asset/hubble/proxima-centauri/","https://science.nasa.gov/missions/hubble/superflares-from-young-dwarf-stars-imperil-planets/"]
+    },
+    {
+      id: "long-lived", heading: "Constant churning lets them burn for trillions of years",
+      paragraphs: [
+        "Red dwarfs are fully convective: rising and sinking material constantly mixes hydrogen from the outer layers into the core. That steady circulation lets them burn through essentially all of their hydrogen supply over enormous timescales, rather than changing structure as more massive stars do.",
+        "The least massive red dwarfs, around a third of the Sun's mass, may shine for up to roughly 14 trillion years. Proxima Centauri is expected to remain a main-sequence star for about four trillion years, some 300 times the current age of the universe."
+      ], sourceUrls: ["https://science.nasa.gov/universe/stars/types/","https://science.nasa.gov/asset/hubble/proxima-centauri/"]
+    },
+    {
+      id: "flares", heading: "Small stars can produce powerful flares",
+      paragraphs: [
+        "Young red dwarfs are often stormy. Hubble surveys of M dwarfs found that young ones can unleash superflares far more energetic than solar flares, and Proxima Centauri itself is a flare star whose brightness can jump dramatically. These outbursts bathe nearby planets in intense ultraviolet and X-ray radiation.",
+        "Because a red dwarf's habitable zone is narrow and close to the star, a planet at a temperature where liquid water could exist orbits near the star and is exposed to those outbursts. Strong radiation can strip away atmospheres and leave surfaces harsh, although older red dwarfs tend to calm down after a few billion years."
+      ], sourceUrls: ["https://science.nasa.gov/missions/hubble/superflares-from-young-dwarf-stars-imperil-planets/","https://science.nasa.gov/asset/hubble/proxima-centauri/","https://science.nasa.gov/exoplanets/stars/"]
+    },
+    {
+      id: "exoplanets", heading: "Why red dwarfs are central to the search for habitable worlds",
+      paragraphs: [
+        "Because red dwarfs are so common, most of the galaxy's habitable-zone planets are thought to orbit them, making these small stars central targets in the search for habitable worlds. Proxima Centauri has an Earth-sized planet, Proxima b, in its habitable zone.",
+        "Their long lifetimes give any evolving life an enormous stretch of time, but stellar flares, intense radiation, and atmospheric loss make habitability uncertain. Studying red dwarf planets therefore tests both whether life could survive around small stars and how common habitable environments really are."
+      ], sourceUrls: ["https://science.nasa.gov/exoplanets/stars/","https://science.nasa.gov/missions/hubble/superflares-from-young-dwarf-stars-imperil-planets/","https://science.nasa.gov/universe/stars/types/"]
+    }
+  ],
+  "what-is-the-coldest-place-in-the-universe": [
+    {
+      id: "short-answer", heading: "The Boomerang Nebula, about one kelvin above absolute zero",
+      paragraphs: [
+        "The coldest known natural place in the universe is the Boomerang Nebula, a cloud of gas and dust left by a dying star about 5,000 light-years away in the constellation Centaurus. Measurements put its temperature near one kelvin, roughly minus 458 degrees Fahrenheit or minus 272 degrees Celsius.",
+        "That is colder than the cosmic microwave background, the faint afterglow of the Big Bang that warms deep space. The Boomerang Nebula is cold because its gas is expanding rapidly, not because it is far from stars or hidden in a dark void."
+      ], sourceUrls: ["https://www.jpl.nasa.gov/news/boomerang-nebula-boasts-the-coolest-spot-in-the-universe","https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures","https://www.jpl.nasa.gov/news/ghostly-specter-haunts-the-coldest-place-in-the-universe"]
+    },
+    {
+      id: "how", heading: "Rapid expansion turns the outflow into a cosmic refrigerator",
+      paragraphs: [
+        "The central star of the Boomerang Nebula has been shedding material in a fierce bipolar wind. Over about 1,500 years it has lost a substantial amount of matter, and its mass loss is far faster than in similar dying stars.",
+        "Expanding gas does work on its surroundings and cools. NASA scientists compare the Boomerang's outflow to a cosmic refrigerator, where expanding gas chills efficiently. Radio observations detected cold carbon monoxide absorbing some of the cosmic microwave background radiation passing through the nebula."
+      ], sourceUrls: ["https://www.jpl.nasa.gov/news/boomerang-nebula-boasts-the-coolest-spot-in-the-universe","https://science.nasa.gov/missions/hubble/boomerang-nebula"]
+    },
+    {
+      id: "shape", heading: "What the nebula looks like depends on how you observe it",
+      paragraphs: [
+        "Early ground-based observations showed a lopsided shape that inspired the name Boomerang. NASA's Hubble Space Telescope later revealed a bow-tie-like pair of lobes and fine ripples close to the central star, showing structure that ground-based views could not resolve.",
+        "Observations with the ALMA radio telescope revealed an even broader, ghostly hourglass structure and a dense lane of millimeter-sized dust grains around the star. That dust shades part of the central star, allowing light to leak out in opposite directions and helping explain the hourglass appearance seen in visible light."
+      ], sourceUrls: ["https://www.jpl.nasa.gov/news/ghostly-specter-haunts-the-coldest-place-in-the-universe","https://science.nasa.gov/missions/hubble/boomerang-nebula"]
+    },
+    {
+      id: "limits", heading: "How one kelvin compares with deep space and absolute zero",
+      paragraphs: [
+        "Deep space is not at absolute zero. The cosmic microwave background fills the universe and warms it to a few kelvin, and the Boomerang Nebula is colder still. NASA calls the Boomerang the coldest known natural environment, about 20 times warmer than the 0.05-kelvin detector on the XRISM spacecraft, which is an engineered instrument rather than a natural place.",
+        "Absolute zero, about minus 273.15 degrees Celsius, is the lowest possible temperature, where classical thermal motion would vanish. The Boomerang's near-one-kelvin outflow is a temporary phase of a dying star, not a stable icy world. As the gas expands and mixes with its surroundings, it will not stay that cold forever."
+      ], sourceUrls: ["https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures","https://www.jpl.nasa.gov/news/boomerang-nebula-boasts-the-coolest-spot-in-the-universe","https://www.jpl.nasa.gov/news/ghostly-specter-haunts-the-coldest-place-in-the-universe"]
+    }
+  ],
+  "how-fast-does-the-international-space-station-travel": [
+    {
+      id: "short-answer", heading: "About 17,500 mph, circling Earth every 90 minutes",
+      paragraphs: [
+        "The International Space Station travels at about 17,500 miles per hour (28,000 kilometers per hour) as it orbits Earth. At that speed it completes one orbit roughly every 90 minutes, or 90 to 93 minutes depending on altitude, giving the crew about 16 sunrises and sunsets each day.",
+        "It orbits at an average altitude near 250 miles (about 400 kilometers), just above the densest part of the atmosphere. That low altitude is why it must move so quickly: the closer a satellite is to Earth, the faster it must travel to stay in orbit."
+      ], sourceUrls: ["https://www.nasa.gov/missions/station/spot-the-station-frequently-asked-questions","https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-the-international-space-station","https://eol.jsc.nasa.gov/Tools/orbitTutorial.htm"]
+    },
+    {
+      id: "why-fast", heading: "Gravity still pulls strongly at that altitude",
+      paragraphs: [
+        "The station is not beyond Earth's gravity. At its altitude, gravity is still almost as strong as at the surface. The station stays up because it is moving sideways so fast that as it falls toward Earth, the planet's surface curves away beneath it. That continuous free fall is what an orbit is.",
+        "Objects at lower altitudes need higher orbital speeds to keep from falling back to Earth. The station's rapid speed is therefore a consequence of its low orbit, not a sign that gravity has been switched off. Crew members float because they and the station are falling together, not because there is no gravity."
+      ], sourceUrls: ["https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-an-orbit-grades-k-4","https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-the-international-space-station"]
+    },
+    {
+      id: "path", heading: "Its tilted orbit sweeps across most of the planet",
+      paragraphs: [
+        "The station travels west to east at an orbital inclination of 51.6 degrees. Each orbit shifts westward by about 22.9 degrees of longitude as Earth rotates underneath. With roughly 15.5 to 16 orbits per day, the station's ground track shifts westward with each pass, so different parts of Earth lie beneath it through the day.",
+        "Atmospheric drag at that altitude gradually lowers the orbit, so flight controllers periodically reboost the station. Tracking its exact path matters for scheduling observations, planning spacecraft arrivals, and predicting when skywatchers can see it pass overhead."
+      ], sourceUrls: ["https://eol.jsc.nasa.gov/Tools/orbitTutorial.htm"]
+    },
+    {
+      id: "crew", heading: "What the speed means for the crew and skywatchers",
+      paragraphs: [
+        "Despite orbiting at 17,500 mph, the crew does not feel a constant rush of speed. They share the station's motion, and in free fall the sensation is weightlessness. The rapid 90-minute circuit is obvious from the shifting view of Earth and the many sunrises and sunsets.",
+        "For observers on the ground, the station crosses the sky quickly, looking like a bright moving point of light without flashing lights. NASA's tracking data and Spot the Station predictions help people know when it will pass over their location and where to look."
+      ], sourceUrls: ["https://www.nasa.gov/missions/station/spot-the-station-frequently-asked-questions","https://www.nasa.gov/spot-the-station","https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-an-orbit-grades-k-4"]
+    }
+  ],
+  "can-plants-grow-in-space": [
+    {
+      id: "short-answer", heading: "Yes, and astronauts have eaten some of the crops",
+      paragraphs: [
+        "Plants can grow in space, and NASA has tested many crops on the International Space Station. Researchers have grown lettuces, Chinese cabbage, mustard greens, kale, radishes, tomatoes, chile peppers, and zinnia flowers. Astronauts have eaten some of the leafy greens and peppers, adding fresh food to their packaged diets.",
+        "Growing plants in orbit is still difficult. Gravity normally pulls water down into soil and helps roots sense which way is down; in microgravity, water and air move differently. Plant chambers must supply light, water, nutrients, and air in carefully controlled ways."
+      ], sourceUrls: ["https://www.nasa.gov/missions/station/ways-the-international-space-station-helps-us-study-plant-growth-in-space/","https://www.nasa.gov/exploration-research-and-technology/growing-plants-in-space/","https://science.nasa.gov/biological-physical/the-challenges-of-growing-plants-in-space"]
+    },
+    {
+      id: "hardware", heading: "Veggie packs six plants into a carry-on-sized garden",
+      paragraphs: [
+        "NASA's Vegetable Production System, called Veggie, is a low-power chamber about the size of a carry-on suitcase that typically holds six plants. Seeds grow in fabric plant pillows filled with a clay-based growth medium and fertilizer. The pillows help distribute water, nutrients, and air around the roots.",
+        "Water management is the central challenge. Without gravity, fluid forms bubbles and clings to surfaces, so roots can drown in too much water or be cut off from it. Veggie's LED bank supplies mostly red and blue light, which plants use for growth, making the chamber glow magenta. Newer systems test reservoirs, hydroponics, and aeroponics to deliver water and air more reliably."
+      ], sourceUrls: ["https://www.nasa.gov/exploration-research-and-technology/growing-plants-in-space/","https://www.nasa.gov/missions/station/ways-the-international-space-station-helps-us-study-plant-growth-in-space/"]
+    },
+    {
+      id: "experiments", heading: "Experiments tune light, water, and crop choice",
+      paragraphs: [
+        "Plant experiments on the station vary the ratio of red to blue light, fertilizer, water levels, and harvest methods. Veg-04 grew mizuna mustard under different light spectra, and Plant Habitat-04 produced chile peppers. Researchers compare space-grown plants with ground controls by measuring yield, nutrients, microbial communities, and flavor.",
+        "Light affects not only how big a plant grows but also its nutritional content and taste. Crew members have also cared for plants by hand, watering them with syringes and even transplanting seedlings in orbit. Astronauts report that tending plants is enjoyable and relaxing, an unexpected benefit for long missions."
+      ], sourceUrls: ["https://www.nasa.gov/missions/station/ways-the-international-space-station-helps-us-study-plant-growth-in-space/","https://science.nasa.gov/biological-physical/the-challenges-of-growing-plants-in-space","https://www.nasa.gov/exploration-research-and-technology/growing-plants-in-space/"]
+    },
+    {
+      id: "future", heading: "Fresh food matters for future Moon and Mars missions",
+      paragraphs: [
+        "Fresh crops could supplement packaged food on long missions, providing vitamins and variety while reducing reliance on supplies launched from Earth. NASA also studies how tending plants affects crew well-being. Future lunar and Martian habitats would need controlled gardens because those environments have harmful radiation, limited resources, and different gravity.",
+        "The research is still maturing. A tomato experiment on the station produced far fewer ripe fruits than planned after water stress and fungal concerns, and crew members did not eat those tomatoes. NASA called it the first time multiple tomato plants were grown to fruit in space and is applying the lessons to better crop systems."
+      ], sourceUrls: ["https://science.nasa.gov/biological-physical/the-challenges-of-growing-plants-in-space","https://www.nasa.gov/feature/nasa-teams-persevere-through-plant-challenges-in-space","https://www.nasa.gov/missions/station/ways-the-international-space-station-helps-us-study-plant-growth-in-space/"]
+    }
+  ],
+  "how-to-tell-a-planet-from-a-star": [
+    {
+      id: "short-answer", heading: "Planets tend to shine steadily; stars usually twinkle",
+      paragraphs: [
+        "The quickest test is steadiness. Stars are so far away that they appear as single points of light, and moving air in Earth's atmosphere bends and distorts that light, making stars twinkle. Planets are much closer, and their light comes from a small disk rather than one point, so planets tend to shine steadily.",
+        "The test is a useful guide, not an absolute rule. A planet low on the horizon can shimmer through thick atmosphere, and some bright stars may look fairly steady at a glance. If the object is high in a clear sky and does not seem to flicker, it is a good planet candidate."
+      ], sourceUrls: ["https://science.nasa.gov/solar-system/skywatching/whats-up-june-2024-skywatching-tips-from-nasa","https://www.nasa.gov/skywatching"]
+    },
+    {
+      id: "brightness-color", heading: "Brightness and color narrow the possibilities",
+      paragraphs: [
+        "Only a handful of planets are easily visible to the unaided eye: Mercury, Venus, Mars, Jupiter, and Saturn. Venus and Jupiter can be brilliantly bright, outshining most stars. Mars often looks reddish, and Saturn has a pale yellowish tint.",
+        "Color and brightness alone cannot settle the question because stars also come in many colors and brightnesses. A red-looking point could be Mars, but it could also be a red giant star. Use brightness and color as clues, then check motion and a sky chart."
+      ], sourceUrls: ["https://www.nasa.gov/skywatching","https://science.nasa.gov/solar-system/skywatching/whats-up-june-2024-skywatching-tips-from-nasa"]
+    },
+    {
+      id: "movement", heading: "Watch whether the object moves against the stars",
+      paragraphs: [
+        "Planets orbit the Sun, so they gradually change position against the background stars over nights and weeks. That is why planets appear to wander across the sky while the constellations keep their familiar patterns. Both planets and stars still rise in the east and set in the west during a single night as Earth rotates.",
+        "Through binoculars or a small telescope, a planet may show a tiny disk or crescent illuminated by the Sun, while a star remains a point of light. If an object is moving quickly across the sky, it is more likely an aircraft or satellite than a planet."
+      ], sourceUrls: ["https://www.nasa.gov/skywatching","https://science.nasa.gov/solar-system/skywatching/whats-up-june-2024-skywatching-tips-from-nasa","https://science.nasa.gov/skywatching/faq/"]
+    },
+    {
+      id: "check-chart", heading: "Use a sky chart for the date, time, and location",
+      paragraphs: [
+        "A star chart or stargazing app set to your time and location is the most reliable test. If the bright object does not match a plotted star, it is probably a planet. Charts and astronomy apps can also tell you which planets are above the horizon on a given evening.",
+        "Learning which planets are up this month makes identification easier and connects to conjunctions and oppositions. A bright steady light near the Moon might be Venus or Jupiter, while a field of twinkling points is a different kind of target. With practice, steady light, color, and position become quick clues."
+      ], sourceUrls: ["https://science.nasa.gov/skywatching/faq/","https://www.nasa.gov/skywatching","https://science.nasa.gov/solar-system/skywatching/whats-up-june-2024-skywatching-tips-from-nasa"]
+    }
+  ],
+  "what-is-the-solar-cycle": [
+    {
+      id: "short-answer", heading: "An 11-year rhythm in the Sun's magnetic activity",
+      paragraphs: [
+        "The solar cycle is the Sun's repeating pattern of magnetic activity. Over roughly 11 years, activity rises from a quiet period called solar minimum to a busy peak called solar maximum, then falls back again. The exact length varies: cycles have ranged from about 8 to 14 years, with an average near 11.",
+        "Sunspot counts are the longest-running way to track the cycle. At solar maximum the Sun is often dotted with many dark spots; at minimum it can be nearly spotless. This rhythm reflects changes in the Sun's magnetic field, not a cycle of seasons like Earth's."
+      ], sourceUrls: ["https://svs.gsfc.nasa.gov/10804","https://www.nasa.gov/learning-resources/for-kids-and-students/how-does-the-sun-behave","https://science.nasa.gov/sun/sunspots"]
+    },
+    {
+      id: "magnetic", heading: "Tangled magnetic fields produce sunspots and eruptions",
+      paragraphs: [
+        "Sunspots are cooler regions where strong magnetic field lines break through the visible surface. They are markers of active regions, where the magnetic field is tangled and can release energy explosively. More sunspots generally means more solar flares and coronal mass ejections.",
+        "Roughly every 11 years, at the height of the cycle, the Sun's magnetic north and south poles flip. It takes two 11-year cycles, about 22 years, for the poles to return to their original orientation, completing the full magnetic cycle. Sunspots in the two hemispheres also tend to have opposite magnetic orientations."
+      ], sourceUrls: ["https://science.nasa.gov/sun/sunspots","https://www.nasa.gov/learning-resources/for-kids-and-students/how-does-the-sun-behave","https://www.nasa.gov/science-research/heliophysics/how-scientists-around-the-world-track-the-solar-cycle","https://svs.gsfc.nasa.gov/10804"]
+    },
+    {
+      id: "impacts", heading: "Why the cycle matters for Earth and space missions",
+      paragraphs: [
+        "Activity around solar maximum raises the chance of flares and coronal mass ejections, which send bursts of radiation and plasma into space. These events can disturb satellites, disrupt radio and GPS signals, affect power grids, and pose radiation hazards to astronauts.",
+        "More activity does not mean every eruption strikes Earth. Space weather effects depend on the eruption's direction, speed, and the magnetic conditions it encounters. Forecasters watch solar activity to estimate risks, while the cycle itself reminds us that the Sun is a variable star."
+      ], sourceUrls: ["https://www.nasa.gov/learning-resources/for-kids-and-students/how-does-the-sun-behave","https://www.nasa.gov/science-research/heliophysics/how-scientists-around-the-world-track-the-solar-cycle","https://science.nasa.gov/sun/sunspots"]
+    },
+    {
+      id: "tracking", heading: "How the cycle is tracked and predicted",
+      paragraphs: [
+        "People have recorded sunspots for more than 1,000 years and have tracked them in detail with telescopes for about 400 years. Today, scientists still count sunspots by drawing and photographing the Sun, combining those records with spacecraft observations of the Sun's atmosphere and magnetic field. NASA and NOAA use these data to follow the cycle.",
+        "Predicting the strength and timing of a cycle remains difficult because solar cycles overlap and the Sun's internal dynamo is complex. Solar Cycle 25 began in 2019, and each new cycle brings fresh clues about how the Sun's magnetic field is generated and reversed."
+      ], sourceUrls: ["https://www.nasa.gov/science-research/heliophysics/how-scientists-around-the-world-track-the-solar-cycle","https://science.nasa.gov/sun/sunspots","https://svs.gsfc.nasa.gov/10804"]
+    }
+  ],
   "how-did-the-moon-form": [
     {
       id: "short-answer", heading: "A giant impact is the leading explanation",
