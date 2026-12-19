@@ -5,6 +5,167 @@ type GuideEntry = Pick<Guide, "slug" | "title" | "description" | "publishedAt" |
 
 const entries: GuideEntry[] = [
   {
+    slug: "what-is-a-super-earth", publishedAt: "2026-12-19",
+    title: "What Is a Super-Earth?",
+    description: "Super-Earths are planets larger or more massive than Earth. Learn what the label reveals, how scientists study their interiors, and why it does not promise life.",
+    category: "Space Science", tags: ["Super-Earths","Exoplanets","Planet density","Habitability"],
+    sources: [
+      { label: "NASA: What is a super-Earth?", url: "https://science.nasa.gov/exoplanets/super-earth/" },
+      { label: "NASA: Terrestrial planets", url: "https://science.nasa.gov/exoplanets/terrestrial/" },
+      { label: "NASA: The big exoplanet questions", url: "https://science.nasa.gov/exoplanets/big-questions/" }
+    ],
+    relatedPaths: [
+      { label: "How Astronomers Find Planets Around Other Stars", href: "/guides/how-we-find-exoplanets" },
+      { label: "The Habitable Zone Is Not a Promise of Life", href: "/guides/what-the-habitable-zone-means" },
+      { label: "How Do We Study a Distant Planet's Atmosphere?", href: "/guides/how-do-we-study-exoplanet-atmospheres" }
+    ]
+  },
+  {
+    slug: "what-is-a-hot-jupiter", publishedAt: "2026-12-19",
+    title: "What Is a Hot Jupiter?",
+    description: "Hot Jupiters are giant planets in scorching orbits close to their stars. Learn how astronomers find them and why their origins challenge planet formation models.",
+    category: "Space Science", tags: ["Hot Jupiters","Gas giants","Planet migration","Exoplanet atmospheres"],
+    sources: [
+      { label: "NASA: Gas giants and migrating planets", url: "https://science.nasa.gov/exoplanets/gas-giant/" },
+      { label: "NASA JPL: Spitzer studies hot Jupiter atmospheres", url: "https://www.jpl.nasa.gov/news/nasas-spitzer-puts-planets-in-a-petri-dish/" },
+      { label: "NASA JPL: Jupiter's extended family", url: "https://www.jpl.nasa.gov/news/jupiters-extended-family-a-billion-or-more/" }
+    ],
+    relatedPaths: [
+      { label: "How Astronomers Find Planets Around Other Stars", href: "/guides/how-we-find-exoplanets" },
+      { label: "Can You Land on Jupiter?", href: "/guides/can-you-land-on-jupiter" },
+      { label: "How Was the Solar System Formed?", href: "/guides/how-was-the-solar-system-formed" }
+    ]
+  },
+  {
+    slug: "how-do-solar-sails-work", publishedAt: "2026-12-19",
+    title: "How Do Solar Sails Work?",
+    description: "Solar sails use the gentle pressure of sunlight to change a spacecraft's orbit. Learn how photons provide thrust and why a large, lightweight sail matters.",
+    category: "Missions", tags: ["Solar sails","Photon pressure","Spacecraft propulsion","Composite booms"],
+    sources: [
+      { label: "NASA Space Place: Solar sailing", url: "https://spaceplace.nasa.gov/review/sailmast/solar_sailing.html" },
+      { label: "NASA: Advanced Composite Solar Sail System design", url: "https://www.nasa.gov/general/nasa-next-generation-solar-sail-boom-technology-ready-for-launch/" },
+      { label: "NASA: Space Storm Solar Sail Sentinel", url: "https://www.nasa.gov/space-storm-solar-sail-sentinel-s5/" },
+      { label: "NASA: Diffractive lightsails and navigation", url: "https://www.nasa.gov/general/diffractive-lightsails/" }
+    ],
+    relatedPaths: [
+      { label: "How Do Spacecraft Steer Without Air?", href: "/guides/how-do-spacecraft-steer-in-space" },
+      { label: "How Do Ion Engines Work?", href: "/guides/how-do-ion-engines-work" },
+      { label: "What Is the Solar Wind?", href: "/guides/what-is-the-solar-wind" }
+    ]
+  },
+  {
+    slug: "how-do-ion-engines-work", publishedAt: "2026-12-19",
+    title: "How Do Ion Engines Work?",
+    description: "Ion engines use electricity to accelerate charged propellant and slowly reshape a spacecraft's orbit. Learn why their small thrust can make long missions possible.",
+    category: "Missions", tags: ["Ion propulsion","Dawn mission","Xenon","Electric propulsion"],
+    sources: [
+      { label: "NASA Dawn: Ion propulsion", url: "https://science.nasa.gov/mission/dawn/technology/ion-propulsion/" },
+      { label: "NASA Dawn: Spacecraft and electrical power", url: "https://science.nasa.gov/mission/dawn/technology/spacecraft/" },
+      { label: "NASA Dawn: Frequently asked questions", url: "https://science.nasa.gov/mission/dawn/faq/" }
+    ],
+    relatedPaths: [
+      { label: "How Do Rockets Work in Space Without Air?", href: "/guides/how-do-rockets-work-in-space" },
+      { label: "How Do Solar Sails Work?", href: "/guides/how-do-solar-sails-work" },
+      { label: "How Do Spacecraft Get Power Far From the Sun?", href: "/guides/how-do-spacecraft-get-power-far-from-sun" }
+    ]
+  },
+  {
+    slug: "what-are-the-van-allen-radiation-belts", publishedAt: "2026-12-19",
+    title: "What Are the Van Allen Radiation Belts?",
+    description: "The Van Allen belts contain energetic particles trapped by Earth's magnetic field. Learn how they were discovered, how storms change them, and why missions care.",
+    category: "Space Science", tags: ["Van Allen belts","Magnetosphere","Space radiation","Explorer 1"],
+    sources: [
+      { label: "NASA: What are the Van Allen belts?", url: "https://science.nasa.gov/biological-physical/stories/van-allen-belts/" },
+      { label: "NASA: A short history of Earth's radiation belts", url: "https://www.nasa.gov/history/a-short-history-of-earths-radiation-belts/" },
+      { label: "NASA: Temporary radiation belts after the May 2024 storm", url: "https://science.nasa.gov/science-research/heliophysics/nasa-cubesat-finds-new-radiation-belts-after-may-2024-solar-storm/" }
+    ],
+    relatedPaths: [
+      { label: "Why Does Earth Have a Magnetic Field?", href: "/guides/why-does-earth-have-a-magnetic-field" },
+      { label: "Auroras and Space Weather", href: "/guides/auroras-and-space-weather" },
+      { label: "Earth Orbits and Lagrange Points", href: "/guides/orbits-and-lagrange-points" }
+    ]
+  },
+  {
+    slug: "why-does-triton-orbit-neptune-backwards", publishedAt: "2026-12-19",
+    title: "Why Does Triton Orbit Neptune Backwards?",
+    description: "Triton circles Neptune against the planet's rotation, a clue that it was captured. Explore the evidence and how its unusual arrival may have heated this icy moon.",
+    category: "Solar System", tags: ["Triton","Neptune moons","Retrograde orbits","Tidal heating"],
+    sources: [
+      { label: "NASA: Triton facts", url: "https://science.nasa.gov/neptune/moons/triton/" },
+      { label: "Hammond and Collins: Triton's captured youth and tidal heating", url: "https://iopscience.iop.org/article/10.3847/PSJ/ad6744" }
+    ],
+    relatedPaths: [
+      { label: "Uranus and Neptune: What Makes an Ice Giant?", href: "/guides/uranus-and-neptune-ice-giants" },
+      { label: "What Is the Kuiper Belt Beyond Neptune?", href: "/guides/what-is-the-kuiper-belt" },
+      { label: "How Can Ice Volcanoes Exist?", href: "/guides/how-can-ice-volcanoes-exist" }
+    ]
+  },
+  {
+    slug: "what-is-the-local-group", publishedAt: "2026-12-19",
+    title: "What Is the Local Group of Galaxies?",
+    description: "The Local Group is the Milky Way's family of neighboring galaxies. Meet Andromeda, Triangulum, and the dwarfs, and see how a galaxy group fits into the cosmic web.",
+    category: "Deep Space", tags: ["Local Group","Andromeda","Triangulum","Galaxy groups"],
+    sources: [
+      { label: "NASA: Galaxies and our Milky Way", url: "https://science.nasa.gov/universe/galaxies/" },
+      { label: "NASA: Groups, clusters, and large-scale structures", url: "https://science.nasa.gov/universe/galaxies/large-scale-structures/" },
+      { label: "NASA Imagine the Universe: The Local Group", url: "https://imagine.gsfc.nasa.gov/features/cosmic/local_group_info.html" }
+    ],
+    relatedPaths: [
+      { label: "Galaxies and the Milky Way", href: "/guides/galaxies-and-our-milky-way" },
+      { label: "How to Find the Andromeda Galaxy", href: "/guides/how-to-find-andromeda-galaxy" },
+      { label: "What Happens When Two Galaxies Collide?", href: "/guides/what-happens-when-galaxies-collide" }
+    ]
+  },
+  {
+    slug: "how-to-find-the-southern-cross", publishedAt: "2026-12-19",
+    title: "How to Find the Southern Cross and True South",
+    description: "Find Crux, the Southern Cross, using a local star chart and the Pointer stars. Learn how its long axis helps locate the south celestial pole and true south.",
+    category: "Skywatching", tags: ["Southern Cross","Crux","South celestial pole","Southern sky"],
+    sources: [
+      { label: "ESO: The Southern Cross and Coalsack", url: "https://www.eso.org/public/images/yb_southern_cross_cc/" },
+      { label: "Te Ara: Navigating by the Southern Cross", url: "https://teara.govt.nz/en/diagram/7486/navigating-by-the-southern-cross" },
+      { label: "Astronomical Society of NSW: Observing the southern sky", url: "https://www.asnsw.com/i2ao4" }
+    ],
+    relatedPaths: [
+      { label: "Constellations and Star Charts for Beginners", href: "/guides/constellations-and-star-charts" },
+      { label: "Find Polaris and Estimate Your Latitude", href: "/guides/find-polaris-and-true-north" },
+      { label: "Altitude and Azimuth", href: "/guides/sky-coordinates-altitude-and-azimuth" }
+    ]
+  },
+  {
+    slug: "what-is-a-kilonova", publishedAt: "2026-12-19",
+    title: "What Is a Kilonova?",
+    description: "A kilonova is the fading glow of radioactive debris from a merger involving a neutron star. Learn how its light reveals heavy elements and complements gravitational waves.",
+    category: "Deep Space", tags: ["Kilonovae","Neutron star mergers","Heavy elements","GW170817"],
+    sources: [
+      { label: "NASA Hubble: Neutron star collision creates a kilonova", url: "https://science.nasa.gov/asset/hubble/neutron-star-collision-creates-kilonova/" },
+      { label: "US Department of Energy: Neutron star mergers create heavy elements", url: "https://www.energy.gov/science/henp/articles/neutron-star-mergers-create-heavy-elements" },
+      { label: "NASA Webb: Heavy element detected after a star merger", url: "https://science.nasa.gov/missions/webb/nasas-webb-makes-first-detection-of-heavy-element-from-star-merger/" }
+    ],
+    relatedPaths: [
+      { label: "Pulsars and Neutron Stars", href: "/guides/neutron-stars-and-pulsars" },
+      { label: "Gravitational Waves: Read a LIGO Chirp", href: "/guides/gravitational-waves-and-ligo" },
+      { label: "Where Does Gold Come From in Space?", href: "/guides/where-does-gold-come-from-in-space" },
+      { label: "What Is a Gamma-Ray Burst?", href: "/guides/what-is-a-gamma-ray-burst" }
+    ]
+  },
+  {
+    slug: "what-is-an-einstein-ring", publishedAt: "2026-12-19",
+    title: "What Is an Einstein Ring?",
+    description: "An Einstein ring forms when gravity bends a distant galaxy's light around a foreground object. Learn what the alignment reveals about galaxies and hidden mass.",
+    category: "Deep Space", tags: ["Einstein rings","Gravitational lensing","Euclid","Dark matter"],
+    sources: [
+      { label: "NASA Hubble: Gravitational lenses and Einstein rings", url: "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubbles-gravitational-lenses/" },
+      { label: "ESA: Euclid discovers an Einstein ring around NGC 6505", url: "https://www.esa.int/Science_Exploration/Space_Science/Euclid/Euclid_discovers_a_stunning_Einstein_ring" },
+      { label: "ESA: Strong gravitational lenses captured by Euclid", url: "https://www.esa.int/media/strong-gravitational-lenses-captured-by-euclid" }
+    ],
+    relatedPaths: [
+      { label: "What Is Gravitational Lensing?", href: "/guides/what-is-gravitational-lensing" },
+      { label: "Dark Matter vs. Dark Energy", href: "/guides/dark-matter-vs-dark-energy" },
+      { label: "How to Read a Space Image Beyond the Colors", href: "/guides/how-to-read-space-images" }
+    ]
+  },
+  {
     slug: "how-was-the-solar-system-formed", publishedAt: "2026-12-18",
     title: "How Was the Solar System Formed?",
     description: "The solar system formed about 4.6 billion years ago from a collapsing cloud of gas and dust. Learn how a spinning disk built the Sun, planets, and leftovers.",
@@ -300,6 +461,7 @@ const entries: GuideEntry[] = [
       { label: "NASA: Earth's magnetosphere", url: "https://science.nasa.gov/science-research/planetary-science/earths-magnetosphere" }
     ],
     relatedPaths: [
+      { label: "What Are the Van Allen Radiation Belts?", href: "/guides/what-are-the-van-allen-radiation-belts" },
       { label: "Auroras and Space Weather: Why the Sky Glows", href: "/guides/auroras-and-space-weather" },
       { label: "What Is the Solar Wind?", href: "/guides/what-is-the-solar-wind" },
       { label: "How Did Mars Lose Most of Its Atmosphere?", href: "/guides/how-did-mars-lose-its-atmosphere" },
@@ -417,6 +579,7 @@ const entries: GuideEntry[] = [
       { label: "NASA: Guidance, navigation, and control", url: "https://www.nasa.gov/smallsat-institute/sst-soa/guidance-navigation-and-control/" }
     ],
     relatedPaths: [
+      { label: "How Do Solar Sails Work?", href: "/guides/how-do-solar-sails-work" },
       { label: "How Do Rockets Work in Space Without Air?", href: "/guides/how-do-rockets-work-in-space" },
       { label: "Earth Orbits and Lagrange Points: Where Missions Go", href: "/guides/orbits-and-lagrange-points" },
       { label: "Talking to Spacecraft: Signals, Antennas, and Delay", href: "/guides/deep-space-communication-and-light-delay" }
@@ -1108,6 +1271,7 @@ const entries: GuideEntry[] = [
       { label: "NASA Glenn: Newton's laws of motion", url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/" }
     ],
     relatedPaths: [
+      { label: "How Do Ion Engines Work?", href: "/guides/how-do-ion-engines-work" },
       { label: "Can fire burn in space?", href: "/guides/can-fire-burn-in-space" },
       { label: "Why rockets curve after launch", href: "/guides/why-do-rockets-curve-after-launch" },
       { label: "Rocket stages and deployment", href: "/guides/rocket-stages-fairings-and-deployment" },
@@ -1305,6 +1469,7 @@ const entries: GuideEntry[] = [
       { label: "ESA: Weak lensing and dark matter", url: "https://www.esa.int/ESA_Multimedia/Videos/2024/09/Weak_gravitational_lensing_how_Euclid_maps_dark_matter" }
     ],
     relatedPaths: [
+      { label: "What Is an Einstein Ring?", href: "/guides/what-is-an-einstein-ring" },
       { label: "Dark matter and dark energy", href: "/guides/dark-matter-vs-dark-energy" },
       { label: "How we find exoplanets", href: "/guides/how-we-find-exoplanets" },
       { label: "Webb and Hubble compared", href: "/guides/webb-and-hubble-compared" }
@@ -2555,6 +2720,7 @@ const entries: GuideEntry[] = [
       { label: "NASA: What Is the Universe?", url: "https://science.nasa.gov/exoplanets/what-is-the-universe/" }
     ],
     relatedPaths: [
+      { label: "What Is the Local Group of Galaxies?", href: "/guides/what-is-the-local-group" },
       { label: "Seeing the Milky Way from inside", href: "/guides/how-can-we-see-the-milky-way-from-inside" },
       { label: "How many stars are in the Milky Way?", href: "/guides/how-many-stars-in-the-milky-way" },
       { label: "What happens when galaxies collide?", href: "/guides/what-happens-when-galaxies-collide" },
@@ -2579,6 +2745,7 @@ const entries: GuideEntry[] = [
       { label: "NASA: 10 Steps to Confirm a Planet Around Another Star", url: "https://science.nasa.gov/universe/exoplanets/10-steps-to-confirm-a-planet-around-another-star/" }
     ],
     relatedPaths: [
+      { label: "What Is a Hot Jupiter?", href: "/guides/what-is-a-hot-jupiter" },
       { label: "Do all stars have planets?", href: "/guides/do-all-stars-have-planets" },{ label: "Planets that orbit two stars", href: "/guides/can-a-planet-orbit-two-stars" }, { label: "Read discovery briefs", href: "/briefs" }, { label: "Understand habitable zones", href: "/guides/what-the-habitable-zone-means" },
       { label: "How Do We Study a Distant Planet's Atmosphere?", href: "/guides/how-do-we-study-exoplanet-atmospheres" }
     ]
@@ -2596,6 +2763,7 @@ const entries: GuideEntry[] = [
       { label: "NASA: How We Find and Characterize Exoplanets", url: "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/" }
     ],
     relatedPaths: [
+      { label: "What Is a Super-Earth?", href: "/guides/what-is-a-super-earth" },
       { label: "Could a tidally locked planet support life?", href: "/guides/can-tidally-locked-planets-support-life" },
       { label: "What is a rogue planet?", href: "/guides/what-is-a-rogue-planet" },
       { label: "Why is Venus hotter than Mercury?", href: "/guides/why-is-venus-hotter-than-mercury" },
@@ -2998,6 +3166,7 @@ const entries: GuideEntry[] = [
       { label: "NASA Goddard: Finding Latitude with the Pole Star", url: "https://pwg.gsfc.nasa.gov/stargaze/Snavigat.htm" }
     ],
     relatedPaths: [
+      { label: "How to Find the Southern Cross and True South", href: "/guides/how-to-find-the-southern-cross" },
       { label: "Read altitude and azimuth", href: "/guides/sky-coordinates-altitude-and-azimuth" },
       { label: "Identify star patterns", href: "/guides/constellations-and-star-charts" },
       { label: "How to Find the Big Dipper in the Night Sky", href: "/guides/how-to-find-the-big-dipper" }
@@ -3090,7 +3259,9 @@ const entries: GuideEntry[] = [
       { label: "NASA: Neptune Facts", url: "https://science.nasa.gov/neptune/neptune-facts/" },
       { label: "NASA: Color and Haze on the Ice Giants", url: "https://science.nasa.gov/solar-system/why-uranus-and-neptune-are-different-colors/" }
     ],
-    relatedPaths: [{ label: "The evidence for diamond rain", href: "/guides/does-it-rain-diamonds-on-neptune" }, { label: "Read a space image", href: "/guides/how-to-read-space-images" }, { label: "Compare with Saturn", href: "/guides/saturn-rings-and-changing-views" },
+    relatedPaths: [
+      { label: "Why Does Triton Orbit Neptune Backwards?", href: "/guides/why-does-triton-orbit-neptune-backwards" },
+      { label: "The evidence for diamond rain", href: "/guides/does-it-rain-diamonds-on-neptune" }, { label: "Read a space image", href: "/guides/how-to-read-space-images" }, { label: "Compare with Saturn", href: "/guides/saturn-rings-and-changing-views" },
       { label: "Why Is Neptune Blue? Its Real Color Explained", href: "/guides/why-is-neptune-blue" }
     ]
   },
@@ -3174,7 +3345,9 @@ const entries: GuideEntry[] = [
       { label: "NASA Goddard: Neutron Stars and Pulsars", url: "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html" },
       { label: "NASA Hubble: Pulsars", url: "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-pulsars/" }
     ],
-    relatedPaths: [{ label: "Meet an extreme magnetar", href: "/guides/what-is-a-magnetar" }, { label: "Follow stellar life cycles", href: "/guides/how-stars-are-born-and-die" }, { label: "See how mergers are measured", href: "/guides/gravitational-waves-and-ligo" }]
+    relatedPaths: [
+      { label: "What Is a Kilonova?", href: "/guides/what-is-a-kilonova" },
+      { label: "Meet an extreme magnetar", href: "/guides/what-is-a-magnetar" }, { label: "Follow stellar life cycles", href: "/guides/how-stars-are-born-and-die" }, { label: "See how mergers are measured", href: "/guides/gravitational-waves-and-ligo" }]
   },
   {
     slug: "gravitational-waves-and-ligo", publishedAt: "2026-11-09",

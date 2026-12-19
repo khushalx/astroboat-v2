@@ -2,6 +2,306 @@ import type { Guide } from "@/lib/guides";
 
 // Editorial copy lives separately from routing, tags, and publication metadata.
 export const guideSections: Record<string, Guide["sections"]> = {
+  "what-is-a-super-earth": [
+    {
+      id: "short-answer", heading: "A size or mass label for a diverse family of planets",
+      paragraphs: [
+        "A super-Earth is an exoplanet larger or more massive than Earth but smaller or less massive than Neptune. The term describes a broad class, with definitions that vary between studies. It does not establish that a world has continents, oceans, breathable air, or life.",
+        "Our solar system has no confirmed planet between Earth and Neptune in size, even though such worlds are common in exoplanet surveys. Their absence here makes the name especially easy to misread: scientists are describing a range of planets we cannot study close up."
+      ], sourceUrls: ["https://science.nasa.gov/exoplanets/super-earth/"]
+    },
+    {
+      id: "composition", heading: "A bigger planet need not be a bigger Earth",
+      paragraphs: [
+        "Some super-Earths may be predominantly rocky. Others could contain substantial water or thick gaseous envelopes, making their conditions very different from Earth's. At the larger end, labels such as sub-Neptune or mini-Neptune also appear; the terminology alone does not settle the composition.",
+        "Terrestrial means that rock or iron dominates a planet's bulk composition. Super-Earth describes its position in a size or mass range. A planet can fit both descriptions, but calling something a super-Earth without further measurements leaves its physical nature uncertain."
+      ], sourceUrls: ["https://science.nasa.gov/exoplanets/super-earth/","https://science.nasa.gov/exoplanets/terrestrial/"]
+    },
+    {
+      id: "measurements", heading: "Mass and radius together constrain the interior",
+      paragraphs: [
+        "When a planet transits its star, the dip in starlight helps measure its radius relative to the star. The star's gravitational wobble can constrain the planet's mass. Astronomers combine these measurements to calculate an average density and compare possible mixtures of rock, metal, water, and gas.",
+        "Density is a clue rather than a unique interior map. Different arrangements of materials can produce similar overall measurements, and uncertainties in the star affect the inferred planet properties. A claim about an ocean or atmosphere needs evidence beyond the super-Earth label."
+      ], sourceUrls: ["https://science.nasa.gov/exoplanets/big-questions/"]
+    },
+    {
+      id: "habitability", heading: "Read claims about habitability separately",
+      paragraphs: [
+        "A rocky planet in its star's habitable zone is worth investigating because liquid surface water could be possible under suitable atmospheric conditions. That combination still does not demonstrate an ocean, a temperate climate, or an atmosphere that has survived the star's radiation.",
+        "When reading a discovery, check which quantities were measured and which were modeled. Radius, mass, orbit, and atmospheric observations answer different questions. Keeping those distinctions visible makes a super-Earth discovery interesting without turning an unfamiliar planet into an established second home."
+      ], sourceUrls: ["https://science.nasa.gov/exoplanets/terrestrial/","https://science.nasa.gov/exoplanets/big-questions/"]
+    }
+  ],
+  "what-is-a-hot-jupiter": [
+    {
+      id: "short-answer", heading: "A gas giant orbiting very close to its star",
+      paragraphs: [
+        "A hot Jupiter is a giant planet that orbits so close to its star that intense starlight heats its atmosphere to extreme temperatures. Many complete an orbit in only a few days. The name compares their giant, gas-rich nature with Jupiter, whose orbit is much colder and farther from the Sun.",
+        "These planets overturned the expectation that other planetary systems would resemble ours. A giant world can occupy an orbit far inside Mercury's distance from the Sun, showing that the arrangement of our own planets is only one possible outcome of planet formation."
+      ], sourceUrls: ["https://science.nasa.gov/exoplanets/gas-giant/","https://www.jpl.nasa.gov/news/jupiters-extended-family-a-billion-or-more/"]
+    },
+    {
+      id: "discovery", heading: "Their stars reveal them even when the planets are unseen",
+      paragraphs: [
+        "The discovery of 51 Pegasi b in 1995 provided the first confirmed planet orbiting a Sun-like star. Astronomers detected the star's periodic motion toward and away from Earth, caused by the gravitational pull of its closely orbiting companion. The planet itself did not need to be photographed.",
+        "For systems aligned so that the planet crosses the star's face, repeated transits give another way to study an orbit. Observations as a hot Jupiter passes behind its star can also isolate the planet's contribution to the system's light, providing information about its atmosphere."
+      ], sourceUrls: ["https://www.jpl.nasa.gov/news/nasas-spitzer-puts-planets-in-a-petri-dish/"]
+    },
+    {
+      id: "migration", heading: "How they reached those orbits remains an active question",
+      paragraphs: [
+        "One possibility is that a giant formed farther out and migrated inward through interactions with the young disk of gas. Another involves gravitational encounters that changed its orbit, followed by tidal effects that made the path more circular. Formation close to the star is also investigated.",
+        "These explanations make different predictions about orbital shapes, alignments, and neighboring planets. Finding a hot Jupiter does not identify its history automatically. Astronomers compare many systems, including young ones, to work out which routes operate and whether more than one is needed."
+      ], sourceUrls: ["https://science.nasa.gov/exoplanets/gas-giant/","https://www.jpl.nasa.gov/news/jupiters-extended-family-a-billion-or-more/"]
+    },
+    {
+      id: "atmospheres", heading: "Their heat makes them useful atmospheric laboratories",
+      paragraphs: [
+        "Infrared observations let astronomers investigate how hot Jupiter atmospheres absorb and emit energy. Differences between day and night, atmospheric circulation, clouds, and chemical composition all influence the measured light. Worlds with similar masses can consequently have very different atmospheric behavior.",
+        "Illustrations often show dramatic bands or glowing surfaces, but many discoveries rely on unresolved measurements of a combined star and planet. Look for the actual observable: a spectrum, a change in brightness, or an orbital measurement. Those data support the physical interpretation behind the artwork."
+      ], sourceUrls: ["https://www.jpl.nasa.gov/news/nasas-spitzer-puts-planets-in-a-petri-dish/","https://www.jpl.nasa.gov/news/jupiters-extended-family-a-billion-or-more/"]
+    }
+  ],
+  "how-do-solar-sails-work": [
+    {
+      id: "short-answer", heading: "Sunlight transfers momentum to a reflective sheet",
+      paragraphs: [
+        "A solar sail propels a spacecraft using the pressure of sunlight. Photons carry momentum, and when they reflect from a sail they transfer a small push to it. A broad, lightweight sheet collects enough light for that gentle force to change the spacecraft's motion over time.",
+        "The familiar sailboat comparison has a limit: an ordinary solar sail is pushed by light, rather than by the solar wind's charged particles. It does not need air around it. The pressure is weak, but in suitable conditions it can act for long periods."
+      ], sourceUrls: ["https://spaceplace.nasa.gov/review/sailmast/solar_sailing.html"]
+    },
+    {
+      id: "steering", heading: "Tilting the sail changes the direction of the push",
+      paragraphs: [
+        "The direction and strength of the force depend on how the sail redirects sunlight. By changing its orientation, a spacecraft can change its orbit. Solar sailing is therefore more flexible than simply drifting directly away from the Sun with a reflective sheet held flat.",
+        "The available pressure also depends on distance from the Sun. Mission designers must account for the changing light level, spacecraft mass, and achievable sail angles when planning a trajectory. A sail's useful performance comes from the whole flight design, not its area alone."
+      ], sourceUrls: ["https://www.nasa.gov/general/diffractive-lightsails/"]
+    },
+    {
+      id: "engineering", heading: "A large sail must pack small and deploy reliably",
+      paragraphs: [
+        "Collecting more sunlight helps, while carrying extra mass reduces acceleration. Engineers consequently need thin reflective films and support structures that are light, stable, and compact enough for launch. Extending the sheet without tearing, tangling, or losing its intended shape is a central challenge.",
+        "NASA's Advanced Composite Solar Sail System was designed around deployable composite booms that can flatten and roll up for storage. Its design illustrates why the supports matter as much as the shiny membrane: a useful sail needs predictable geometry after it unfolds in space."
+      ], sourceUrls: ["https://www.nasa.gov/general/nasa-next-generation-solar-sail-boom-technology-ready-for-launch/"]
+    },
+    {
+      id: "missions", heading: "Persistent thrust can support unusual observing positions",
+      paragraphs: [
+        "Solar sails are attractive for missions that need a sustained small force, including proposed space-weather observatories. Radiation pressure can help spacecraft use observing positions that would otherwise demand continuing expenditure of conventional propellant. Watching the Sun from useful vantage points could improve knowledge of approaching solar disturbances.",
+        "The sail supplies propulsion without consuming onboard propellant for that push. The spacecraft still needs electrical power, communications, guidance, and a launch vehicle. Evaluating a proposed mission means asking whether its sunlight, sail control, and operating environment meet the actual scientific objective."
+      ], sourceUrls: ["https://www.nasa.gov/space-storm-solar-sail-sentinel-s5/","https://www.nasa.gov/general/nasa-next-generation-solar-sail-boom-technology-ready-for-launch/"]
+    }
+  ],
+  "how-do-ion-engines-work": [
+    {
+      id: "short-answer", heading: "Electric fields accelerate charged propellant",
+      paragraphs: [
+        "An ion engine uses electrical energy to accelerate charged particles and expel them as a fast exhaust. Conservation of momentum pushes the spacecraft in the opposite direction. It is still a rocket: it carries propellant and throws that material away to change its motion.",
+        "NASA's Dawn spacecraft used xenon, a heavy, chemically inert gas that can be stored compactly. Ion propulsion uses small quantities efficiently, making it valuable when a mission needs a large accumulated change in velocity and has time to build it up gradually."
+      ], sourceUrls: ["https://science.nasa.gov/mission/dawn/faq/"]
+    },
+    {
+      id: "inside-thruster", heading: "Dawn turned sunlight into a high-speed exhaust",
+      paragraphs: [
+        "Dawn's solar arrays supplied electricity to ionize xenon and accelerate it through electrically charged grids. Removing electrons creates positively charged ions that respond to the electric field. The energy driving the exhaust comes from the electrical system, rather than from burning xenon with an oxidizer.",
+        "The spacecraft also added electrons to the outgoing beam to keep the exhaust electrically neutral overall. That detail matters because a propulsion system must manage charge as well as momentum. The thruster, power supply, propellant feed, and control electronics work together as a system."
+      ], sourceUrls: ["https://science.nasa.gov/mission/dawn/technology/spacecraft/"]
+    },
+    {
+      id: "small-thrust", heading: "A tiny push adds up over months and years",
+      paragraphs: [
+        "At maximum thrust, one Dawn engine produced about 91 millinewtons, comparable to the weight of a sheet of paper held in your hand. NASA described its acceleration as taking roughly four days to gain 60 miles per hour. The immediate push was small, despite the high exhaust speed.",
+        "Long operating periods changed the picture. Dawn used sustained thrust to reshape its journey and enter orbit around both Vesta and Ceres. Its engines operated one at a time, with the spacecraft's trajectory designed around extended propulsion rather than a few brief, powerful burns."
+      ], sourceUrls: ["https://science.nasa.gov/mission/dawn/technology/ion-propulsion/"]
+    },
+    {
+      id: "tradeoffs", heading: "Efficiency, power, and thrust answer different questions",
+      paragraphs: [
+        "High exhaust speed reduces how much propellant is needed for a given velocity change, but does not guarantee strong acceleration. Available electrical power limits how much material an engine can accelerate. Dawn's solar arrays therefore formed an essential part of its propulsion capability, and their output decreased farther from the Sun.",
+        "An engine this gentle cannot lift a spacecraft from Earth's surface, so Dawn launched on a conventional rocket. Once in space, mission planners could trade travel time against propellant savings. Electric propulsion is especially useful when that trade fits the destination and the science schedule."
+      ], sourceUrls: ["https://science.nasa.gov/mission/dawn/faq/","https://science.nasa.gov/mission/dawn/technology/spacecraft/"]
+    }
+  ],
+  "what-are-the-van-allen-radiation-belts": [
+    {
+      id: "short-answer", heading: "Earth's magnetic field traps energetic particles",
+      paragraphs: [
+        "The Van Allen radiation belts are regions around Earth where its magnetic field traps high-energy charged particles. They are usually described as two broad belts containing electrons and protons. Their shapes, particle populations, and intensity change as the surrounding space environment changes.",
+        "These regions belong to Earth's magnetosphere, the environment shaped by its magnetic field. The same field that helps shield Earth from incoming particles can retain energetic particles around the planet. A protective magnetic environment can therefore also contain locations that challenge spacecraft operations."
+      ], sourceUrls: ["https://science.nasa.gov/biological-physical/stories/van-allen-belts/","https://science.nasa.gov/science-research/heliophysics/nasa-cubesat-finds-new-radiation-belts-after-may-2024-solar-storm/"]
+    },
+    {
+      id: "discovery", heading: "Early satellites revealed an unexpected environment",
+      paragraphs: [
+        "James Van Allen's team supplied a particle experiment for Explorer 1, the first American satellite, launched in 1958. Measurements from Explorer 1 and Explorer 3 helped reveal charged radiation trapped around Earth. Additional spacecraft observations established the second, outer belt later that year.",
+        "Before these flights, scientists knew magnetic fields could trap ions and electrons, but had not demonstrated this persistent population around Earth. The discovery showed how a relatively small instrument could transform understanding of the environment that new space missions were entering."
+      ], sourceUrls: ["https://www.nasa.gov/history/a-short-history-of-earths-radiation-belts/"]
+    },
+    {
+      id: "changing-belts", heading: "Two belts is a useful overview, not a fixed inventory",
+      paragraphs: [
+        "Solar disturbances can energize, redistribute, or remove trapped particles. NASA's CIRBE satellite measurements revealed two additional temporary belts associated with the May 2024 solar storm. One included an unusual population of energetic protons, demonstrating that individual storms can produce different radiation environments.",
+        "Such results explain why a simple diagram with two colored rings is only an introduction. A useful operational description needs the particle energies, location, and time of measurement. Scientists use instruments and models to track this variability rather than assuming the belts stay unchanged."
+      ], sourceUrls: ["https://science.nasa.gov/science-research/heliophysics/nasa-cubesat-finds-new-radiation-belts-after-may-2024-solar-storm/"]
+    },
+    {
+      id: "spaceflight", heading: "Missions manage exposure rather than meeting a solid barrier",
+      paragraphs: [
+        "Energetic particles can damage electronics and pose hazards to astronauts. Spacecraft designers consider shielding, component resilience, and the route and time spent in the radiation environment. A mission crossing the belts has a different exposure history from one that repeatedly travels through them.",
+        "The belts are traversable: Apollo 8 carried astronauts beyond them on its journey around the Moon in 1968. Their existence makes radiation planning necessary, rather than making deep-space travel impossible. Evaluating exposure requires the actual trajectory and spacecraft, not merely the statement that a belt was crossed."
+      ], sourceUrls: ["https://science.nasa.gov/biological-physical/stories/van-allen-belts/","https://science.nasa.gov/science-research/heliophysics/nasa-cubesat-finds-new-radiation-belts-after-may-2024-solar-storm/"]
+    }
+  ],
+  "why-does-triton-orbit-neptune-backwards": [
+    {
+      id: "short-answer", heading: "A backward orbit points to a captured world",
+      paragraphs: [
+        "Triton orbits Neptune in the opposite direction to the planet's rotation, a motion called retrograde. It is the only large moon in our solar system with that arrangement. Scientists interpret the unusual orbit as strong evidence that Neptune captured a previously independent icy body.",
+        "NASA identifies the Kuiper Belt as Triton's likely original home and notes its similarities to Pluto. Its orbit carries information about how it arrived, rather than merely describing where it happens to be today. The exact capture history remains a subject of research."
+      ], sourceUrls: ["https://science.nasa.gov/neptune/moons/triton/"]
+    },
+    {
+      id: "capture", heading: "Capture required a way to change the encounter's energy",
+      paragraphs: [
+        "A passing object does not automatically become a moon just because a planet attracts it. A successful capture must change the encounter's energy enough to leave the object bound. One leading scenario has Triton arriving as part of a binary, with a companion scattered away during the encounter.",
+        "That exchange could leave Triton on an initially stretched orbit around Neptune. Scientists model such encounters and the later orbital evolution to test whether they can reproduce the system. The observed backward motion is a firm clue; a particular simulated encounter is a proposed explanation."
+      ], sourceUrls: ["https://iopscience.iop.org/article/10.3847/PSJ/ad6744"]
+    },
+    {
+      id: "heating", heading: "The changing orbit could have heated the ice",
+      paragraphs: [
+        "After capture, repeated tidal deformation on an elongated orbit could have generated heat inside Triton while the orbit became more circular. A 2024 modeling study by Hammond and Collins found that feedback between ice melting and tidal heating could extend this active phase for billions of years.",
+        "The model links a possible long-lived ocean and later resurfacing to Triton's captured origin. It does not constitute a direct observation of an ocean today. Interior properties and past orbital conditions remain uncertain, so the proposed history must be tested against the available surface and orbital evidence."
+      ], sourceUrls: ["https://iopscience.iop.org/article/10.3847/PSJ/ad6744"]
+    },
+    {
+      id: "observations", heading: "Backward orbit does not mean it cannot keep one face inward",
+      paragraphs: [
+        "Triton is synchronously rotating: it keeps the same hemisphere toward Neptune. That describes how its spin matches its orbital period. Retrograde describes its orbital direction relative to Neptune's rotation. These statements concern different relationships, so both can be true at once.",
+        "Voyager 2's 1989 flyby revealed a remarkably cold world with nitrogen ice and active geysers. Those observations establish that this distant moon has a complex surface environment. Combining its geology with the unusual orbit makes Triton a valuable test of how captured moons evolve."
+      ], sourceUrls: ["https://science.nasa.gov/neptune/moons/triton/"]
+    }
+  ],
+  "what-is-the-local-group": [
+    {
+      id: "short-answer", heading: "The Milky Way belongs to a gravitational family",
+      paragraphs: [
+        "The Local Group is the collection of neighboring galaxies that includes the Milky Way, Andromeda, Triangulum, and many smaller galaxies. Gravity binds the group together. It extends across millions of light-years, far beyond the stars and gas inside our own galaxy.",
+        "The word local refers to the scale of the universe. A nearby star is part of our galaxy, while a nearby galaxy can be millions of light-years away. The Local Group is a useful next step outward when placing the solar system in its larger setting."
+      ], sourceUrls: ["https://science.nasa.gov/universe/galaxies/large-scale-structures/","https://imagine.gsfc.nasa.gov/features/cosmic/local_group_info.html"]
+    },
+    {
+      id: "members", heading: "Large spirals share the neighborhood with dwarf galaxies",
+      paragraphs: [
+        "The Milky Way and Andromeda are the group's most massive members. Triangulum, also called M33, is another prominent spiral. Smaller galaxies include companions of the large systems, such as Andromeda's M32 and M110, along with dwarfs distributed more widely through the neighborhood.",
+        "NASA's general overview describes more than 50 neighboring galaxies, while older educational pages give smaller totals. Treat a quoted membership count as a catalogue snapshot rather than a defining property. The family includes galaxies spanning a large range of sizes and stellar populations."
+      ], sourceUrls: ["https://science.nasa.gov/universe/galaxies/","https://imagine.gsfc.nasa.gov/features/cosmic/local_group_info.html"]
+    },
+    {
+      id: "group-and-cluster", heading: "A galaxy group is smaller than a rich galaxy cluster",
+      paragraphs: [
+        "A group generally contains up to around a hundred galaxies. Rich clusters can contain hundreds or thousands, together with extensive hot gas and dark matter. The Local Group is therefore different in scale from enormous systems such as the Coma or Perseus clusters.",
+        "Groups and clusters participate in still larger structures of the cosmic web. NASA places the Local Group on the outskirts of the Laniakea supercluster. Superclusters are not generally bound together in the same way as individual groups, so each level of this hierarchy has a different physical meaning."
+      ], sourceUrls: ["https://science.nasa.gov/universe/galaxies/large-scale-structures/"]
+    },
+    {
+      id: "reading-maps", heading: "A neighborhood map differs from a photograph of the sky",
+      paragraphs: [
+        "Educational Local Group illustrations often assemble separate galaxy images into a schematic arrangement. NASA's own composite notes that its galaxies are placed in approximately correct orientation without sharing a single image scale. Apparent sizes in such a diagram should not be treated as measured distances or dimensions.",
+        "When exploring a map, first identify the Milky Way, then Andromeda and Triangulum, and finally their smaller neighbors. Check the distance scale and legend before comparing positions. This turns an attractive collage into a useful guide to the relationships beyond our home galaxy."
+      ], sourceUrls: ["https://imagine.gsfc.nasa.gov/features/cosmic/local_group_info.html","https://science.nasa.gov/universe/galaxies/"]
+    }
+  ],
+  "how-to-find-the-southern-cross": [
+    {
+      id: "short-answer", heading: "Find the compact cross in Crux with a local chart",
+      paragraphs: [
+        "The Southern Cross is a compact pattern of four prominent stars in the constellation Crux. To find it, use a star chart set to your location, date, and time, then match the pattern and the nearby Pointer stars. Visibility depends on latitude and the position of the sky above your horizon.",
+        "Observers at southern Australian latitudes can follow these stars around the south celestial pole without them setting, given an unobstructed horizon. Other locations have different visibility. Check the chart rather than assuming that the same clock time and direction work throughout the Southern Hemisphere."
+      ], sourceUrls: ["https://www.eso.org/public/images/yb_southern_cross_cc/","https://www.asnsw.com/i2ao4"]
+    },
+    {
+      id: "confirm-pattern", heading: "Use the Pointers to confirm the correct pattern",
+      paragraphs: [
+        "Identify the nearby bright stars Alpha and Beta Centauri, commonly called the Pointers, as well as the cross itself. Matching both features to your chart gives a stronger identification than accepting any four stars that resemble a cross. Rotate the chart to match the view you are facing.",
+        "The cross changes orientation as Earth turns, so a picture showing it upright is only one view. From a sufficiently dark site, the nearby Coalsack appears as a dark region against the Milky Way. ESO's wide-field photograph provides a useful reference for the surrounding star field."
+      ], sourceUrls: ["https://teara.govt.nz/en/diagram/7486/navigating-by-the-southern-cross","https://www.asnsw.com/i2ao4","https://www.eso.org/public/images/yb_southern_cross_cc/"]
+    },
+    {
+      id: "find-south", heading: "Extend the long axis toward the south celestial pole",
+      paragraphs: [
+        "Imagine a line along the long axis, running from the top of the cross through its foot. Continue beyond the foot by roughly four and a half times that top-to-foot distance. This brings you near the south celestial pole. Drop an imaginary vertical line from there to the horizon to estimate true south.",
+        "A second check uses the Pointers: imagine their joining line, then a perpendicular line from its midpoint. Where that line meets the extended long axis of Crux is another estimate of the pole. These are approximate geometric methods, so compare the two results rather than expecting precision."
+      ], sourceUrls: ["https://teara.govt.nz/en/diagram/7486/navigating-by-the-southern-cross"]
+    },
+    {
+      id: "repeat-observation", heading: "The cross moves while the pole stays in place",
+      paragraphs: [
+        "Return later and repeat the construction. The stars will have shifted around the pole, but your estimate should point toward the same part of the horizon. A clear southern outlook helps because buildings or trees can hide either the cross or the point beneath the pole.",
+        "This is also a way to picture Earth's rotation. The south celestial pole is the direction of Earth's axis extended into space, and its height above the horizon corresponds to your southern latitude. Learning that relationship makes local charts easier to understand on subsequent observing nights."
+      ], sourceUrls: ["https://www.asnsw.com/i2ao4"]
+    }
+  ],
+  "what-is-a-kilonova": [
+    {
+      id: "short-answer", heading: "Radioactive merger debris produces a fading glow",
+      paragraphs: [
+        "A kilonova is a transient glow powered by radioactive material ejected when two neutron stars merge, or when a neutron star merges with a black hole under suitable conditions. The debris expands and cools, producing light that evolves across visible and infrared wavelengths.",
+        "The name refers to a brightness scale of roughly a thousand times that of a classical nova, rather than a guaranteed luminosity for every event. It describes emission from the expanding material, while the merger can also generate other signals through different physical processes."
+      ], sourceUrls: ["https://science.nasa.gov/asset/hubble/neutron-star-collision-creates-kilonova/","https://science.nasa.gov/missions/webb/nasas-webb-makes-first-detection-of-heavy-element-from-star-merger/"]
+    },
+    {
+      id: "heavy-elements", heading: "Neutron-rich material can build heavy elements",
+      paragraphs: [
+        "Material expelled in a neutron star merger can undergo rapid neutron capture, or the r-process. Atomic nuclei absorb neutrons and then undergo radioactive transformations, building elements heavier than iron. Energy released as unstable nuclei decay heats the debris and helps power the kilonova's light.",
+        "Scientists compare the changing colors and spectra with models of the ejecta to estimate its composition. The 2017 event associated with GW170817 showed early blue light and longer-lived red emission consistent with different components. These observations connected a merger with the production of heavy elements."
+      ], sourceUrls: ["https://www.energy.gov/science/henp/articles/neutron-star-mergers-create-heavy-elements"]
+    },
+    {
+      id: "multiple-signals", heading: "Light and gravitational waves describe different parts of the event",
+      paragraphs: [
+        "On August 17, 2017, astronomers detected gravitational waves from merging neutron stars and observed the event with telescopes. The waves tracked the changing gravitational system, while the visible and infrared glow helped reveal expelled matter. Together, these observations tested a physical explanation more strongly than either could alone.",
+        "A gamma-ray burst can accompany a merger, but it is a separate component from the radioactive glow. Event classification needs the full evidence: a brief burst, an evolving spectrum, and a gravitational-wave signal answer different questions about the same underlying collision."
+      ], sourceUrls: ["https://science.nasa.gov/asset/hubble/neutron-star-collision-creates-kilonova/","https://www.energy.gov/science/henp/articles/neutron-star-mergers-create-heavy-elements"]
+    },
+    {
+      id: "spectral-evidence", heading: "Spectra test which elements were actually present",
+      paragraphs: [
+        "Webb observations of the kilonova associated with GRB 230307A identified a spectral feature attributed to tellurium. This supplied evidence for a particular heavy element beyond a general match to a red, fading glow. The event also showed why gamma-ray burst duration alone cannot settle its origin.",
+        "Individual element identifications remain challenging because the material expands rapidly and its spectral features blend. A careful report distinguishes observed features from inferred abundances and model predictions. Kilonovae provide a way to test element formation, while the contribution of different cosmic factories continues to be studied."
+      ], sourceUrls: ["https://science.nasa.gov/missions/webb/nasas-webb-makes-first-detection-of-heavy-element-from-star-merger/"]
+    }
+  ],
+  "what-is-an-einstein-ring": [
+    {
+      id: "short-answer", heading: "Gravity turns a background source into a ring of light",
+      paragraphs: [
+        "An Einstein ring appears when a distant light source, a foreground gravitational lens, and the observer align closely enough for the source's image to curve around the lens. In galaxy images, the ring is distorted light from a more distant galaxy, rather than a physical hoop surrounding the foreground one.",
+        "General relativity explains the effect: mass changes spacetime and bends the paths light follows. Astronomers call this gravitational lensing. A nearly symmetric alignment can produce a ring, while other arrangements produce arcs or multiple images of the same background source."
+      ], sourceUrls: ["https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubbles-gravitational-lenses/"]
+    },
+    {
+      id: "image-reading", heading: "Separate the foreground lens from the background image",
+      paragraphs: [
+        "Start with the central galaxy, then look for the curved structure around it. Those features can belong to objects at very different distances despite appearing together in one image. Spectroscopy and lens models help establish which light comes from the lens and which comes from the background galaxy.",
+        "Euclid's ring around NGC 6505 offers a striking example. ESA reported the foreground galaxy at about 590 million light-years away, with the lensed source much farther behind it. Their alignment made a distant galaxy visible as an apparently surrounding structure on the sky."
+      ], sourceUrls: ["https://www.esa.int/Science_Exploration/Space_Science/Euclid/Euclid_discovers_a_stunning_Einstein_ring"]
+    },
+    {
+      id: "incomplete-rings", heading: "Many strong lenses show arcs instead of complete circles",
+      paragraphs: [
+        "A complete ring needs a particularly favorable arrangement. The distribution of mass in the lens, the background source's shape, and their alignment all affect the result. Euclid images show a range of strongly lensed systems, including partial arcs and multiple curved features around foreground galaxies.",
+        "Consequently, a broken arc can be useful scientific evidence even when it lacks the visual symmetry of a full ring. Researchers examine images, identify candidates, and fit models to test lensing interpretations. An attractive circular feature alone is not a substitute for that analysis."
+      ], sourceUrls: ["https://www.esa.int/media/strong-gravitational-lenses-captured-by-euclid"]
+    },
+    {
+      id: "hidden-mass", heading: "The distortion probes both galaxies and the mass between them",
+      paragraphs: [
+        "The lensing pattern depends on the mass bending the light, including dark matter that emits no detectable light of its own. By modeling the ring or arcs, astronomers can constrain the lens's mass distribution and examine a magnified view of the background galaxy.",
+        "Those results depend on distances, image quality, and assumptions in the model. Einstein rings are therefore valuable laboratories for testing galaxy structure, rather than direct photographs of dark matter particles. The same image contains information about a visible source and the gravity that reshaped its appearance."
+      ], sourceUrls: ["https://www.esa.int/Science_Exploration/Space_Science/Euclid/Euclid_discovers_a_stunning_Einstein_ring","https://www.esa.int/media/strong-gravitational-lenses-captured-by-euclid"]
+    }
+  ],
   "how-was-the-solar-system-formed": [
     {
       id: "short-answer", heading: "A collapsing cloud became a spinning disk and a young Sun",
