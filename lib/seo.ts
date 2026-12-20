@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
-// Production redirects the apex host to www. Keep this independent of local preview URLs.
-export const SITE_URL = "https://www.astroboat.in";
+// Astronomy canonical origin. Legacy apex and www hosts remain reachable during transition.
+export const SITE_URL = "https://space.astroboat.in";
 export const SITE_NAME = "Astroboat";
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/astroboat-search-banner.png`;
 export const DEFAULT_OG_IMAGE_SIZE = { width: 1536, height: 1024 };

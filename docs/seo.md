@@ -3,7 +3,7 @@
 ## What the site handles
 
 - Canonicals, sitemap URLs, RSS links, and structured data use the production
-  canonical host, https://www.astroboat.in. Local preview addresses never become
+  canonical host, https://space.astroboat.in. Local preview addresses never become
   public canonical URLs.
 - Open Graph and Twitter use the existing Astroboat search banner by default.
   Its declared dimensions match the actual PNG. Guide-specific images can
@@ -33,7 +33,7 @@ In another terminal:
     GUIDE_TEST_BASE_URL=http://localhost:3016 npm run test:guides
     SEO_AUDIT_BASE_URL=http://localhost:3016 npm run seo:audit
 
-The same URL-based checks can run against https://www.astroboat.in after deploy.
+The same URL-based checks can run against https://space.astroboat.in after deploy.
 Tests do not contact Google or submit URLs for indexing.
 
 ## Separate crawl finding
@@ -51,7 +51,7 @@ tests run independently.
    preferred). Optional HTML verification tokens can be configured using
    GOOGLE_SITE_VERIFICATION and BING_SITE_VERIFICATION in Vercel; redeploy after
    changing them. These are verification identifiers, not API credentials.
-2. Submit https://www.astroboat.in/sitemap.xml in Search Console. URL Inspection
+2. Submit https://space.astroboat.in/sitemap.xml in Search Console. URL Inspection
    can check representative guides and request recrawling after meaningful
    changes. Submission does not guarantee indexing or rankings.
 3. Use Google's Rich Results Test to inspect a published guide. Markup

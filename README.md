@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.astroboat.in">
+  <a href="https://space.astroboat.in">
     <img src="./public/astroboat-search-banner.png" alt="Astroboat — astronomy intelligence and sky tools" width="100%" />
   </a>
 </p>
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.astroboat.in"><strong>Launch Astroboat ↗</strong></a>
+  <a href="https://space.astroboat.in"><strong>Launch Astroboat ↗</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#mission-control">Explore the features</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -274,12 +274,12 @@ GROQ_MODEL=openai/gpt-oss-120b
 # Optional: enables NASA NeoWs as the asteroid fallback
 NASA_API_KEY=your_nasa_api_key
 
-# Optional SEO verification; canonical is fixed to https://www.astroboat.in
+# Optional SEO verification; canonical is fixed to https://space.astroboat.in
 GOOGLE_SITE_VERIFICATION=
 BING_SITE_VERIFICATION=
 
-# Optional Google tag override (default: G-TW7TT5F1PL). An empty value disables it.
-# NEXT_PUBLIC_GA_ID=G-TW7TT5F1PL
+# Optional Space-specific Google tag. The existing ID remains the default during transition.
+# NEXT_PUBLIC_GA_ID=G-YOUR_SPACE_PROPERTY
 
 # Recommended in production: durable brief/gallery history (set by Vercel's Upstash for Redis integration)
 KV_REST_API_URL=
@@ -387,7 +387,7 @@ npm run build
 npm run start
 ```
 
-Deploy it to any Node-compatible Next.js host with outbound access to the listed data providers. A pure static export is not supported because the application uses server-side external fetches and an API route. The canonical origin is `https://www.astroboat.in`; see `SEO_MANUAL_ACTIONS.md` for Search Console, Bing, and optional analytics setup.
+Deploy it to any Node-compatible Next.js host with outbound access to the listed data providers. A pure static export is not supported because the application uses server-side external fetches and an API route. The canonical origin is `https://space.astroboat.in`; see `SEO_MANUAL_ACTIONS.md` for Search Console, Bing, and optional analytics setup.
 
 ---
 

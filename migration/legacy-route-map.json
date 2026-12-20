@@ -1,0 +1,1221 @@
+{
+  "generatedAt": "2026-12-20T02:00:40.125Z",
+  "sources": [
+    "https://astroboat.in",
+    "https://www.astroboat.in"
+  ],
+  "destinationOrigin": "https://space.astroboat.in",
+  "root": {
+    "path": "/",
+    "action": "reserve-for-parent-homepage"
+  },
+  "query": "preserve-original-query-string-and-encoding",
+  "fragment": "browser-retained-when-source-fragment-is-unchanged",
+  "exact": [
+    {
+      "path": "/about",
+      "destination": "https://space.astroboat.in/about"
+    },
+    {
+      "path": "/api/astrobot",
+      "destination": "https://space.astroboat.in/api/astrobot"
+    },
+    {
+      "path": "/api/diagnostics/content",
+      "destination": "https://space.astroboat.in/api/diagnostics/content"
+    },
+    {
+      "path": "/api/gallery",
+      "destination": "https://space.astroboat.in/api/gallery"
+    },
+    {
+      "path": "/apple-icon.svg",
+      "destination": "https://space.astroboat.in/apple-icon.svg"
+    },
+    {
+      "path": "/articles",
+      "destination": "https://space.astroboat.in/articles"
+    },
+    {
+      "path": "/ask",
+      "destination": "https://space.astroboat.in/ask"
+    },
+    {
+      "path": "/asteroids",
+      "destination": "https://space.astroboat.in/asteroids"
+    },
+    {
+      "path": "/astroboat-search-banner 2.png",
+      "destination": "https://space.astroboat.in/astroboat-search-banner 2.png"
+    },
+    {
+      "path": "/astroboat-search-banner.png",
+      "destination": "https://space.astroboat.in/astroboat-search-banner.png"
+    },
+    {
+      "path": "/briefs",
+      "destination": "https://space.astroboat.in/briefs"
+    },
+    {
+      "path": "/contact",
+      "destination": "https://space.astroboat.in/contact"
+    },
+    {
+      "path": "/data-sources",
+      "destination": "https://space.astroboat.in/data-sources"
+    },
+    {
+      "path": "/editorial-policy",
+      "destination": "https://space.astroboat.in/editorial-policy"
+    },
+    {
+      "path": "/events",
+      "destination": "https://space.astroboat.in/events"
+    },
+    {
+      "path": "/feed.xml",
+      "destination": "https://space.astroboat.in/feed.xml"
+    },
+    {
+      "path": "/gallery",
+      "destination": "https://space.astroboat.in/gallery"
+    },
+    {
+      "path": "/guides",
+      "destination": "https://space.astroboat.in/guides"
+    },
+    {
+      "path": "/guides/airmass-and-atmospheric-extinction",
+      "destination": "https://space.astroboat.in/guides/airmass-and-atmospheric-extinction"
+    },
+    {
+      "path": "/guides/are-the-stars-we-see-already-dead",
+      "destination": "https://space.astroboat.in/guides/are-the-stars-we-see-already-dead"
+    },
+    {
+      "path": "/guides/are-wormholes-real",
+      "destination": "https://space.astroboat.in/guides/are-wormholes-real"
+    },
+    {
+      "path": "/guides/asteroid-light-curves-and-rotation",
+      "destination": "https://space.astroboat.in/guides/asteroid-light-curves-and-rotation"
+    },
+    {
+      "path": "/guides/asteroid-sample-return",
+      "destination": "https://space.astroboat.in/guides/asteroid-sample-return"
+    },
+    {
+      "path": "/guides/asteroids-comets-and-meteorites",
+      "destination": "https://space.astroboat.in/guides/asteroids-comets-and-meteorites"
+    },
+    {
+      "path": "/guides/astronomical-distances-au-and-light-years",
+      "destination": "https://space.astroboat.in/guides/astronomical-distances-au-and-light-years"
+    },
+    {
+      "path": "/guides/august-2027-solar-eclipse",
+      "destination": "https://space.astroboat.in/guides/august-2027-solar-eclipse"
+    },
+    {
+      "path": "/guides/auroras-and-space-weather",
+      "destination": "https://space.astroboat.in/guides/auroras-and-space-weather"
+    },
+    {
+      "path": "/guides/best-time-to-see-milky-way",
+      "destination": "https://space.astroboat.in/guides/best-time-to-see-milky-way"
+    },
+    {
+      "path": "/guides/binoculars-for-stargazing",
+      "destination": "https://space.astroboat.in/guides/binoculars-for-stargazing"
+    },
+    {
+      "path": "/guides/black-holes-explained",
+      "destination": "https://space.astroboat.in/guides/black-holes-explained"
+    },
+    {
+      "path": "/guides/can-a-black-hole-swallow-earth",
+      "destination": "https://space.astroboat.in/guides/can-a-black-hole-swallow-earth"
+    },
+    {
+      "path": "/guides/can-a-comet-look-like-an-asteroid",
+      "destination": "https://space.astroboat.in/guides/can-a-comet-look-like-an-asteroid"
+    },
+    {
+      "path": "/guides/can-a-helicopter-fly-on-the-moon",
+      "destination": "https://space.astroboat.in/guides/can-a-helicopter-fly-on-the-moon"
+    },
+    {
+      "path": "/guides/can-a-planet-orbit-two-stars",
+      "destination": "https://space.astroboat.in/guides/can-a-planet-orbit-two-stars"
+    },
+    {
+      "path": "/guides/can-a-star-disappear-without-exploding",
+      "destination": "https://space.astroboat.in/guides/can-a-star-disappear-without-exploding"
+    },
+    {
+      "path": "/guides/can-astronauts-cry-in-space",
+      "destination": "https://space.astroboat.in/guides/can-astronauts-cry-in-space"
+    },
+    {
+      "path": "/guides/can-black-holes-evaporate",
+      "destination": "https://space.astroboat.in/guides/can-black-holes-evaporate"
+    },
+    {
+      "path": "/guides/can-fire-burn-in-space",
+      "destination": "https://space.astroboat.in/guides/can-fire-burn-in-space"
+    },
+    {
+      "path": "/guides/can-light-orbit-a-black-hole",
+      "destination": "https://space.astroboat.in/guides/can-light-orbit-a-black-hole"
+    },
+    {
+      "path": "/guides/can-meteorites-come-from-mars",
+      "destination": "https://space.astroboat.in/guides/can-meteorites-come-from-mars"
+    },
+    {
+      "path": "/guides/can-moons-have-moons",
+      "destination": "https://space.astroboat.in/guides/can-moons-have-moons"
+    },
+    {
+      "path": "/guides/can-plants-grow-in-space",
+      "destination": "https://space.astroboat.in/guides/can-plants-grow-in-space"
+    },
+    {
+      "path": "/guides/can-sound-travel-through-space",
+      "destination": "https://space.astroboat.in/guides/can-sound-travel-through-space"
+    },
+    {
+      "path": "/guides/can-tidally-locked-planets-support-life",
+      "destination": "https://space.astroboat.in/guides/can-tidally-locked-planets-support-life"
+    },
+    {
+      "path": "/guides/can-you-land-on-jupiter",
+      "destination": "https://space.astroboat.in/guides/can-you-land-on-jupiter"
+    },
+    {
+      "path": "/guides/can-you-see-apollo-landing-sites-from-earth",
+      "destination": "https://space.astroboat.in/guides/can-you-see-apollo-landing-sites-from-earth"
+    },
+    {
+      "path": "/guides/can-you-see-great-wall-from-space",
+      "destination": "https://space.astroboat.in/guides/can-you-see-great-wall-from-space"
+    },
+    {
+      "path": "/guides/closest-star-to-earth",
+      "destination": "https://space.astroboat.in/guides/closest-star-to-earth"
+    },
+    {
+      "path": "/guides/constellations-and-star-charts",
+      "destination": "https://space.astroboat.in/guides/constellations-and-star-charts"
+    },
+    {
+      "path": "/guides/cosmic-microwave-background",
+      "destination": "https://space.astroboat.in/guides/cosmic-microwave-background"
+    },
+    {
+      "path": "/guides/cosmological-redshift-and-lookback-time",
+      "destination": "https://space.astroboat.in/guides/cosmological-redshift-and-lookback-time"
+    },
+    {
+      "path": "/guides/dark-matter-vs-dark-energy",
+      "destination": "https://space.astroboat.in/guides/dark-matter-vs-dark-energy"
+    },
+    {
+      "path": "/guides/december-solstice-2026",
+      "destination": "https://space.astroboat.in/guides/december-solstice-2026"
+    },
+    {
+      "path": "/guides/deep-space-communication-and-light-delay",
+      "destination": "https://space.astroboat.in/guides/deep-space-communication-and-light-delay"
+    },
+    {
+      "path": "/guides/do-all-stars-have-planets",
+      "destination": "https://space.astroboat.in/guides/do-all-stars-have-planets"
+    },
+    {
+      "path": "/guides/does-earth-have-a-second-moon",
+      "destination": "https://space.astroboat.in/guides/does-earth-have-a-second-moon"
+    },
+    {
+      "path": "/guides/does-it-rain-diamonds-on-neptune",
+      "destination": "https://space.astroboat.in/guides/does-it-rain-diamonds-on-neptune"
+    },
+    {
+      "path": "/guides/does-it-rain-on-titan",
+      "destination": "https://space.astroboat.in/guides/does-it-rain-on-titan"
+    },
+    {
+      "path": "/guides/does-the-moon-have-an-atmosphere",
+      "destination": "https://space.astroboat.in/guides/does-the-moon-have-an-atmosphere"
+    },
+    {
+      "path": "/guides/does-the-moon-have-moonquakes",
+      "destination": "https://space.astroboat.in/guides/does-the-moon-have-moonquakes"
+    },
+    {
+      "path": "/guides/does-the-universe-have-a-center",
+      "destination": "https://space.astroboat.in/guides/does-the-universe-have-a-center"
+    },
+    {
+      "path": "/guides/does-time-pass-differently-in-space",
+      "destination": "https://space.astroboat.in/guides/does-time-pass-differently-in-space"
+    },
+    {
+      "path": "/guides/dwarf-planets-pluto-and-ceres",
+      "destination": "https://space.astroboat.in/guides/dwarf-planets-pluto-and-ceres"
+    },
+    {
+      "path": "/guides/earth-shadow-and-belt-of-venus",
+      "destination": "https://space.astroboat.in/guides/earth-shadow-and-belt-of-venus"
+    },
+    {
+      "path": "/guides/earthshine-on-the-crescent-moon",
+      "destination": "https://space.astroboat.in/guides/earthshine-on-the-crescent-moon"
+    },
+    {
+      "path": "/guides/europa-and-enceladus-oceans",
+      "destination": "https://space.astroboat.in/guides/europa-and-enceladus-oceans"
+    },
+    {
+      "path": "/guides/find-polaris-and-true-north",
+      "destination": "https://space.astroboat.in/guides/find-polaris-and-true-north"
+    },
+    {
+      "path": "/guides/galaxies-and-our-milky-way",
+      "destination": "https://space.astroboat.in/guides/galaxies-and-our-milky-way"
+    },
+    {
+      "path": "/guides/geminid-meteor-shower-2026",
+      "destination": "https://space.astroboat.in/guides/geminid-meteor-shower-2026"
+    },
+    {
+      "path": "/guides/gravitational-waves-and-ligo",
+      "destination": "https://space.astroboat.in/guides/gravitational-waves-and-ligo"
+    },
+    {
+      "path": "/guides/gravity-assists-and-spacecraft-flybys",
+      "destination": "https://space.astroboat.in/guides/gravity-assists-and-spacecraft-flybys"
+    },
+    {
+      "path": "/guides/how-big-is-the-observable-universe",
+      "destination": "https://space.astroboat.in/guides/how-big-is-the-observable-universe"
+    },
+    {
+      "path": "/guides/how-can-ice-volcanoes-exist",
+      "destination": "https://space.astroboat.in/guides/how-can-ice-volcanoes-exist"
+    },
+    {
+      "path": "/guides/how-can-mercury-have-ice",
+      "destination": "https://space.astroboat.in/guides/how-can-mercury-have-ice"
+    },
+    {
+      "path": "/guides/how-can-we-see-the-milky-way-from-inside",
+      "destination": "https://space.astroboat.in/guides/how-can-we-see-the-milky-way-from-inside"
+    },
+    {
+      "path": "/guides/how-did-mars-lose-its-atmosphere",
+      "destination": "https://space.astroboat.in/guides/how-did-mars-lose-its-atmosphere"
+    },
+    {
+      "path": "/guides/how-did-the-moon-form",
+      "destination": "https://space.astroboat.in/guides/how-did-the-moon-form"
+    },
+    {
+      "path": "/guides/how-do-astronauts-drink-water",
+      "destination": "https://space.astroboat.in/guides/how-do-astronauts-drink-water"
+    },
+    {
+      "path": "/guides/how-do-astronauts-eat-in-space",
+      "destination": "https://space.astroboat.in/guides/how-do-astronauts-eat-in-space"
+    },
+    {
+      "path": "/guides/how-do-astronauts-get-oxygen",
+      "destination": "https://space.astroboat.in/guides/how-do-astronauts-get-oxygen"
+    },
+    {
+      "path": "/guides/how-do-astronauts-sleep",
+      "destination": "https://space.astroboat.in/guides/how-do-astronauts-sleep"
+    },
+    {
+      "path": "/guides/how-do-astronomers-weigh-stars",
+      "destination": "https://space.astroboat.in/guides/how-do-astronomers-weigh-stars"
+    },
+    {
+      "path": "/guides/how-do-ion-engines-work",
+      "destination": "https://space.astroboat.in/guides/how-do-ion-engines-work"
+    },
+    {
+      "path": "/guides/how-do-rockets-work-in-space",
+      "destination": "https://space.astroboat.in/guides/how-do-rockets-work-in-space"
+    },
+    {
+      "path": "/guides/how-do-solar-sails-work",
+      "destination": "https://space.astroboat.in/guides/how-do-solar-sails-work"
+    },
+    {
+      "path": "/guides/how-do-space-toilets-work",
+      "destination": "https://space.astroboat.in/guides/how-do-space-toilets-work"
+    },
+    {
+      "path": "/guides/how-do-spacecraft-get-power-far-from-sun",
+      "destination": "https://space.astroboat.in/guides/how-do-spacecraft-get-power-far-from-sun"
+    },
+    {
+      "path": "/guides/how-do-spacecraft-steer-in-space",
+      "destination": "https://space.astroboat.in/guides/how-do-spacecraft-steer-in-space"
+    },
+    {
+      "path": "/guides/how-do-stars-get-their-names",
+      "destination": "https://space.astroboat.in/guides/how-do-stars-get-their-names"
+    },
+    {
+      "path": "/guides/how-do-we-know-what-is-inside-the-sun",
+      "destination": "https://space.astroboat.in/guides/how-do-we-know-what-is-inside-the-sun"
+    },
+    {
+      "path": "/guides/how-do-we-study-exoplanet-atmospheres",
+      "destination": "https://space.astroboat.in/guides/how-do-we-study-exoplanet-atmospheres"
+    },
+    {
+      "path": "/guides/how-does-the-sun-burn-without-oxygen",
+      "destination": "https://space.astroboat.in/guides/how-does-the-sun-burn-without-oxygen"
+    },
+    {
+      "path": "/guides/how-far-away-is-the-moon",
+      "destination": "https://space.astroboat.in/guides/how-far-away-is-the-moon"
+    },
+    {
+      "path": "/guides/how-fast-does-the-international-space-station-travel",
+      "destination": "https://space.astroboat.in/guides/how-fast-does-the-international-space-station-travel"
+    },
+    {
+      "path": "/guides/how-gps-finds-your-location",
+      "destination": "https://space.astroboat.in/guides/how-gps-finds-your-location"
+    },
+    {
+      "path": "/guides/how-hot-and-cold-is-the-moon",
+      "destination": "https://space.astroboat.in/guides/how-hot-and-cold-is-the-moon"
+    },
+    {
+      "path": "/guides/how-hot-is-the-sun",
+      "destination": "https://space.astroboat.in/guides/how-hot-is-the-sun"
+    },
+    {
+      "path": "/guides/how-long-do-footprints-last-on-the-moon",
+      "destination": "https://space.astroboat.in/guides/how-long-do-footprints-last-on-the-moon"
+    },
+    {
+      "path": "/guides/how-long-does-it-take-to-get-to-mars",
+      "destination": "https://space.astroboat.in/guides/how-long-does-it-take-to-get-to-mars"
+    },
+    {
+      "path": "/guides/how-long-does-sunlight-take-to-escape-the-sun",
+      "destination": "https://space.astroboat.in/guides/how-long-does-sunlight-take-to-escape-the-sun"
+    },
+    {
+      "path": "/guides/how-long-is-a-day-on-each-planet",
+      "destination": "https://space.astroboat.in/guides/how-long-is-a-day-on-each-planet"
+    },
+    {
+      "path": "/guides/how-many-galaxies-are-there",
+      "destination": "https://space.astroboat.in/guides/how-many-galaxies-are-there"
+    },
+    {
+      "path": "/guides/how-many-stars-can-you-see-at-night",
+      "destination": "https://space.astroboat.in/guides/how-many-stars-can-you-see-at-night"
+    },
+    {
+      "path": "/guides/how-many-stars-in-the-milky-way",
+      "destination": "https://space.astroboat.in/guides/how-many-stars-in-the-milky-way"
+    },
+    {
+      "path": "/guides/how-old-is-the-earth",
+      "destination": "https://space.astroboat.in/guides/how-old-is-the-earth"
+    },
+    {
+      "path": "/guides/how-old-is-the-universe",
+      "destination": "https://space.astroboat.in/guides/how-old-is-the-universe"
+    },
+    {
+      "path": "/guides/how-planetary-defense-works",
+      "destination": "https://space.astroboat.in/guides/how-planetary-defense-works"
+    },
+    {
+      "path": "/guides/how-stars-are-born-and-die",
+      "destination": "https://space.astroboat.in/guides/how-stars-are-born-and-die"
+    },
+    {
+      "path": "/guides/how-to-find-andromeda-galaxy",
+      "destination": "https://space.astroboat.in/guides/how-to-find-andromeda-galaxy"
+    },
+    {
+      "path": "/guides/how-to-find-orion-nebula",
+      "destination": "https://space.astroboat.in/guides/how-to-find-orion-nebula"
+    },
+    {
+      "path": "/guides/how-to-find-pleiades",
+      "destination": "https://space.astroboat.in/guides/how-to-find-pleiades"
+    },
+    {
+      "path": "/guides/how-to-find-sirius",
+      "destination": "https://space.astroboat.in/guides/how-to-find-sirius"
+    },
+    {
+      "path": "/guides/how-to-find-the-big-dipper",
+      "destination": "https://space.astroboat.in/guides/how-to-find-the-big-dipper"
+    },
+    {
+      "path": "/guides/how-to-find-the-southern-cross",
+      "destination": "https://space.astroboat.in/guides/how-to-find-the-southern-cross"
+    },
+    {
+      "path": "/guides/how-to-observe-the-moon",
+      "destination": "https://space.astroboat.in/guides/how-to-observe-the-moon"
+    },
+    {
+      "path": "/guides/how-to-read-space-images",
+      "destination": "https://space.astroboat.in/guides/how-to-read-space-images"
+    },
+    {
+      "path": "/guides/how-to-see-mercury",
+      "destination": "https://space.astroboat.in/guides/how-to-see-mercury"
+    },
+    {
+      "path": "/guides/how-to-see-zodiacal-light",
+      "destination": "https://space.astroboat.in/guides/how-to-see-zodiacal-light"
+    },
+    {
+      "path": "/guides/how-to-spot-the-space-station",
+      "destination": "https://space.astroboat.in/guides/how-to-spot-the-space-station"
+    },
+    {
+      "path": "/guides/how-to-tell-a-planet-from-a-star",
+      "destination": "https://space.astroboat.in/guides/how-to-tell-a-planet-from-a-star"
+    },
+    {
+      "path": "/guides/how-to-watch-a-meteor-shower",
+      "destination": "https://space.astroboat.in/guides/how-to-watch-a-meteor-shower"
+    },
+    {
+      "path": "/guides/how-was-the-solar-system-formed",
+      "destination": "https://space.astroboat.in/guides/how-was-the-solar-system-formed"
+    },
+    {
+      "path": "/guides/how-we-find-exoplanets",
+      "destination": "https://space.astroboat.in/guides/how-we-find-exoplanets"
+    },
+    {
+      "path": "/guides/is-there-water-on-the-moon",
+      "destination": "https://space.astroboat.in/guides/is-there-water-on-the-moon"
+    },
+    {
+      "path": "/guides/isro-science-missions-and-instruments",
+      "destination": "https://space.astroboat.in/guides/isro-science-missions-and-instruments"
+    },
+    {
+      "path": "/guides/light-pollution-and-dark-skies",
+      "destination": "https://space.astroboat.in/guides/light-pollution-and-dark-skies"
+    },
+    {
+      "path": "/guides/lunar-and-asteroid-occultations",
+      "destination": "https://space.astroboat.in/guides/lunar-and-asteroid-occultations"
+    },
+    {
+      "path": "/guides/lunar-eclipses-explained",
+      "destination": "https://space.astroboat.in/guides/lunar-eclipses-explained"
+    },
+    {
+      "path": "/guides/lunar-libration",
+      "destination": "https://space.astroboat.in/guides/lunar-libration"
+    },
+    {
+      "path": "/guides/lunar-maria-and-highlands",
+      "destination": "https://space.astroboat.in/guides/lunar-maria-and-highlands"
+    },
+    {
+      "path": "/guides/mars-red-color-and-observing",
+      "destination": "https://space.astroboat.in/guides/mars-red-color-and-observing"
+    },
+    {
+      "path": "/guides/moon-illusion-and-supermoons",
+      "destination": "https://space.astroboat.in/guides/moon-illusion-and-supermoons"
+    },
+    {
+      "path": "/guides/moonrise-moonset-and-local-time",
+      "destination": "https://space.astroboat.in/guides/moonrise-moonset-and-local-time"
+    },
+    {
+      "path": "/guides/neutron-stars-and-pulsars",
+      "destination": "https://space.astroboat.in/guides/neutron-stars-and-pulsars"
+    },
+    {
+      "path": "/guides/night-sky-observing-log",
+      "destination": "https://space.astroboat.in/guides/night-sky-observing-log"
+    },
+    {
+      "path": "/guides/nova-vs-supernova",
+      "destination": "https://space.astroboat.in/guides/nova-vs-supernova"
+    },
+    {
+      "path": "/guides/observing-jupiter-and-its-moons",
+      "destination": "https://space.astroboat.in/guides/observing-jupiter-and-its-moons"
+    },
+    {
+      "path": "/guides/open-and-globular-star-clusters",
+      "destination": "https://space.astroboat.in/guides/open-and-globular-star-clusters"
+    },
+    {
+      "path": "/guides/orbits-and-lagrange-points",
+      "destination": "https://space.astroboat.in/guides/orbits-and-lagrange-points"
+    },
+    {
+      "path": "/guides/perseid-meteor-shower-2027",
+      "destination": "https://space.astroboat.in/guides/perseid-meteor-shower-2027"
+    },
+    {
+      "path": "/guides/photograph-a-meteor-shower",
+      "destination": "https://space.astroboat.in/guides/photograph-a-meteor-shower"
+    },
+    {
+      "path": "/guides/photographing-the-night-sky-with-a-phone",
+      "destination": "https://space.astroboat.in/guides/photographing-the-night-sky-with-a-phone"
+    },
+    {
+      "path": "/guides/planetary-nebulae-not-planets",
+      "destination": "https://space.astroboat.in/guides/planetary-nebulae-not-planets"
+    },
+    {
+      "path": "/guides/planets-conjunctions-and-opposition",
+      "destination": "https://space.astroboat.in/guides/planets-conjunctions-and-opposition"
+    },
+    {
+      "path": "/guides/quadrantid-meteor-shower-2027",
+      "destination": "https://space.astroboat.in/guides/quadrantid-meteor-shower-2027"
+    },
+    {
+      "path": "/guides/radio-interferometry-and-alma",
+      "destination": "https://space.astroboat.in/guides/radio-interferometry-and-alma"
+    },
+    {
+      "path": "/guides/read-landsat-false-color-images",
+      "destination": "https://space.astroboat.in/guides/read-landsat-false-color-images"
+    },
+    {
+      "path": "/guides/rocket-launch-windows-and-countdowns",
+      "destination": "https://space.astroboat.in/guides/rocket-launch-windows-and-countdowns"
+    },
+    {
+      "path": "/guides/rocket-stages-fairings-and-deployment",
+      "destination": "https://space.astroboat.in/guides/rocket-stages-fairings-and-deployment"
+    },
+    {
+      "path": "/guides/saturn-rings-and-changing-views",
+      "destination": "https://space.astroboat.in/guides/saturn-rings-and-changing-views"
+    },
+    {
+      "path": "/guides/sky-coordinates-altitude-and-azimuth",
+      "destination": "https://space.astroboat.in/guides/sky-coordinates-altitude-and-azimuth"
+    },
+    {
+      "path": "/guides/solar-eclipses-and-eye-safety",
+      "destination": "https://space.astroboat.in/guides/solar-eclipses-and-eye-safety"
+    },
+    {
+      "path": "/guides/solar-flares-versus-coronal-mass-ejections",
+      "destination": "https://space.astroboat.in/guides/solar-flares-versus-coronal-mass-ejections"
+    },
+    {
+      "path": "/guides/spectroscopy-reading-starlight",
+      "destination": "https://space.astroboat.in/guides/spectroscopy-reading-starlight"
+    },
+    {
+      "path": "/guides/starlink-train-lights-in-sky",
+      "destination": "https://space.astroboat.in/guides/starlink-train-lights-in-sky"
+    },
+    {
+      "path": "/guides/stellar-magnitudes-and-brightness",
+      "destination": "https://space.astroboat.in/guides/stellar-magnitudes-and-brightness"
+    },
+    {
+      "path": "/guides/stellar-parallax-and-distance",
+      "destination": "https://space.astroboat.in/guides/stellar-parallax-and-distance"
+    },
+    {
+      "path": "/guides/telescope-basics-aperture-and-magnification",
+      "destination": "https://space.astroboat.in/guides/telescope-basics-aperture-and-magnification"
+    },
+    {
+      "path": "/guides/telescope-field-of-view",
+      "destination": "https://space.astroboat.in/guides/telescope-field-of-view"
+    },
+    {
+      "path": "/guides/twilight-civil-nautical-astronomical",
+      "destination": "https://space.astroboat.in/guides/twilight-civil-nautical-astronomical"
+    },
+    {
+      "path": "/guides/understanding-moon-phases",
+      "destination": "https://space.astroboat.in/guides/understanding-moon-phases"
+    },
+    {
+      "path": "/guides/uranus-and-neptune-ice-giants",
+      "destination": "https://space.astroboat.in/guides/uranus-and-neptune-ice-giants"
+    },
+    {
+      "path": "/guides/venus-morning-evening-star-and-phases",
+      "destination": "https://space.astroboat.in/guides/venus-morning-evening-star-and-phases"
+    },
+    {
+      "path": "/guides/weather-satellite-orbits",
+      "destination": "https://space.astroboat.in/guides/weather-satellite-orbits"
+    },
+    {
+      "path": "/guides/webb-and-hubble-compared",
+      "destination": "https://space.astroboat.in/guides/webb-and-hubble-compared"
+    },
+    {
+      "path": "/guides/what-are-jupiter-trojan-asteroids",
+      "destination": "https://space.astroboat.in/guides/what-are-jupiter-trojan-asteroids"
+    },
+    {
+      "path": "/guides/what-are-the-van-allen-radiation-belts",
+      "destination": "https://space.astroboat.in/guides/what-are-the-van-allen-radiation-belts"
+    },
+    {
+      "path": "/guides/what-causes-a-ring-around-the-sun-or-moon",
+      "destination": "https://space.astroboat.in/guides/what-causes-a-ring-around-the-sun-or-moon"
+    },
+    {
+      "path": "/guides/what-color-is-the-sun",
+      "destination": "https://space.astroboat.in/guides/what-color-is-the-sun"
+    },
+    {
+      "path": "/guides/what-does-space-smell-like",
+      "destination": "https://space.astroboat.in/guides/what-does-space-smell-like"
+    },
+    {
+      "path": "/guides/what-happens-when-black-holes-collide",
+      "destination": "https://space.astroboat.in/guides/what-happens-when-black-holes-collide"
+    },
+    {
+      "path": "/guides/what-happens-when-galaxies-collide",
+      "destination": "https://space.astroboat.in/guides/what-happens-when-galaxies-collide"
+    },
+    {
+      "path": "/guides/what-if-an-astronaut-floats-away",
+      "destination": "https://space.astroboat.in/guides/what-if-an-astronaut-floats-away"
+    },
+    {
+      "path": "/guides/what-if-the-sun-disappeared",
+      "destination": "https://space.astroboat.in/guides/what-if-the-sun-disappeared"
+    },
+    {
+      "path": "/guides/what-is-a-blue-moon",
+      "destination": "https://space.astroboat.in/guides/what-is-a-blue-moon"
+    },
+    {
+      "path": "/guides/what-is-a-brown-dwarf",
+      "destination": "https://space.astroboat.in/guides/what-is-a-brown-dwarf"
+    },
+    {
+      "path": "/guides/what-is-a-contact-binary",
+      "destination": "https://space.astroboat.in/guides/what-is-a-contact-binary"
+    },
+    {
+      "path": "/guides/what-is-a-cosmic-void",
+      "destination": "https://space.astroboat.in/guides/what-is-a-cosmic-void"
+    },
+    {
+      "path": "/guides/what-is-a-dark-nebula",
+      "destination": "https://space.astroboat.in/guides/what-is-a-dark-nebula"
+    },
+    {
+      "path": "/guides/what-is-a-gamma-ray-burst",
+      "destination": "https://space.astroboat.in/guides/what-is-a-gamma-ray-burst"
+    },
+    {
+      "path": "/guides/what-is-a-hot-jupiter",
+      "destination": "https://space.astroboat.in/guides/what-is-a-hot-jupiter"
+    },
+    {
+      "path": "/guides/what-is-a-kilonova",
+      "destination": "https://space.astroboat.in/guides/what-is-a-kilonova"
+    },
+    {
+      "path": "/guides/what-is-a-light-echo",
+      "destination": "https://space.astroboat.in/guides/what-is-a-light-echo"
+    },
+    {
+      "path": "/guides/what-is-a-magnetar",
+      "destination": "https://space.astroboat.in/guides/what-is-a-magnetar"
+    },
+    {
+      "path": "/guides/what-is-a-near-earth-object",
+      "destination": "https://space.astroboat.in/guides/what-is-a-near-earth-object"
+    },
+    {
+      "path": "/guides/what-is-a-quasar",
+      "destination": "https://space.astroboat.in/guides/what-is-a-quasar"
+    },
+    {
+      "path": "/guides/what-is-a-red-dwarf-star",
+      "destination": "https://space.astroboat.in/guides/what-is-a-red-dwarf-star"
+    },
+    {
+      "path": "/guides/what-is-a-rogue-planet",
+      "destination": "https://space.astroboat.in/guides/what-is-a-rogue-planet"
+    },
+    {
+      "path": "/guides/what-is-a-super-earth",
+      "destination": "https://space.astroboat.in/guides/what-is-a-super-earth"
+    },
+    {
+      "path": "/guides/what-is-a-white-dwarf",
+      "destination": "https://space.astroboat.in/guides/what-is-a-white-dwarf"
+    },
+    {
+      "path": "/guides/what-is-a-white-hole",
+      "destination": "https://space.astroboat.in/guides/what-is-a-white-hole"
+    },
+    {
+      "path": "/guides/what-is-an-einstein-ring",
+      "destination": "https://space.astroboat.in/guides/what-is-an-einstein-ring"
+    },
+    {
+      "path": "/guides/what-is-antimatter",
+      "destination": "https://space.astroboat.in/guides/what-is-antimatter"
+    },
+    {
+      "path": "/guides/what-is-gravitational-lensing",
+      "destination": "https://space.astroboat.in/guides/what-is-gravitational-lensing"
+    },
+    {
+      "path": "/guides/what-is-inside-a-black-hole",
+      "destination": "https://space.astroboat.in/guides/what-is-inside-a-black-hole"
+    },
+    {
+      "path": "/guides/what-is-space-junk",
+      "destination": "https://space.astroboat.in/guides/what-is-space-junk"
+    },
+    {
+      "path": "/guides/what-is-the-asteroid-belt",
+      "destination": "https://space.astroboat.in/guides/what-is-the-asteroid-belt"
+    },
+    {
+      "path": "/guides/what-is-the-coldest-place-in-the-universe",
+      "destination": "https://space.astroboat.in/guides/what-is-the-coldest-place-in-the-universe"
+    },
+    {
+      "path": "/guides/what-is-the-kuiper-belt",
+      "destination": "https://space.astroboat.in/guides/what-is-the-kuiper-belt"
+    },
+    {
+      "path": "/guides/what-is-the-local-group",
+      "destination": "https://space.astroboat.in/guides/what-is-the-local-group"
+    },
+    {
+      "path": "/guides/what-is-the-oort-cloud",
+      "destination": "https://space.astroboat.in/guides/what-is-the-oort-cloud"
+    },
+    {
+      "path": "/guides/what-is-the-solar-cycle",
+      "destination": "https://space.astroboat.in/guides/what-is-the-solar-cycle"
+    },
+    {
+      "path": "/guides/what-is-the-solar-wind",
+      "destination": "https://space.astroboat.in/guides/what-is-the-solar-wind"
+    },
+    {
+      "path": "/guides/what-is-the-universe-expanding-into",
+      "destination": "https://space.astroboat.in/guides/what-is-the-universe-expanding-into"
+    },
+    {
+      "path": "/guides/what-the-habitable-zone-means",
+      "destination": "https://space.astroboat.in/guides/what-the-habitable-zone-means"
+    },
+    {
+      "path": "/guides/what-was-before-the-big-bang",
+      "destination": "https://space.astroboat.in/guides/what-was-before-the-big-bang"
+    },
+    {
+      "path": "/guides/where-does-gold-come-from-in-space",
+      "destination": "https://space.astroboat.in/guides/where-does-gold-come-from-in-space"
+    },
+    {
+      "path": "/guides/where-does-space-begin-karman-line",
+      "destination": "https://space.astroboat.in/guides/where-does-space-begin-karman-line"
+    },
+    {
+      "path": "/guides/where-does-the-solar-system-end",
+      "destination": "https://space.astroboat.in/guides/where-does-the-solar-system-end"
+    },
+    {
+      "path": "/guides/why-are-galaxies-different-colors",
+      "destination": "https://space.astroboat.in/guides/why-are-galaxies-different-colors"
+    },
+    {
+      "path": "/guides/why-are-meteors-different-colors",
+      "destination": "https://space.astroboat.in/guides/why-are-meteors-different-colors"
+    },
+    {
+      "path": "/guides/why-are-planets-round",
+      "destination": "https://space.astroboat.in/guides/why-are-planets-round"
+    },
+    {
+      "path": "/guides/why-are-spacesuits-white",
+      "destination": "https://space.astroboat.in/guides/why-are-spacesuits-white"
+    },
+    {
+      "path": "/guides/why-are-sunsets-blue-on-mars",
+      "destination": "https://space.astroboat.in/guides/why-are-sunsets-blue-on-mars"
+    },
+    {
+      "path": "/guides/why-are-sunspots-dark",
+      "destination": "https://space.astroboat.in/guides/why-are-sunspots-dark"
+    },
+    {
+      "path": "/guides/why-are-there-no-green-stars",
+      "destination": "https://space.astroboat.in/guides/why-are-there-no-green-stars"
+    },
+    {
+      "path": "/guides/why-astronauts-float-in-microgravity",
+      "destination": "https://space.astroboat.in/guides/why-astronauts-float-in-microgravity"
+    },
+    {
+      "path": "/guides/why-cant-we-feel-earth-spinning",
+      "destination": "https://space.astroboat.in/guides/why-cant-we-feel-earth-spinning"
+    },
+    {
+      "path": "/guides/why-cant-we-travel-faster-than-light",
+      "destination": "https://space.astroboat.in/guides/why-cant-we-travel-faster-than-light"
+    },
+    {
+      "path": "/guides/why-comet-brightness-is-hard-to-predict",
+      "destination": "https://space.astroboat.in/guides/why-comet-brightness-is-hard-to-predict"
+    },
+    {
+      "path": "/guides/why-comets-have-tails",
+      "destination": "https://space.astroboat.in/guides/why-comets-have-tails"
+    },
+    {
+      "path": "/guides/why-do-astronauts-exercise-in-space",
+      "destination": "https://space.astroboat.in/guides/why-do-astronauts-exercise-in-space"
+    },
+    {
+      "path": "/guides/why-do-astronauts-grow-taller-in-space",
+      "destination": "https://space.astroboat.in/guides/why-do-astronauts-grow-taller-in-space"
+    },
+    {
+      "path": "/guides/why-do-galaxies-have-spiral-arms",
+      "destination": "https://space.astroboat.in/guides/why-do-galaxies-have-spiral-arms"
+    },
+    {
+      "path": "/guides/why-do-launch-pads-use-so-much-water",
+      "destination": "https://space.astroboat.in/guides/why-do-launch-pads-use-so-much-water"
+    },
+    {
+      "path": "/guides/why-do-planets-move-backwards",
+      "destination": "https://space.astroboat.in/guides/why-do-planets-move-backwards"
+    },
+    {
+      "path": "/guides/why-do-rockets-curve-after-launch",
+      "destination": "https://space.astroboat.in/guides/why-do-rockets-curve-after-launch"
+    },
+    {
+      "path": "/guides/why-do-satellites-flash-in-the-sky",
+      "destination": "https://space.astroboat.in/guides/why-do-satellites-flash-in-the-sky"
+    },
+    {
+      "path": "/guides/why-do-some-asteroids-have-moons",
+      "destination": "https://space.astroboat.in/guides/why-do-some-asteroids-have-moons"
+    },
+    {
+      "path": "/guides/why-do-spacecraft-have-gold-foil",
+      "destination": "https://space.astroboat.in/guides/why-do-spacecraft-have-gold-foil"
+    },
+    {
+      "path": "/guides/why-do-spacecraft-need-heat-shields",
+      "destination": "https://space.astroboat.in/guides/why-do-spacecraft-need-heat-shields"
+    },
+    {
+      "path": "/guides/why-do-stars-become-red-giants",
+      "destination": "https://space.astroboat.in/guides/why-do-stars-become-red-giants"
+    },
+    {
+      "path": "/guides/why-do-stars-rise-earlier-each-night",
+      "destination": "https://space.astroboat.in/guides/why-do-stars-rise-earlier-each-night"
+    },
+    {
+      "path": "/guides/why-do-we-have-leap-years",
+      "destination": "https://space.astroboat.in/guides/why-do-we-have-leap-years"
+    },
+    {
+      "path": "/guides/why-does-earth-have-a-magnetic-field",
+      "destination": "https://space.astroboat.in/guides/why-does-earth-have-a-magnetic-field"
+    },
+    {
+      "path": "/guides/why-does-io-have-so-many-volcanoes",
+      "destination": "https://space.astroboat.in/guides/why-does-io-have-so-many-volcanoes"
+    },
+    {
+      "path": "/guides/why-does-jupiter-have-stripes",
+      "destination": "https://space.astroboat.in/guides/why-does-jupiter-have-stripes"
+    },
+    {
+      "path": "/guides/why-does-mars-have-two-moons",
+      "destination": "https://space.astroboat.in/guides/why-does-mars-have-two-moons"
+    },
+    {
+      "path": "/guides/why-does-mercury-have-a-tail",
+      "destination": "https://space.astroboat.in/guides/why-does-mercury-have-a-tail"
+    },
+    {
+      "path": "/guides/why-does-pluto-have-a-heart",
+      "destination": "https://space.astroboat.in/guides/why-does-pluto-have-a-heart"
+    },
+    {
+      "path": "/guides/why-does-saturn-have-a-hexagon",
+      "destination": "https://space.astroboat.in/guides/why-does-saturn-have-a-hexagon"
+    },
+    {
+      "path": "/guides/why-does-the-moon-have-so-many-craters",
+      "destination": "https://space.astroboat.in/guides/why-does-the-moon-have-so-many-craters"
+    },
+    {
+      "path": "/guides/why-does-the-moon-look-upside-down",
+      "destination": "https://space.astroboat.in/guides/why-does-the-moon-look-upside-down"
+    },
+    {
+      "path": "/guides/why-does-the-night-sky-glow",
+      "destination": "https://space.astroboat.in/guides/why-does-the-night-sky-glow"
+    },
+    {
+      "path": "/guides/why-does-the-sun-look-flattened-at-sunset",
+      "destination": "https://space.astroboat.in/guides/why-does-the-sun-look-flattened-at-sunset"
+    },
+    {
+      "path": "/guides/why-does-the-sun-make-a-figure-eight",
+      "destination": "https://space.astroboat.in/guides/why-does-the-sun-make-a-figure-eight"
+    },
+    {
+      "path": "/guides/why-does-triton-orbit-neptune-backwards",
+      "destination": "https://space.astroboat.in/guides/why-does-triton-orbit-neptune-backwards"
+    },
+    {
+      "path": "/guides/why-does-venus-spin-backwards",
+      "destination": "https://space.astroboat.in/guides/why-does-venus-spin-backwards"
+    },
+    {
+      "path": "/guides/why-doesnt-earth-fall-into-the-sun",
+      "destination": "https://space.astroboat.in/guides/why-doesnt-earth-fall-into-the-sun"
+    },
+    {
+      "path": "/guides/why-earth-has-seasons",
+      "destination": "https://space.astroboat.in/guides/why-earth-has-seasons"
+    },
+    {
+      "path": "/guides/why-is-earths-sky-blue",
+      "destination": "https://space.astroboat.in/guides/why-is-earths-sky-blue"
+    },
+    {
+      "path": "/guides/why-is-jupiters-great-red-spot-shrinking",
+      "destination": "https://space.astroboat.in/guides/why-is-jupiters-great-red-spot-shrinking"
+    },
+    {
+      "path": "/guides/why-is-moon-dust-dangerous",
+      "destination": "https://space.astroboat.in/guides/why-is-moon-dust-dangerous"
+    },
+    {
+      "path": "/guides/why-is-neptune-blue",
+      "destination": "https://space.astroboat.in/guides/why-is-neptune-blue"
+    },
+    {
+      "path": "/guides/why-is-olympus-mons-so-big",
+      "destination": "https://space.astroboat.in/guides/why-is-olympus-mons-so-big"
+    },
+    {
+      "path": "/guides/why-is-space-black",
+      "destination": "https://space.astroboat.in/guides/why-is-space-black"
+    },
+    {
+      "path": "/guides/why-is-space-cold",
+      "destination": "https://space.astroboat.in/guides/why-is-space-cold"
+    },
+    {
+      "path": "/guides/why-is-the-moon-moving-away",
+      "destination": "https://space.astroboat.in/guides/why-is-the-moon-moving-away"
+    },
+    {
+      "path": "/guides/why-is-the-moon-rusting",
+      "destination": "https://space.astroboat.in/guides/why-is-the-moon-rusting"
+    },
+    {
+      "path": "/guides/why-is-the-moons-far-side-different",
+      "destination": "https://space.astroboat.in/guides/why-is-the-moons-far-side-different"
+    },
+    {
+      "path": "/guides/why-is-the-suns-corona-hotter-than-its-surface",
+      "destination": "https://space.astroboat.in/guides/why-is-the-suns-corona-hotter-than-its-surface"
+    },
+    {
+      "path": "/guides/why-is-uranus-tilted-sideways",
+      "destination": "https://space.astroboat.in/guides/why-is-uranus-tilted-sideways"
+    },
+    {
+      "path": "/guides/why-is-venus-hotter-than-mercury",
+      "destination": "https://space.astroboat.in/guides/why-is-venus-hotter-than-mercury"
+    },
+    {
+      "path": "/guides/why-is-venus-so-bright",
+      "destination": "https://space.astroboat.in/guides/why-is-venus-so-bright"
+    },
+    {
+      "path": "/guides/why-moon-visible-during-day",
+      "destination": "https://space.astroboat.in/guides/why-moon-visible-during-day"
+    },
+    {
+      "path": "/guides/why-no-stars-in-space-photos",
+      "destination": "https://space.astroboat.in/guides/why-no-stars-in-space-photos"
+    },
+    {
+      "path": "/guides/why-stars-twinkle-and-seeing",
+      "destination": "https://space.astroboat.in/guides/why-stars-twinkle-and-seeing"
+    },
+    {
+      "path": "/guides/why-the-moon-causes-tides",
+      "destination": "https://space.astroboat.in/guides/why-the-moon-causes-tides"
+    },
+    {
+      "path": "/guides/why-the-moon-has-a-far-side",
+      "destination": "https://space.astroboat.in/guides/why-the-moon-has-a-far-side"
+    },
+    {
+      "path": "/guides/why-webb-stars-have-eight-spikes",
+      "destination": "https://space.astroboat.in/guides/why-webb-stars-have-eight-spikes"
+    },
+    {
+      "path": "/guides/will-the-sun-become-a-black-hole",
+      "destination": "https://space.astroboat.in/guides/will-the-sun-become-a-black-hole"
+    },
+    {
+      "path": "/guides/would-saturn-float-in-water",
+      "destination": "https://space.astroboat.in/guides/would-saturn-float-in-water"
+    },
+    {
+      "path": "/icon.svg",
+      "destination": "https://space.astroboat.in/icon.svg"
+    },
+    {
+      "path": "/learn",
+      "destination": "https://space.astroboat.in/learn"
+    },
+    {
+      "path": "/moon",
+      "destination": "https://space.astroboat.in/moon"
+    },
+    {
+      "path": "/og-image.png",
+      "destination": "https://space.astroboat.in/og-image.png"
+    },
+    {
+      "path": "/privacy",
+      "destination": "https://space.astroboat.in/privacy"
+    },
+    {
+      "path": "/robots.txt",
+      "destination": "https://space.astroboat.in/robots.txt"
+    },
+    {
+      "path": "/satellites",
+      "destination": "https://space.astroboat.in/satellites"
+    },
+    {
+      "path": "/sitemap.xml",
+      "destination": "https://space.astroboat.in/sitemap.xml"
+    },
+    {
+      "path": "/terms",
+      "destination": "https://space.astroboat.in/terms"
+    },
+    {
+      "path": "/textures/README.md",
+      "destination": "https://space.astroboat.in/textures/README.md"
+    },
+    {
+      "path": "/textures/earth-clouds.webp",
+      "destination": "https://space.astroboat.in/textures/earth-clouds.webp"
+    },
+    {
+      "path": "/textures/earth-day.webp",
+      "destination": "https://space.astroboat.in/textures/earth-day.webp"
+    },
+    {
+      "path": "/textures/earth-fallback.webp",
+      "destination": "https://space.astroboat.in/textures/earth-fallback.webp"
+    },
+    {
+      "path": "/textures/earth-night.webp",
+      "destination": "https://space.astroboat.in/textures/earth-night.webp"
+    },
+    {
+      "path": "/textures/moon/README.md",
+      "destination": "https://space.astroboat.in/textures/moon/README.md"
+    },
+    {
+      "path": "/textures/moon/color-1024.webp",
+      "destination": "https://space.astroboat.in/textures/moon/color-1024.webp"
+    },
+    {
+      "path": "/textures/moon/color-2048.webp",
+      "destination": "https://space.astroboat.in/textures/moon/color-2048.webp"
+    },
+    {
+      "path": "/textures/moon/color-4096.webp",
+      "destination": "https://space.astroboat.in/textures/moon/color-4096.webp"
+    },
+    {
+      "path": "/textures/moon/height-1024.webp",
+      "destination": "https://space.astroboat.in/textures/moon/height-1024.webp"
+    },
+    {
+      "path": "/textures/moon/height-2048.webp",
+      "destination": "https://space.astroboat.in/textures/moon/height-2048.webp"
+    },
+    {
+      "path": "/textures/moon/normal-1024.webp",
+      "destination": "https://space.astroboat.in/textures/moon/normal-1024.webp"
+    },
+    {
+      "path": "/textures/moon/normal-2048.webp",
+      "destination": "https://space.astroboat.in/textures/moon/normal-2048.webp"
+    },
+    {
+      "path": "/textures/moon/reference.webp",
+      "destination": "https://space.astroboat.in/textures/moon/reference.webp"
+    },
+    {
+      "path": "/textures/nebula.webp",
+      "destination": "https://space.astroboat.in/textures/nebula.webp"
+    }
+  ],
+  "dynamic": [
+    {
+      "path": "/briefs/:slug",
+      "destination": "https://space.astroboat.in/briefs/:slug",
+      "note": "Includes historical aliases retained by the brief service and future slugs."
+    },
+    {
+      "path": "/guides/:slug",
+      "destination": "https://space.astroboat.in/guides/:slug",
+      "note": "Includes published guides absent from an older sitemap snapshot."
+    }
+  ],
+  "exclusions": [
+    "/",
+    "/_next/*"
+  ],
+  "notes": [
+    "Keep both legacy hosts attached to the astronomy deployment until the parent cutover.",
+    "Do not add a site-wide catch-all redirect. The parent site must own its new routes and assets.",
+    "Keep the original methods and bodies for API requests or update clients before cutover."
+  ]
+}

@@ -442,7 +442,7 @@ test('guides do not repeat whole explanatory paragraphs across topics', () => {
 });
 
 const baseUrl = process.env.GUIDE_TEST_BASE_URL;
-const canonicalBase = 'https://www.astroboat.in';
+const canonicalBase = 'https://space.astroboat.in';
 test('published HTML, citations, tables, RSS, and sitemap', { skip: !baseUrl }, async () => {
   const index = await fetch(new URL('/guides', baseUrl));
   assert.equal(index.status, 200);

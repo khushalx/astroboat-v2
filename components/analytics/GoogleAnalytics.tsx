@@ -3,7 +3,7 @@
 import Script from "next/script";
 
 export function GoogleAnalytics({ id = process.env.NEXT_PUBLIC_GA_ID ?? "G-TW7TT5F1PL" }: { id?: string }) {
-  if (!/^G-[A-Z0-9]+$/.test(id)) return null;
+  if (!id || !/^G-[A-Z0-9]+$/.test(id)) return null;
 
   return (
     <>

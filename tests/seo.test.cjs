@@ -27,7 +27,7 @@ const { publishedGuides } = load('lib/guides.ts');
 const plain = (value) => JSON.parse(JSON.stringify(value));
 
 test('canonical host and the preferred banner are consistent', () => {
-  assert.equal(SITE_URL, 'https://www.astroboat.in');
+  assert.equal(SITE_URL, 'https://space.astroboat.in');
   assert.equal(DEFAULT_OG_IMAGE, SITE_URL + '/astroboat-search-banner.png');
   const png = readFileSync(path.join(root, 'public/astroboat-search-banner.png'));
   assert.equal(png.subarray(1, 4).toString(), 'PNG');

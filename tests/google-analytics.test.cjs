@@ -21,7 +21,7 @@ function load(env = {}) {
   return exports.GoogleAnalytics;
 }
 
-test('the default Google-only tag loads once without a second legacy config command', () => {
+test('the existing Google tag loads once during transition', () => {
   const scripts = React.Children.toArray(load()({}).props.children);
   assert.equal(scripts.length, 2);
   assert.equal(scripts.filter((script) => script.props.src).length, 1);
@@ -47,7 +47,7 @@ test('invalid IDs cannot load a script or inject markup', () => {
 });
 
 test('initialization preserves the data layer and supports existing editorial events', () => {
-  const scripts = React.Children.toArray(load()({}).props.children);
+  const scripts = React.Children.toArray(load({ NEXT_PUBLIC_GA_ID: 'G-EXAMPLE123' })({}).props.children);
   const original = [{ existing: true }];
   const context = { dataLayer: original };
   context.window = context;

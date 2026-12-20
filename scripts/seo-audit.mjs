@@ -13,7 +13,7 @@ function content(html, tag, attribute, value) {
 
 let failures = 0;
 const noindexPaths = new Set(["/ask", "/articles", "/learn", "/satellites"]);
-const expectedPreview = "https://www.astroboat.in/astroboat-search-banner.png";
+const expectedPreview = "https://space.astroboat.in/astroboat-search-banner.png";
 const internalLinks = new Set();
 for (const path of paths) {
   try {
@@ -31,17 +31,17 @@ for (const path of paths) {
     const twitterImage = content(html, "meta", "name", "twitter:image");
     const rss = [...html.matchAll(/<link\b[^>]*>/gi)].some(([tag]) =>
       attribute(tag, "rel") === "alternate" && attribute(tag, "type") === "application/rss+xml" &&
-      attribute(tag, "href") === "https://www.astroboat.in/feed.xml");
+      attribute(tag, "href") === "https://space.astroboat.in/feed.xml");
     const jsonScripts = [...html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>(.*?)<\/script>/gis)];
     let jsonValid = jsonScripts.length > 0;
     for (const [, data] of jsonScripts) {
       try { JSON.parse(data); } catch { jsonValid = false; }
     }
-    const expectedCanonical = `https://www.astroboat.in${path === "/" ? "/" : path}`;
+    const expectedCanonical = `https://space.astroboat.in${path === "/" ? "/" : path}`;
     const valid = response.status === 200 && Boolean(title && description && h1 && rss && jsonValid) &&
       (html.match(/<h1\b/gi) ?? []).length === 1 &&
       ogImage === expectedPreview && twitterImage === expectedPreview &&
-      (canonical === expectedCanonical || (path === "/" && canonical === "https://www.astroboat.in")) &&
+      (canonical === expectedCanonical || (path === "/" && canonical === "https://space.astroboat.in")) &&
       (noindexPaths.has(path) ? robots.includes("noindex") : !robots.includes("noindex"));
     if (!valid) failures++;
     console.log(`${valid ? "OK" : "FAIL"} ${path} ${response.status} | title=${title} | description=${description.slice(0, 65)} | canonical=${canonical} | robots=${robots || "index"} | h1=${h1} | og:image=${ogImage} | json-ld=${jsonValid}`);
@@ -54,14 +54,14 @@ for (const path of ["/robots.txt", "/sitemap.xml", "/feed.xml"]) {
   try {
     const response = await fetch(new URL(path, base));
     const body = await response.text();
-    const valid = response.ok && body.includes("https://www.astroboat.in") &&
+    const valid = response.ok && body.includes("https://space.astroboat.in") &&
       !body.includes("localhost") && !body.includes("https://astroboat.in/") &&
       (path !== "/sitemap.xml" || [...noindexPaths].every((path) => !body.includes(`${path}</loc>`)));
     if (!valid) failures++;
     console.log(`${valid ? "OK" : "FAIL"} ${path} ${response.status}`);
   } catch (error) { failures++; console.error(`FAIL ${path}: ${error.message}`); }
 }
-const preview = await fetch(expectedPreview.replace("https://www.astroboat.in", base));
+const preview = await fetch(expectedPreview.replace("https://space.astroboat.in", base));
 const imageValid = preview.ok && (preview.headers.get("content-type") ?? "").startsWith("image/");
 if (!imageValid) failures++;
 console.log(`${imageValid ? "OK" : "FAIL"} social preview image ${preview.status}`);

@@ -30,7 +30,7 @@ export function Footer() {
           <nav aria-label="Footer navigation" className="">
             {links.map((link) => <Link key={link.href} href={link.href} className="transition hover:text-astro-text">{link.label}</Link>)}
           </nav>
-          <span className="flex items-center gap-2"><span className="h-1.5 w-1.5 rounded-full bg-astro-gold" />Made for discovery</span>
+          <span className="flex items-center gap-2"><span className="h-1.5 w-1.5 rounded-full bg-astro-gold" />Made for discovery <span aria-hidden="true">·</span> <a href="https://astroboat.in/" className="transition hover:text-astro-text">Astroboat studio ↗</a></span>
         </div>
       </div>
     </footer>

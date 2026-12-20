@@ -2,7 +2,7 @@
 // gallery). Everything here is deterministic so it can be unit tested with
 // recorded fixtures and mocked network calls.
 
-export const CONTENT_USER_AGENT = "Astroboat/1.0 (+https://www.astroboat.in)";
+export const CONTENT_USER_AGENT = "Astroboat/1.0 (+https://space.astroboat.in)";
 
 // ---------------------------------------------------------------------------
 // Text
