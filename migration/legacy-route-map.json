@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T02:00:40.125Z",
+  "generatedAt": "2026-12-20T02:14:33.857Z",
   "sources": [
     "https://astroboat.in",
     "https://www.astroboat.in"
@@ -45,8 +45,8 @@
       "destination": "https://space.astroboat.in/asteroids"
     },
     {
-      "path": "/astroboat-search-banner 2.png",
-      "destination": "https://space.astroboat.in/astroboat-search-banner 2.png"
+      "path": "/astroboat-search-banner%202.png",
+      "destination": "https://space.astroboat.in/astroboat-search-banner%202.png"
     },
     {
       "path": "/astroboat-search-banner.png",

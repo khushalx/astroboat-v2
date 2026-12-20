@@ -10,7 +10,7 @@ const indexed = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)]
   .map(([, loc]) => new URL(loc).pathname);
 const publicFiles = await readdir('public', { recursive: true, withFileTypes: true });
 const assets = publicFiles.filter((file) => file.isFile())
-  .map((file) => '/' + join(file.parentPath.replace(/^public\/?/, ''), file.name).replaceAll('\\', '/'));
+  .map((file) => encodeURI('/' + join(file.parentPath.replace(/^public\/?/, ''), file.name).replaceAll('\\', '/')));
 const otherPages = ['/ask', '/articles', '/learn', '/satellites'];
 const metadataRoutes = ['/feed.xml', '/robots.txt', '/sitemap.xml'];
 const apiRoutes = ['/api/astrobot', '/api/gallery', '/api/diagnostics/content'];
