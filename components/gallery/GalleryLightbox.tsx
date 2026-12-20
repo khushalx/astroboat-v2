@@ -3,6 +3,7 @@
 import { useEffect, useState, useCallback, useRef } from "react";
 import Image from "next/image";
 import type { GalleryImage } from "@/lib/types";
+import { absoluteUrl } from "@/lib/seo";
 import { imageCandidates, useImageFallback } from "@/components/gallery/useImageFallback";
 
 type GalleryLightboxProps = {
@@ -97,7 +98,7 @@ export function GalleryLightbox({ image, images, onClose, onSelectImage }: Galle
   // Copy share URL to clipboard
   const handleShare = async () => {
     if (!image) return;
-    const url = `${window.location.origin}/gallery?image=${encodeURIComponent(image.id)}`;
+    const url = absoluteUrl(`/gallery?image=${encodeURIComponent(image.id)}`);
 
     try {
       if (navigator.clipboard) {

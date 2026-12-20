@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Brand } from "@/components/layout/Brand";
 import { ArrowIcon } from "@/components/ui/ArrowIcon";
+import { PARENT_URL } from "@/lib/seo";
 
 const links = [
   { label: "Guides", href: "/guides" },
@@ -27,10 +28,11 @@ export function Footer() {
         </div>
         <div className="footer-bottom">
           <p>© {new Date().getFullYear()} Astroboat</p>
-          <nav aria-label="Footer navigation" className="">
+          <nav aria-label="Footer navigation">
             {links.map((link) => <Link key={link.href} href={link.href} className="transition hover:text-astro-text">{link.label}</Link>)}
+            <a href={PARENT_URL} className="transition hover:text-astro-text">Astroboat studio ↗</a>
           </nav>
-          <span className="flex items-center gap-2"><span className="h-1.5 w-1.5 rounded-full bg-astro-gold" />Made for discovery <span aria-hidden="true">·</span> <a href="https://astroboat.in/" className="transition hover:text-astro-text">Astroboat studio ↗</a></span>
+          <span className="flex items-center gap-2"><span className="h-1.5 w-1.5 rounded-full bg-astro-gold" />Made for discovery</span>
         </div>
       </div>
     </footer>

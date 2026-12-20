@@ -85,7 +85,7 @@ test('article markup describes real content without fake images or refreshed dat
     assert.equal(schema.inLanguage, 'en');
     assert.deepEqual(plain(schema.citation), plain(guide.sources.map((source) => source.url)));
     assert.deepEqual(plain(schema.keywords), plain(guide.tags));
-    assert.equal(schema.publisher['@id'], SITE_URL + '/#organization');
+    assert.equal(schema.publisher['@id'], 'https://astroboat.in/#organization');
     assert.equal(schema.isPartOf['@id'], SITE_URL + '/#website');
     if (!guide.ogImage && !guide.heroImage) assert.equal(schema.image, undefined);
   }
@@ -146,7 +146,11 @@ test('rendered pages expose the banner, RSS, and appropriate indexing directives
   assert.equal(response.status, 200);
   assert.match(response.headers.get('content-type'), /^image\/png/);
   const rootSchemas = schemas(await get('/'));
-  assert.equal(rootSchemas.find((schema) => schema['@type'] === 'Organization')['@id'], SITE_URL + '/#organization');
+  const website = rootSchemas.find((schema) => schema['@type'] === 'WebSite');
+  assert.equal(website.name, 'Astroboat Space');
+  assert.equal(website.url, SITE_URL + '/');
+  assert.equal(website.publisher['@id'], 'https://astroboat.in/#organization');
+  assert.equal(rootSchemas.find((schema) => schema['@type'] === 'Organization')['@id'], website.publisher['@id']);
 });
 
 test('rendered topic anchors and ItemList match visible guide order', { skip: !base }, async () => {

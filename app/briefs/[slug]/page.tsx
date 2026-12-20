@@ -11,6 +11,7 @@ import { ShareButton, TrackedLink } from "@/components/analytics/EditorialAction
 import type { AstronomyBrief } from "@/lib/types";
 
 type BriefDetailPageProps = {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
   params: Promise<{
     slug: string;
   }>;
@@ -39,14 +40,21 @@ export async function generateMetadata({ params }: BriefDetailPageProps): Promis
   });
 }
 
-export default async function BriefDetailPage({ params }: BriefDetailPageProps) {
+export default async function BriefDetailPage({ params, searchParams }: BriefDetailPageProps) {
   const { slug } = await params;
   const brief = await getBriefBySlug(slug);
 
   if (!brief) {
     notFound();
   }
-  if (slug !== brief.slug) permanentRedirect(`/briefs/${brief.slug}`);
+  if (slug !== brief.slug) {
+    const query = new URLSearchParams();
+    for (const [key, value] of Object.entries(await searchParams)) {
+      if (value === undefined) continue;
+      for (const entry of Array.isArray(value) ? value : [value]) query.append(key, entry);
+    }
+    permanentRedirect(`/briefs/${brief.slug}${query.size ? "?" + query : ""}`);
+  }
 
   const originalHref = getOriginalHref(brief.originalUrl);
   const relatedBriefs = (await getLatestBriefs()).filter((item) => item.slug !== brief.slug && item.tags.some((tag) => brief.tags.includes(tag))).slice(0, 3);

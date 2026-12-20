@@ -36,14 +36,9 @@ In another terminal:
 The same URL-based checks can run against https://space.astroboat.in after deploy.
 Tests do not contact Google or submit URLs for indexing.
 
-## Separate crawl finding
+## Brief links
 
-The local full-link audit found several Briefs detail URLs returning 404 while
-still linked from the cached feed page. Feed/detail consistency needs a
-separate investigation; this SEO change does not alter Briefs fetching,
-retention, or API behavior. The audit deliberately reports these as failures
-rather than skipping broken feed links. Guide, sitemap, schema, and metadata
-tests run independently.
+The audit checks links from the rendered feed. If detail pages start returning 404, check the feed cache and the durable history settings described in [the pipeline guide](content-pipeline.md). The December 20 check found all 40 current live briefs reachable.
 
 ## Steps requiring the site owner's account
 
@@ -51,7 +46,7 @@ tests run independently.
    preferred). Optional HTML verification tokens can be configured using
    GOOGLE_SITE_VERIFICATION and BING_SITE_VERIFICATION in Vercel; redeploy after
    changing them. These are verification identifiers, not API credentials.
-2. Submit https://space.astroboat.in/sitemap.xml in Search Console. URL Inspection
+2. Check both https://astroboat.in/sitemap.xml and https://space.astroboat.in/sitemap.xml in Search Console and submit any missing sitemap. URL Inspection
    can check representative guides and request recrawling after meaningful
    changes. Submission does not guarantee indexing or rankings.
 3. Use Google's Rich Results Test to inspect a published guide. Markup

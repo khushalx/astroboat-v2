@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T02:14:33.857Z",
+  "generatedAt": "2026-12-20T03:22:07.938Z",
   "sources": [
     "https://astroboat.in",
     "https://www.astroboat.in"
@@ -1121,16 +1121,8 @@
       "destination": "https://space.astroboat.in/privacy"
     },
     {
-      "path": "/robots.txt",
-      "destination": "https://space.astroboat.in/robots.txt"
-    },
-    {
       "path": "/satellites",
       "destination": "https://space.astroboat.in/satellites"
-    },
-    {
-      "path": "/sitemap.xml",
-      "destination": "https://space.astroboat.in/sitemap.xml"
     },
     {
       "path": "/terms",
@@ -1211,11 +1203,12 @@
   ],
   "exclusions": [
     "/",
+    "/robots.txt",
+    "/sitemap.xml",
     "/_next/*"
   ],
   "notes": [
-    "Keep both legacy hosts attached to the astronomy deployment until the parent cutover.",
-    "Do not add a site-wide catch-all redirect. The parent site must own its new routes and assets.",
-    "Keep the original methods and bodies for API requests or update clients before cutover."
+    "Only the parent site handles legacy redirects. Keep the homepage and crawler files on the parent.",
+    "Send pages to Space with 301 and APIs with 308 to preserve request methods and bodies."
   ]
 }

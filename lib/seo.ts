@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
 
-// Astronomy canonical origin. Legacy apex and www hosts remain reachable during transition.
+export const PARENT_URL = "https://astroboat.in/";
+export const PUBLISHER_ID = `${PARENT_URL}#organization`;
 export const SITE_URL = "https://space.astroboat.in";
 export const SITE_NAME = "Astroboat";
+export const SPACE_NAME = "Astroboat Space";
+export const SPACE_TITLE = `${SPACE_NAME} | Astronomy, Sky Tools & Space Events`;
+export const SPACE_DESCRIPTION = "Check tonight’s Moon phase, follow upcoming launches and asteroid flybys, and explore astronomy guides and images from space observatories.";
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/astroboat-search-banner.png`;
 export const DEFAULT_OG_IMAGE_SIZE = { width: 1536, height: 1024 };
 export const RSS_ALTERNATES = { "application/rss+xml": `${SITE_URL}/feed.xml` };
@@ -31,7 +35,7 @@ export function pageMetadata({ title, description, path, image, imageAlt, noinde
     alternates: { canonical: url, types: RSS_ALTERNATES },
     openGraph: {
       type: "website",
-      siteName: SITE_NAME,
+      siteName: SPACE_NAME,
       title: fullTitle,
       description,
       url,

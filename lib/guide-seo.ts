@@ -1,5 +1,5 @@
 import type { Guide } from "@/lib/guides";
-import { absoluteUrl, SITE_NAME } from "@/lib/seo";
+import { absoluteUrl, PUBLISHER_ID, SITE_NAME } from "@/lib/seo";
 
 export function guideCategoryId(category: string) {
   return category.toLowerCase().replace(/\s+/g, "-");
@@ -18,7 +18,7 @@ export function guideArticleSchema(guide: Guide) {
     datePublished: guide.publishedAt,
     ...(guide.updatedAt ? { dateModified: guide.updatedAt } : {}),
     author: { "@type": "Organization", name: guide.author, url: absoluteUrl("/about") },
-    publisher: { "@id": absoluteUrl("/#organization") },
+    publisher: { "@id": PUBLISHER_ID },
     isPartOf: { "@id": absoluteUrl("/#website") },
     mainEntityOfPage: url,
     inLanguage: "en",

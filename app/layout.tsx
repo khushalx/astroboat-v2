@@ -8,12 +8,12 @@ import { MobileNav } from "@/components/layout/MobileNav";
 import { GlobalSearch } from "@/components/search/GlobalSearch";
 import { SkyGridBackground } from "@/components/visuals/SkyGridBackground";
 import { Analytics } from "@vercel/analytics/next";
-import { DEFAULT_OG_IMAGE, DEFAULT_OG_IMAGE_SIZE, RSS_ALTERNATES, SITE_URL, safeJsonLd } from "@/lib/seo";
+import {
+  DEFAULT_OG_IMAGE, DEFAULT_OG_IMAGE_SIZE, PARENT_URL, PUBLISHER_ID, RSS_ALTERNATES,
+  SITE_URL, SPACE_NAME, SPACE_DESCRIPTION as siteDescription, SPACE_TITLE as siteTitle, safeJsonLd
+} from "@/lib/seo";
 import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
 
-const siteDescription =
-  "Astroboat helps you explore astronomy briefs, global space events, Moon phase data, and near-Earth object tracking through a clean observatory-style platform.";
-const siteTitle = "Astroboat — Astronomy Intelligence & Sky Tools";
 const previewImage = DEFAULT_OG_IMAGE;
 const previewImageAlt = "Astroboat astronomy intelligence and sky tools";
 
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: SITE_URL,
-    siteName: "Astroboat",
+    siteName: SPACE_NAME,
     title: siteTitle,
     description: siteDescription,
     images: [
@@ -101,21 +101,22 @@ const structuredData = [
     "@context": "https://schema.org",
     "@type": "WebSite",
     "@id": `${SITE_URL}/#website`,
-    name: "Astroboat",
-    url: SITE_URL,
+    name: SPACE_NAME,
+    alternateName: "Astroboat",
+    url: `${SITE_URL}/`,
     description: siteDescription,
     image: DEFAULT_OG_IMAGE,
     inLanguage: "en",
-    publisher: { "@id": `${SITE_URL}/#organization` }
+    publisher: { "@id": PUBLISHER_ID },
+    isPartOf: { "@id": `${PARENT_URL}#website` }
   },
   {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "@id": `${SITE_URL}/#organization`,
+    "@id": PUBLISHER_ID,
     name: "Astroboat",
-    url: SITE_URL,
-    logo: `${SITE_URL}/icon.svg`,
-    image: DEFAULT_OG_IMAGE
+    url: PARENT_URL,
+    logo: `${PARENT_URL}favicon.svg`
   }
 ];
 

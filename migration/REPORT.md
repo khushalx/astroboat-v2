@@ -1,44 +1,27 @@
-# Astroboat Space domain preparation
+# Astroboat Space migration
 
-The astronomy application is prepared to identify `https://space.astroboat.in` as its canonical origin. The visual design, page structure and product behavior remain in place. The apex and www hostnames still serve the existing Vercel deployment. The Space host also serves the astronomy app. There is no application level redirect, so both legacy hosts continue serving the site during the transition. The changes in this commit are local and have not been deployed.
+The astronomy app lives at [space.astroboat.in](https://space.astroboat.in/) on Vercel. Cloudflare Pages handles both legacy hosts through the separate `astroboat-home` project. The parent and astronomy sites each publish their own sitemap and robots file. Their structured data identifies Astroboat as the publisher and Astroboat Space as the astronomy site.
 
 ## Route inventory
 
-The live www sitemap yielded 267 indexed paths, including the home page and 254 published guide URLs. The repository adds four reachable paused or nonindexed pages, three API routes, three discovery files, public images and textures, and the app icons. All non-root paths are listed individually in [legacy-route-map.json](legacy-route-map.json). The map contains 296 exact mappings. It also specifies `/briefs/:slug` and `/guides/:slug` rules for dynamic and historical slugs. Brief IDs come from live feeds and can be retained in the durable store, so no snapshot can enumerate every brief slug. The dynamic rule is necessary even when the exact guide URLs are enumerated.
+The [route map](legacy-route-map.json) covers 294 exact legacy paths and single slugs under `/briefs/` and `/guides/`. The Space sitemap contains 267 URLs including its homepage and 254 guides. A sitemap lists published URLs and does not establish whether Google has indexed them.
 
-The parent homepage should own `/`. The map deliberately excludes the root and `/_next/*`. During cutover, install only the listed redirects and two dynamic families after confirming they do not conflict with parent assets or newly created parent routes. Preserve the original query string verbatim. Fragments remain in the browser and should keep working because the destination path is unchanged. Do not deploy this redirect map in the astronomy application.
-
-API paths are included for completeness. Ordinary browser page navigation can use a permanent redirect after cutover. A redirected POST may be rejected by cross-origin rules in clients, so test any clients that call the old assistant endpoint before moving those API routes.
+Run `node migration/generate-route-map.mjs` from the repository root to merge current Space paths with historical ones. Review and copy the snapshot into the parent repository and regenerate its redirects. The parent handles page requests with 301 and API requests with 308. Browser API clients should call Space directly because cross-origin restrictions can affect redirected requests.
 
 ## Configuration audit
 
-| Surface | Preparation |
+| Surface | Current behavior |
 | --- | --- |
-| Canonical, metadata base, Open Graph, Twitter and JSON-LD | The shared `SITE_URL` now points to `space.astroboat.in`; route metadata and schema derive from it. |
+| Canonical, metadata base, Open Graph, Twitter and JSON-LD | Page URLs use `space.astroboat.in`. The publisher identity points to the parent organization. |
 | Sitemap, robots and RSS | They derive from the same origin. The SEO audit and unit tests expect the new host. |
-| Navigation and sharing | Internal navigation is relative. Share URLs derive from `SITE_URL`, except the gallery lightbox, which uses `window.location.origin` and therefore remains valid on either host during transition. |
+| Navigation and sharing | Internal navigation is relative. Gallery, guide and brief share links use the canonical Space origin. |
 | APIs and CORS | API clients use same-origin relative requests. The route handlers contain no hostname allowlist. Remote image hosts in `next.config.ts` belong to NASA and astronomy publishers and were retained. |
-| Environment and analytics | There is no authentication or callback URL. NASA, Groq and Redis tokens are server-side and host independent. Google and Bing verification tokens need new host validation in their respective consoles. The existing GA measurement ID remains the default so tracking continues on the legacy hosts. `NEXT_PUBLIC_GA_ID` can switch to a Space-specific property before cutover; an explicit empty value disables it. Vercel Analytics still loads through its existing component. |
-| Brand and parent link | The visual identity remains Astroboat. A small footer link leads to the new parent site. The publisher name was retained. |
+| Environment and analytics | There is no authentication callback URL. NASA, Groq and Redis tokens stay on the server. Space uses the existing GA measurement ID by default. An empty `NEXT_PUBLIC_GA_ID` disables it. Vercel Analytics still uses its existing component. |
+| Brand and parent link | The visual identity remains Astroboat. A small footer link leads to the parent site on desktop and mobile. The publisher name was retained. |
 | Content crawler identity | The source-fetch user agent now names the Space host. External publisher, Tools and Games URLs were left intact. |
 
-## Transition checks
+## Validation
 
-1. Verify the existing `space.astroboat.in` assignment on the astronomy deployment while keeping apex and www attached. During preparation, all three hosts returned the Moon page with HTTP 200. The current deployed HTML still declares the www canonical on each host; it will change after this commit is deployed.
-2. Configure host-specific search verification tokens and, if wanted, a dedicated Space GA measurement ID. Check the site's privacy wording and analytics consent settings in the deployment environment.
-3. Visit the new host's representative pages, every API endpoint used by the site, `robots.txt`, `sitemap.xml`, `feed.xml`, an article, a guide, and the image share link. Check canonical and OG URLs in page source. Confirm both legacy hosts continue to serve the app during this stage.
-4. Deploy the separate parent homepage and its explicit redirect rules during an authorized cutover. Retain a rollback snapshot of both domain assignments and redirect rules.
+The production build, lint and type checks passed. With the production server running, all 341 tests passed including the rendered guide and SEO checks. The SEO audit checked 309 internal links. See [the SEO guide](../docs/seo.md) for the commands.
 
-The production build reported that Redis history credentials were absent locally. The build still completed, but old brief aliases stored only in memory cannot survive a cold start without the existing production Redis connection. Verify that connection before cutover.
-
-The exact mapping is a handoff artifact. DNS, Vercel domains and production routing were not changed.
-
-## Validation completed
-
-- `npm run lint` and `npm run typecheck` passed.
-- `npm test` passed 337 tests, with four optional rendered-page cases skipped because they require a running server. The separate `npm run test:seo` against the local production server passed all 11 checks, including both rendered cases.
-- The final `npm run build` completed. The build prerendered 254 guides and kept `/briefs/[slug]` dynamic.
-- `npm run seo:audit` passed on the local production server. It checked 18 page routes, the crawler files, a live brief, missing-page responses and 309 internal links. Canonicals, social previews, RSS discovery and JSON-LD pointed to Space.
-- HTTP checks found that the apex still redirects to www and that www and Space both serve `/moon` with status 200. The deployed version still has www canonicals because this commit has not been released.
-
-The local build reported degraded upstream brief feeds and missing local Redis credentials. The app continued through those upstream failures. The production Redis setting and historical brief resolution need to be verified on Vercel before legacy domain cutover.
+The local build used memory for history and one upstream feed blocked automated access. All 40 current brief links resolved in a live check. Older links depend on production Redis for durable history. Current feed availability alone cannot verify that configuration.

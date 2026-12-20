@@ -1,14 +1,14 @@
 export const revalidate = 900;
 
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, SPACE_DESCRIPTION, SPACE_TITLE } from "@/lib/seo";
 import { CoreTools } from "@/components/home/CoreTools";
 import { Hero } from "@/components/home/Hero";
 import { getUpcomingEvents } from "@/services/events-service";
 import { getCurrentMoonData } from "@/services/moon-service";
 
 export const metadata = pageMetadata({
-  title: 'Astronomy, Space Events & Sky Tools',
-  description: 'Explore astronomy briefs, space imagery, upcoming events, the Moon, and near-Earth objects with source-linked context.',
+  title: SPACE_TITLE,
+  description: SPACE_DESCRIPTION,
   path: '/',
   noindex: false
 })
