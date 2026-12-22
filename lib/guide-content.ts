@@ -5846,13 +5846,13 @@ export const guideSections: Record<string, Guide["sections"]> = {
       id: "two-fields", heading: "The angle on the box is not the patch of sky",
       paragraphs: [
         "An eyepiece's apparent field is how wide its viewing circle looks to your eye. True field is the width of sky that circle contains when the eyepiece is installed in a particular telescope. Two eyepieces can have the same apparent field but show very different amounts of sky. The telescope and the magnification matter too."
-      ], sourceUrls: ["https://www.aavso.org/sites/default/files/EnglishManual-2013.pdf"]
+      ], sourceUrls: ["https://aavso.org/wp-content/uploads/2026/07/Visual-English-2013.pdf"]
     },
     {
       id: "calculate", heading: "Try the numbers before changing eyepieces",
       paragraphs: [
         "Put a 25 mm eyepiece with a 50-degree apparent field into a telescope with a 1,000 mm focal length. The magnification is 1,000 divided by 25, or 40x. Divide 50 degrees by 40 to estimate a true field of 1.25 degrees. A 10 mm eyepiece with the same apparent field gives 100x and about 0.5 degrees. That is a tight fit for the roughly half-degree Moon, with little or no room around it."
-      ], sourceUrls: ["https://www.aavso.org/sites/default/files/EnglishManual-2013.pdf"]
+      ], sourceUrls: ["https://aavso.org/wp-content/uploads/2026/07/Visual-English-2013.pdf"]
     },
     {
       id: "measure", heading: "Measure it when the estimate is too close",
@@ -5872,13 +5872,13 @@ export const guideSections: Record<string, Guide["sections"]> = {
       id: "minimum", heading: "Record enough to repeat the view",
       paragraphs: [
         "Write down the date, time and time zone, approximate location, target, and what you used to look. For a telescope, add the eyepiece or magnification. A note that says 'Jupiter looked good' is hard to use later. One that says '21:10 IST, 60x, two bands steady for a few seconds' tells you what was visible and when. Keep precise site coordinates private unless an observing program needs them."
-      ], sourceUrls: ["https://www.aavso.org/sites/default/files/EnglishManual-2013.pdf"]
+      ], sourceUrls: ["https://aavso.org/wp-content/uploads/2026/07/Visual-English-2013.pdf"]
     },
     {
       id: "conditions", heading: "Separate the target from the sky",
       paragraphs: [
         "Record clouds, haze, nearby glare, and whether the image shimmered. Those clues matter when two nights produce different results. A faint cluster missing behind thin cloud is not the same as a cluster you failed to identify in a clear field. Note what prevented a detection, or write 'not seen' without guessing. Negative observations are only comparable when you know how the search was done."
-      ], sourceUrls: ["https://www.aavso.org/sites/default/files/EnglishManual-2013.pdf", "https://science.nasa.gov/skywatching/faq/"]
+      ], sourceUrls: ["https://aavso.org/wp-content/uploads/2026/07/Visual-English-2013.pdf", "https://science.nasa.gov/skywatching/faq/"]
     },
     {
       id: "sketch", heading: "Put down the geometry first",
@@ -5924,7 +5924,7 @@ export const guideSections: Record<string, Guide["sections"]> = {
       id: "path", heading: "A low target means a longer path through air",
       paragraphs: [
         "Straight overhead is roughly one airmass. At lower altitude, light slants through more atmosphere before reaching you. At 30 degrees above the horizon, a simple flat-atmosphere estimate gives about two airmasses. Do not extend that approximation all the way to the horizon: Earth's curvature and the atmosphere's structure matter there. Airmass describes the path, not a direct measurement of how clear the sky is."
-      ], sourceUrls: ["https://www.aavso.org/sites/default/files/publications_files/dslr_manual/AAVSO_DSLR_Observing_Manual_V1-4.pdf"]
+      ], sourceUrls: ["https://aavso.org/wp-content/uploads/2026/07/DSLR-English-1.4.pdf"]
     },
     {
       id: "loss", heading: "Extinction reduces the light that reaches the telescope",
@@ -5936,7 +5936,7 @@ export const guideSections: Record<string, Guide["sections"]> = {
       id: "example", heading: "Put a magnitude difference in context",
       paragraphs: [
         "Suppose an observing site has an extinction coefficient of 0.2 magnitude per airmass in the band you are using. Under the same conditions, a star at two airmasses would appear 0.2 magnitude fainter than at one airmass. That is an illustrative coefficient, not a value to apply everywhere. Site, wavelength, dust, and variable haze can change the actual loss."
-      ], sourceUrls: ["https://www.eso.org/sci/observing/tools/Extinction.html", "https://www.aavso.org/sites/default/files/publications_files/dslr_manual/AAVSO_DSLR_Observing_Manual_V1-4.pdf"]
+      ], sourceUrls: ["https://www.eso.org/sci/observing/tools/Extinction.html", "https://aavso.org/wp-content/uploads/2026/07/DSLR-English-1.4.pdf"]
     },
     {
       id: "try", heading: "Compare one star as it climbs",

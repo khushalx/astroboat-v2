@@ -3140,7 +3140,7 @@ const entries: GuideEntry[] = [
     description: "Estimate how much sky an eyepiece shows before trying to frame a Moon, planet pair, or cluster.",
     category: "Skywatching", tags: ["Eyepieces", "Field of view", "Magnification"],
     sources: [
-      { label: "AAVSO: Visual Observing Manual", url: "https://www.aavso.org/sites/default/files/EnglishManual-2013.pdf" },
+      { label: "AAVSO: Visual Observing Manual", url: "https://aavso.org/wp-content/uploads/2026/07/Visual-English-2013.pdf" },
       { label: "Celestron: Measuring True Field by Drift", url: "https://www.celestron.com/blogs/knowledgebase/how-much-magnification-and-true-field-of-view-does-the-neximage-camera-have-when-placed-in-my-eyepiece-holder" }
     ],
     relatedPaths: [{ label: "Check telescope basics", href: "/guides/telescope-basics-aperture-and-magnification" }, { label: "Choose a cluster", href: "/guides/open-and-globular-star-clusters" }]
@@ -3151,7 +3151,7 @@ const entries: GuideEntry[] = [
     description: "Make a short record that lets you compare nights without mistaking changing conditions for changing objects.",
     category: "Skywatching", tags: ["Observing log", "Sketching", "UTC"],
     sources: [
-      { label: "AAVSO: Visual Observing Manual", url: "https://www.aavso.org/sites/default/files/EnglishManual-2013.pdf" },
+      { label: "AAVSO: Visual Observing Manual", url: "https://aavso.org/wp-content/uploads/2026/07/Visual-English-2013.pdf" },
       { label: "NASA: Skywatching FAQ", url: "https://science.nasa.gov/skywatching/faq/" }
     ],
     relatedPaths: [{ label: "Read sky times", href: "/guides/moonrise-moonset-and-local-time" }, { label: "Sketch Jupiter and its moons", href: "/guides/observing-jupiter-and-its-moons" }]
@@ -3179,7 +3179,7 @@ const entries: GuideEntry[] = [
     category: "Skywatching", tags: ["Airmass", "Atmospheric extinction", "Transparency"],
     sources: [
       { label: "ESO: La Silla Extinction Coefficients", url: "https://www.eso.org/sci/observing/tools/Extinction.html" },
-      { label: "AAVSO: DSLR Observing Manual", url: "https://www.aavso.org/sites/default/files/publications_files/dslr_manual/AAVSO_DSLR_Observing_Manual_V1-4.pdf" }
+      { label: "AAVSO: DSLR Observing Manual", url: "https://aavso.org/wp-content/uploads/2026/07/DSLR-English-1.4.pdf" }
     ],
     relatedPaths: [
       { label: "Why the setting Sun looks flattened", href: "/guides/why-does-the-sun-look-flattened-at-sunset" },{ label: "Distinguish seeing from transparency", href: "/guides/why-stars-twinkle-and-seeing" }, { label: "Read stellar magnitudes", href: "/guides/stellar-magnitudes-and-brightness" }]
