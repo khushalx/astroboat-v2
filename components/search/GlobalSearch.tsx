@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { searchIndex, quickSearchItems, type SearchIndexItem } from "@/lib/search-index";
+import { searchDestinations, quickSearchItems, type SearchIndexItem } from "@/lib/search-destinations";
 import { cn } from "@/lib/utils";
 import { trackEvent } from "@/lib/analytics";
 
@@ -41,10 +41,12 @@ export function SearchTrigger({ className, showShortcut = false, compact = false
 export function GlobalSearch() {
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
+  const [index, setIndex] = useState<SearchIndexItem[]>(searchDestinations);
+  const [indexStatus, setIndexStatus] = useState<"idle" | "loading" | "ready" | "failed">("idle");
   const inputRef = useRef<HTMLInputElement>(null);
   const returnFocusRef = useRef<HTMLElement | null>(null);
   const trimmedQuery = query.trim();
-  const results = useMemo(() => filterSearchResults(trimmedQuery), [trimmedQuery]);
+  const results = useMemo(() => filterSearchResults(index, trimmedQuery), [index, trimmedQuery]);
   const visibleResults = trimmedQuery ? results : quickSearchItems;
 
   const closeSearch = useCallback(() => {
@@ -107,6 +109,27 @@ export function GlobalSearch() {
       document.body.style.overflow = previousOverflow;
     };
   }, [open]);
+
+  useEffect(() => {
+    if (!open || index !== searchDestinations) return;
+
+    const controller = new AbortController();
+    setIndexStatus("loading");
+    fetch("/api/search-index", { signal: controller.signal })
+      .then((response) => {
+        if (!response.ok) throw new Error("Guide search unavailable");
+        return response.json() as Promise<SearchIndexItem[]>;
+      })
+      .then((items) => {
+        if (controller.signal.aborted) return;
+        setIndex(items);
+        setIndexStatus("ready");
+      })
+      .catch(() => {
+        if (!controller.signal.aborted) setIndexStatus("failed");
+      });
+    return () => controller.abort();
+  }, [open, index]);
 
   function navigateTo(item: SearchIndexItem) {
     trackEvent("search_performed", { destination: item.url });
@@ -184,6 +207,13 @@ export function GlobalSearch() {
             <p className="px-2 py-2 text-xs font-medium text-astro-muted">{visibleResults.length} result{visibleResults.length === 1 ? "" : "s"}</p>
           )}
 
+          {trimmedQuery && indexStatus === "loading" && (
+            <p role="status" className="px-2 py-2 text-xs text-astro-muted">Loading astronomy guides…</p>
+          )}
+          {trimmedQuery && indexStatus === "failed" && (
+            <p role="status" className="px-2 py-2 text-xs text-astro-muted">Guide search is unavailable. <Link href="/guides" onClick={closeSearch}>Browse all guides</Link>.</p>
+          )}
+
           {visibleResults.length > 0 ? (
             <div>
               {visibleResults.map((item) => (
@@ -205,28 +235,28 @@ export function GlobalSearch() {
                 </Link>
               ))}
             </div>
-          ) : (
+          ) : indexStatus === "ready" ? (
             <div className="rounded-lg border border-dashed border-astro-border bg-white/[0.015] p-7 text-center">
               <h2 className="font-display text-xl font-normal text-astro-text">No matching sky tool found</h2>
               <p className="mx-auto mt-2 max-w-md text-sm leading-6 text-astro-muted">
                 Try searching for Moon, Events, Briefs, Asteroids, NASA, Launch, or NEO.
               </p>
             </div>
-          )}
+          ) : null}
         </div>
       </div>
     </div>
   );
 }
 
-function filterSearchResults(query: string) {
+function filterSearchResults(index: SearchIndexItem[], query: string) {
   const normalized = query.toLowerCase();
 
   if (!normalized) {
     return quickSearchItems;
   }
 
-  return searchIndex.filter((item) => {
+  return index.filter((item) => {
     const searchable = [item.title, item.description, item.kind, ...item.keywords].join(" ").toLowerCase();
 
     return searchable.includes(normalized);

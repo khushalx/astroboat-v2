@@ -13,6 +13,10 @@
   "fragment": "browser-retained-when-source-fragment-is-unchanged",
   "exact": [
     {
+      "path": "/2023/11/the-dance-of-celestial-giants-lifecycle.html",
+      "destination": "https://space.astroboat.in/guides/how-stars-are-born-and-die"
+    },
+    {
       "path": "/about",
       "destination": "https://space.astroboat.in/about"
     },
@@ -1117,6 +1121,22 @@
       "destination": "https://space.astroboat.in/og-image.png"
     },
     {
+      "path": "/p/about-us.html",
+      "destination": "https://space.astroboat.in/about"
+    },
+    {
+      "path": "/p/contact-us.html",
+      "destination": "https://space.astroboat.in/contact"
+    },
+    {
+      "path": "/p/privacy-policy.html",
+      "destination": "https://space.astroboat.in/privacy"
+    },
+    {
+      "path": "/p/terms-and-conditions.html",
+      "destination": "https://space.astroboat.in/terms"
+    },
+    {
       "path": "/privacy",
       "destination": "https://space.astroboat.in/privacy"
     },
@@ -1194,17 +1214,16 @@
       "path": "/briefs/:slug",
       "destination": "https://space.astroboat.in/briefs/:slug",
       "note": "Includes historical aliases retained by the brief service and future slugs."
-    },
-    {
-      "path": "/guides/:slug",
-      "destination": "https://space.astroboat.in/guides/:slug",
-      "note": "Includes published guides absent from an older sitemap snapshot."
     }
   ],
   "exclusions": [
     "/",
+    "/index.html",
     "/robots.txt",
     "/sitemap.xml",
+    "/app-ads.txt",
+    "/google*.html",
+    "/BingSiteAuth.xml",
     "/_next/*"
   ],
   "notes": [

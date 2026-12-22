@@ -1,6 +1,20 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [{
+      source: "/:path*",
+      has: [{ type: "host", value: "astroboat-v2.vercel.app" }],
+      destination: "https://space.astroboat.in/:path*",
+      permanent: true
+    }];
+  },
+  async headers() {
+    return [{
+      source: "/api/:path*",
+      headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+    }];
+  },
   images: {
     remotePatterns: [
       {

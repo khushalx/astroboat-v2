@@ -4,9 +4,9 @@ The astronomy app lives at [space.astroboat.in](https://space.astroboat.in/) on 
 
 ## Route inventory
 
-The [route map](legacy-route-map.json) covers 294 exact legacy paths and single slugs under `/briefs/` and `/guides/`. The Space sitemap contains 267 URLs including its homepage and 254 guides. A sitemap lists published URLs and does not establish whether Google has indexed them.
+The [route map](legacy-route-map.json) covers 299 exact legacy paths and single slugs under `/briefs/`. The Space sitemap contains 267 URLs including its homepage and 254 guides. A sitemap lists published URLs and does not establish whether Google has indexed them.
 
-Run `node migration/generate-route-map.mjs` from the repository root to merge current Space paths with historical ones. Review and copy the snapshot into the parent repository and regenerate its redirects. The parent handles page requests with 301 and API requests with 308. Browser API clients should call Space directly because cross-origin restrictions can affect redirected requests.
+Run `node migration/generate-route-map.mjs` from the repository root to merge current Space paths with historical ones. Review and copy the snapshot into the parent repository and regenerate its redirects. The parent handles page requests with 301 and API requests with 308. Existing target overrides are kept when the map is regenerated. The old production alias `astroboat-v2.vercel.app` redirects to the corresponding Space URL with 308. Browser API clients should call Space directly because cross-origin restrictions can affect redirected requests.
 
 ## Configuration audit
 

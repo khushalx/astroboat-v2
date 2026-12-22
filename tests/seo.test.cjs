@@ -168,3 +168,35 @@ test('rendered topic anchors and ItemList match visible guide order', { skip: !b
   assert.equal(article.articleSection, 'Skywatching');
   assert.equal(article.image, undefined);
 });
+
+test('sitemap URLs and dates match the canonical published inventory', async () => {
+  const { default: sitemap } = load('app/sitemap.ts');
+  const { default: robots } = load('app/robots.ts');
+  const entries = sitemap();
+  const urls = Array.from(entries, ({ url }) => url);
+  assert.equal(new Set(urls).size, urls.length);
+  assert.ok(urls.every((url) => new URL(url).origin === SITE_URL));
+  assert.equal(robots().sitemap, SITE_URL + '/sitemap.xml');
+  for (const path of ['/ask', '/articles', '/learn', '/satellites', '/api/search-index']) {
+    assert.ok(!urls.includes(SITE_URL + path), path);
+  }
+  assert.equal(urls.filter((url) => url.startsWith(SITE_URL + '/guides/')).length, publishedGuides.length);
+  for (const guide of publishedGuides) {
+    const entry = entries.find(({ url }) => url === SITE_URL + '/guides/' + guide.slug);
+    assert.equal(entry?.lastModified.toISOString(), new Date(guide.updatedAt ?? guide.publishedAt).toISOString());
+  }
+  if (base) {
+    const response = await fetch(new URL('/sitemap.xml', base), { redirect: 'manual' });
+    assert.equal(response.status, 200);
+    assert.match(response.headers.get('content-type'), /application\/xml/i);
+    const document = new TextDecoder('utf-8', { fatal: true }).decode(await response.arrayBuffer());
+    const { XMLParser, XMLValidator } = require('fast-xml-parser');
+    assert.equal(XMLValidator.validate(document), true);
+    assert.deepEqual(new XMLParser().parse(document).urlset.url.map(({ loc }) => loc), urls);
+    const search = await fetch(new URL('/api/search-index', base), { redirect: 'manual' });
+    assert.equal(search.status, 200);
+    assert.equal(search.headers.get('x-robots-tag'), 'noindex');
+    const items = await search.json();
+    assert.equal(items.filter((item) => item.url.startsWith('/guides/')).length, publishedGuides.length);
+  }
+});

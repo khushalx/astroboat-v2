@@ -21,11 +21,12 @@ const assets = publicFiles.filter((file) => file.isFile())
   .map((file) => encodeURI('/' + join(file.parentPath.replace(/^public\/?/, ''), file.name).replaceAll('\\', '/')));
 const otherPages = ['/ask', '/articles', '/learn', '/satellites'];
 const metadataRoutes = ['/feed.xml'];
-const parentPaths = ['/', '/robots.txt', '/sitemap.xml'];
+const parentPaths = ['/', '/index.html', '/robots.txt', '/sitemap.xml', '/app-ads.txt', '/google*.html', '/BingSiteAuth.xml'];
 const apiRoutes = ['/api/astrobot', '/api/gallery', '/api/diagnostics/content'];
 const appIcons = ['/icon.svg', '/apple-icon.svg'];
+const previousDestinations = new Map(previous.exact.map(({ path, destination }) => [path, destination]));
 const paths = [...new Set([...previous.exact.map(({path}) => path), ...indexed, ...otherPages, ...metadataRoutes, ...apiRoutes, ...appIcons, ...assets])]
-  .filter((path) => !parentPaths.includes(path)).sort();
+  .filter((path) => !parentPaths.includes(path) && !/^\/google[^/]+\.html$/i.test(path)).sort();
 const map = {
   generatedAt: new Date().toISOString(),
   sources: ['https://astroboat.in', previousOrigin],
@@ -33,10 +34,9 @@ const map = {
   root: { path: '/', action: 'reserve-for-parent-homepage' },
   query: 'preserve-original-query-string-and-encoding',
   fragment: 'browser-retained-when-source-fragment-is-unchanged',
-  exact: paths.map((path) => ({ path, destination: destinationOrigin + path })),
+  exact: paths.map((path) => ({ path, destination: previousDestinations.get(path) ?? destinationOrigin + path })),
   dynamic: [
-    { path: '/briefs/:slug', destination: destinationOrigin + '/briefs/:slug', note: 'Includes historical aliases retained by the brief service and future slugs.' },
-    { path: '/guides/:slug', destination: destinationOrigin + '/guides/:slug', note: 'Includes published guides absent from an older sitemap snapshot.' }
+    { path: '/briefs/:slug', destination: destinationOrigin + '/briefs/:slug', note: 'Includes historical aliases retained by the brief service and future slugs.' }
   ],
   exclusions: [...parentPaths, '/_next/*'],
   notes: ['Only the parent site handles legacy redirects. Keep the homepage and crawler files on the parent.', 'Send pages to Space with 301 and APIs with 308 to preserve request methods and bodies.']

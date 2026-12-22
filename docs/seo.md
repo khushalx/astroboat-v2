@@ -17,6 +17,9 @@
   sitemap. No thin category pages or keyword-only pages are created.
 - Paused pages and the chatbot remain noindex, follow. They are not in the
   sitemap. Robots allows crawling so search engines can see those directives.
+- Global search loads a compact same-origin index when opened. API responses
+  send `X-Robots-Tag: noindex`. All published guides remain linked in the
+  server-rendered guide library without JavaScript.
 - Publication and modification dates are not bumped just for a deployment.
   Adding metadata does not make an old article newly published.
 
